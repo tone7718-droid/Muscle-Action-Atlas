@@ -1,0 +1,56 @@
+@엉덩이·골반
+iliacus|2594|엉덩근|장골근|엉덩뼈오목 위쪽 2/3|넙다리뼈 작은돌기|넙다리신경(L2–L3)|Iliacus muscle|pelvis|fem.r|hip.flex:hipin,hip.trunk|
+psoas-major|2595|큰허리근|대요근|T12–L5 척추뼈몸통·척추사이원반, L1–L5 가로돌기|넙다리뼈 작은돌기|허리신경 앞가지(L1–L3)|Psoas major|T12,L1,L2,L3,L4,L5|fem.r|hip.flex:hipin,hip.trunk|via=pelvis
+psoas-minor|2596|작은허리근|소요근|T12–L1 척추뼈몸통과 척추사이원반|두덩뼈빗, 엉덩두덩융기|L1 앞가지|proc:psoasmin|T12,L1|pelvis|pv.post|note=절반 가까운 사람에게 없는 것으로 알려진 근육이다.
+gluteus-maximus|2598|큰볼기근|대둔근|엉덩뼈 뒤볼기근선 뒤쪽, 엉치뼈·꼬리뼈 뒤면, 엉치결절인대|엉덩정강근막띠, 넙다리뼈 볼기근거친면|아래볼기신경(L5–S2)|Gluteus maximus muscle|pelvis|fem.r|hip.ext,hip.erot|
+gluteus-medius|2599|중간볼기근|중둔근|엉덩뼈 바깥면(앞·뒤볼기근선 사이)|넙다리뼈 큰돌기 가쪽면|위볼기신경(L4–S1)|Gluteus medius muscle|pelvis|fem.r|hip.abd,hip.stab,hip.irotn/ant|str=hip.irotn~0;fs=hip.irotn~y-
+gluteus-minimus|2600|작은볼기근|소둔근|엉덩뼈 바깥면(앞·아래볼기근선 사이)|넙다리뼈 큰돌기 앞면|위볼기신경(L4–S1)|Gluteus minimus muscle|pelvis|fem.r|hip.abd,hip.irotn/ant|str=hip.irotn~0;fs=hip.irotn~y-
+tensor-fasciae-latae|2602|넙다리근막긴장근|대퇴근막장근|위앞엉덩뼈가시, 엉덩뼈능선 앞쪽|엉덩정강근막띠를 거쳐 정강뼈 가쪽관절융기|위볼기신경(L4–S1)|Tensor fasciae latae;Iliotibial tract|pelvis|fem.r,tib.r|hip.flexs,hip.abd:ant,hip.irotn|fs=*~y-
+piriformis|2604|궁둥구멍근|이상근|엉치뼈 앞면(S2–S4)|넙다리뼈 큰돌기 위쪽|궁둥구멍근신경(S1–S2)|Piriformis muscle|pelvis|fem.r|hip.erot,hip.abdf|
+obturator-internus|2605|속폐쇄근|내폐쇄근|폐쇄막 안쪽면과 주위 뼈|넙다리뼈 큰돌기 안쪽면(돌기오목 위)|속폐쇄근신경(L5–S2)|Obturator internus|pelvis|fem.r|hip.erot,hip.abdf|gho=hip.abdf~Hip bone
+superior-gemellus|2606|위쌍둥이근|상쌍자근|궁둥뼈가시|넙다리뼈 큰돌기 안쪽면|속폐쇄근신경(L5–S2)|Superior gemellus muscle|pelvis|fem.r|hip.erot,hip.abdf|
+inferior-gemellus|2607|아래쌍둥이근|하쌍자근|궁둥뼈결절 위쪽|넙다리뼈 큰돌기 안쪽면|넙다리네모근신경(L4–S1)|Inferior gemellus muscle|pelvis|fem.r|hip.erot,hip.abdf|
+quadratus-femoris|2608|넙다리네모근|대퇴방형근|궁둥뼈결절 가쪽모서리|넙다리뼈 돌기사이능선(네모근결절)|넙다리네모근신경(L4–S1)|Quadratus femoris muscle|pelvis|fem.r|hip.erot|
+@넙다리
+sartorius|2610|넙다리빗근|봉공근|위앞엉덩뼈가시|정강뼈 위쪽 안쪽면(거위발)|넙다리신경(L2–L3)|Sartorius muscle|pelvis|tib.r|hip.flex,kn.flex:medv,hip.erot:ant,hip.abd:ant|str=kn.flex~.5
+rectus-femoris|2614|넙다리곧은근|대퇴직근|아래앞엉덩뼈가시, 절구 위모서리|무릎뼈 바닥, 무릎인대를 거쳐 정강뼈거친면|넙다리신경(L2–L4)|Rectus femoris muscle|pelvis|pat.r|kn.ext,hip.flexs|
+vastus-lateralis|2618|가쪽넓은근|외측광근|넙다리뼈 큰돌기, 거친선 가쪽 입술|무릎뼈, 무릎인대를 거쳐 정강뼈거친면|넙다리신경(L2–L4)|Vastus lateralis muscle|fem.r|pat.r|kn.ext|
+vastus-intermedius|2619|중간넓은근|중간광근|넙다리뼈 몸통 앞·가쪽면|무릎뼈, 무릎인대를 거쳐 정강뼈거친면|넙다리신경(L2–L4)|Vastus intermedius muscle|fem.r|pat.r|kn.ext|
+vastus-medialis|2620|안쪽넓은근|내측광근|넙다리뼈 돌기사이선, 거친선 안쪽 입술|무릎뼈 안쪽모서리, 무릎인대를 거쳐 정강뼈거친면|넙다리신경(L2–L4)|Vastus medialis muscle|fem.r|pat.r|kn.ext:medv|
+articularis-genus|2625|무릎관절근|슬관절근|넙다리뼈 앞면 아래쪽|무릎관절주머니 위쪽(무릎위주머니)|넙다리신경(L2–L4)|proc:artgenu|fem.r|pat.r|kn.capsule|note=무릎을 펼 때 관절주머니와 주름이 끼지 않게 위로 당긴다.
+pectineus|2627|두덩근|치골근|두덩뼈빗, 두덩뼈 위가지|넙다리뼈 두덩근선|넙다리신경(L2–L3), 때로 폐쇄신경|Pectineus muscle|pelvis|fem.r|hip.add,hip.flex:antmed|
+adductor-longus|2628|긴모음근|장내전근|두덩뼈 몸통(두덩결합 아래)|넙다리뼈 거친선 중간 1/3|폐쇄신경 앞가지(L2–L4)|Adductor longus|pelvis|fem.r|hip.add|
+adductor-brevis|2629|짧은모음근|단내전근|두덩뼈 몸통과 아래가지|넙다리뼈 두덩근선, 거친선 위쪽|폐쇄신경(L2–L4)|Adductor brevis|pelvis|fem.r|hip.add|
+adductor-magnus|2630|큰모음근|대내전근|모음근부분: 두덩뼈 아래가지, 궁둥뼈가지 / 궁둥관절융기부분: 궁둥뼈결절|거친선, 넙다리뼈 모음근결절|폐쇄신경(L2–L4), 궁둥신경의 정강신경 부분(L4)|Adductor magnus;(Adductor minimus)|pelvis|fem.r|hip.add,hip.ext|
+gracilis|2635|두덩정강근|박근|두덩뼈 몸통과 아래가지|정강뼈 위쪽 안쪽면(거위발)|폐쇄신경 앞가지(L2–L3)|Gracilis muscle|pelvis|tib.r|hip.add,kn.flex:medv,kn.irot|str=kn.flex~.5
+obturator-externus|2636|바깥폐쇄근|외폐쇄근|폐쇄막 바깥면과 주위 뼈|넙다리뼈 돌기오목|폐쇄신경 뒤가지(L3–L4)|Obturator externus|pelvis|fem.r|hip.erot:ant|
+biceps-femoris|2638|넙다리두갈래근|대퇴이두근|긴갈래: 궁둥뼈결절 / 짧은갈래: 거친선 가쪽 입술|종아리뼈머리|긴갈래: 정강신경 / 짧은갈래: 온종아리신경(L5–S2)|Long head of biceps femoris;Short head of biceps femoris|pelvis,fem.r|tib.r|kn.flex,hip.ext,kn.erot|str=kn.flex~.5;fs=hip.ext~z+
+semitendinosus|2641|반힘줄근|반건양근|궁둥뼈결절|정강뼈 위쪽 안쪽면(거위발)|정강신경(L5–S2)|Semitendinosus muscle|pelvis|tib.r|kn.flex,hip.ext,kn.irot|str=kn.irot~.5
+semimembranosus|2642|반막근|반막양근|궁둥뼈결절|정강뼈 안쪽관절융기 뒤면|정강신경(L5–S2)|Semimembranosus muscle|pelvis|tib.r|kn.flex,hip.ext,kn.irot|str=kn.flex~.5
+@종아리
+tibialis-anterior|2644|앞정강근|전경골근|정강뼈 가쪽면 위쪽 절반, 뼈사이막|안쪽쐐기뼈, 첫째 발허리뼈 바닥|깊은종아리신경(L4–L5)|Tibialis anterior muscle|tib.r|foot.r|an.df,ft.invdf|str=ft.invdf~.5
+extensor-digitorum-longus|2645|긴발가락폄근|장지신근|정강뼈 가쪽관절융기, 종아리뼈 앞면, 뼈사이막|둘째~다섯째 발가락 중간·끝마디뼈|깊은종아리신경(L5–S1)|Extensor digitorum longus;Tendon of extensor digitorum longus|tib.r|td2.r,td3.r,td4.r,td5.r|t.ext:shank,an.df|
+fibularis-tertius|2649|셋째종아리근|제3비골근|종아리뼈 앞면 아래쪽 1/3|다섯째 발허리뼈 바닥 등쪽|깊은종아리신경(L5–S1)|Fibularis tertius muscle|tib.r|foot.r|an.df,ft.ev|note=사람에 따라 없을 수 있다.
+extensor-hallucis-longus|2650|긴엄지폄근(발)|장무지신근(발)|종아리뼈 앞면 중간, 뼈사이막|엄지발가락 끝마디뼈 바닥 등쪽|깊은종아리신경(L5)|Extensor hallucis longus|tib.r|td1.r|ha.ext:shank,an.df|
+fibularis-longus|2652|긴종아리근|장비골근|종아리뼈머리, 종아리뼈 가쪽면 위쪽 2/3|안쪽쐐기뼈, 첫째 발허리뼈 바닥 발바닥쪽|얕은종아리신경(L5–S1)|Fibularis longus muscle|tib.r|foot.r|ft.ev:latant,an.pf|
+fibularis-brevis|2653|짧은종아리근|단비골근|종아리뼈 가쪽면 아래쪽 2/3|다섯째 발허리뼈거친면|얕은종아리신경(L5–S1)|Fibularis brevis muscle|tib.r|foot.r|ft.ev:latant,an.pf|
+gastrocnemius|2657|장딴지근|비복근|안쪽갈래: 넙다리뼈 안쪽관절융기 뒤 / 가쪽갈래: 가쪽관절융기|발꿈치힘줄을 거쳐 발꿈치뼈융기|정강신경(S1–S2)|Medial head of gastrocnemius;Lateral head of gastrocnemius;Calcaneal tendon|fem.r|foot.r|an.pf,kn.flex|
+soleus|2660|가자미근|가자미근|종아리뼈머리·뒤면, 정강뼈 가자미근선|발꿈치힘줄을 거쳐 발꿈치뼈융기|정강신경(S1–S2)|Soleus muscle;Calcaneal tendon|tib.r|foot.r|an.pf|
+plantaris|2663|장딴지빗근|족척근|넙다리뼈 가쪽관절융기위선 아래쪽|발꿈치뼈융기(발꿈치힘줄 안쪽)|정강신경(S1–S2)|Plantaris muscle|fem.r|foot.r|an.pf,kn.flex|note=작용이 약하고 사람에 따라 없을 수 있다.
+popliteus|2665|오금근|슬와근|넙다리뼈 가쪽관절융기 가쪽면|정강뼈 뒤면(가자미근선 위)|정강신경(L4–S1)|Popliteus muscle|fem.r|tib.r|kn.unlock|
+tibialis-posterior|2666|뒤정강근|후경골근|정강뼈·종아리뼈 뒤면, 뼈사이막|발배뼈거친면, 쐐기뼈, 둘째~넷째 발허리뼈 바닥|정강신경(L4–L5)|Tibialis posterior muscle|tib.r|foot.r|ft.inv:postmed,an.pf:medv|
+flexor-digitorum-longus|2667|긴발가락굽힘근|장지굴근|정강뼈 뒤면 중간|둘째~다섯째 발가락 끝마디뼈 바닥|정강신경(S2–S3)|Flexor digitorum longus|tib.r|td2.r,td3.r,td4.r,td5.r|t.flex:medshank,an.pf:medv|
+flexor-hallucis-longus|2668|긴엄지굽힘근(발)|장무지굴근(발)|종아리뼈 뒤면 아래쪽 2/3|엄지발가락 끝마디뼈 바닥|정강신경(S2–S3)|Flexor hallucis longus|tib.r|td1.r|ha.flex:medshank,an.pf:medv|
+@발
+extensor-hallucis-brevis|2670|짧은엄지폄근(발)|단무지신근(발)|발꿈치뼈 위면 앞쪽|엄지발가락 첫마디뼈 바닥 등쪽|깊은종아리신경(L5–S1)|Extensor hallucis brevis|foot.r|tp1.r|ha.ext:supant|
+extensor-digitorum-brevis|2671|짧은발가락폄근|단지신근|발꿈치뼈 위면 앞쪽|둘째~넷째 발가락 긴발가락폄근 힘줄|깊은종아리신경(L5–S1)|Extensor digitorum brevis|foot.r|tm2.r,tm3.r,tm4.r|t.ext|
+abductor-hallucis|2672|엄지벌림근(발)|무지외전근(발)|발꿈치뼈융기 안쪽돌기, 굽힘근지지띠|엄지발가락 첫마디뼈 바닥 안쪽|안쪽발바닥신경(S1–S3)|Abductor hallucis|foot.r|tp1.r|ha.abd|
+flexor-hallucis-brevis|2673|짧은엄지굽힘근(발)|단무지굴근(발)|입방뼈, 가쪽쐐기뼈, 뒤정강근 힘줄|엄지발가락 첫마디뼈 바닥 양쪽(종자뼈 포함)|안쪽발바닥신경(S1–S2)|Medial head of flexor hallucis brevis;Lateral head of flexor hallucis brevis|foot.r|tp1.r|ha.mflex|
+adductor-hallucis|2676|엄지모음근(발)|무지내전근(발)|빗갈래: 둘째~넷째 발허리뼈 바닥 / 가로갈래: 셋째~다섯째 발허리발가락관절 인대|엄지발가락 첫마디뼈 바닥 가쪽|가쪽발바닥신경 깊은가지(S2–S3)|Oblique head of adductor hallucis;Transverse head of adductor hallucis|foot.r|tp1.r|ha.add|str=ha.add~0
+abductor-digiti-minimi-pedis|2679|새끼벌림근(발)|소지외전근(발)|발꿈치뼈융기 안쪽·가쪽돌기|새끼발가락 첫마디뼈 바닥 가쪽|가쪽발바닥신경(S1–S3)|Abductor digiti minimi of foot|foot.r|tp5.r|t5.abd|
+flexor-digiti-minimi-pedis|2682|짧은새끼굽힘근(발)|단소지굴근(발)|다섯째 발허리뼈 바닥|새끼발가락 첫마디뼈 바닥|가쪽발바닥신경(S2–S3)|Flexor digiti minimi of foot|foot.r|tp5.r|t5.flex|
+flexor-digitorum-brevis|2683|짧은발가락굽힘근|단지굴근|발꿈치뼈융기 안쪽돌기, 발바닥널힘줄|둘째~다섯째 발가락 중간마디뼈 옆면|안쪽발바닥신경(S1–S3)|Flexor digitorum brevis|foot.r|tm2.r,tm3.r,tm4.r,tm5.r|t.flexp:inflat|
+quadratus-plantae|2684|발바닥네모근|족저방형근|발꿈치뼈 안쪽·가쪽 발바닥면|긴발가락굽힘근 힘줄 가쪽모서리|가쪽발바닥신경(S1–S3)|Quadratus plantae muscle|foot.r|foot.r|t.flex:inflat|endpull=9;note=긴발가락굽힘근 힘줄을 곧게 당겨 발가락 굽힘을 돕는다.
+lumbricals-pedis|2685|벌레근(발)|충양근(발)|긴발가락굽힘근 힘줄|둘째~다섯째 발가락 폄근널힘줄 안쪽|첫째: 안쪽발바닥신경 / 둘째~넷째: 가쪽발바닥신경(S2–S3)|proc:lumbfoot|foot.r|tp2.r,tp3.r,tp4.r,tp5.r|t.lumb:inflat|
+dorsal-interossei-pedis|2686|등쪽뼈사이근(발)|배측골간근(발)|이웃한 두 발허리뼈의 마주 보는 면|둘째~넷째 발가락 첫마디뼈 바닥|가쪽발바닥신경(S2–S3)|Dorsal interossei muscles of foot|foot.r|tp2.r,tp3.r,tp4.r|t.abd|
+plantar-interossei|2687|바닥쪽뼈사이근(발)|저측골간근|셋째~다섯째 발허리뼈 바닥과 안쪽면|셋째~다섯째 발가락 첫마디뼈 바닥 안쪽|가쪽발바닥신경(S2–S3)|Plantar interossei muscles|foot.r|tp3.r,tp4.r,tp5.r|t.add|

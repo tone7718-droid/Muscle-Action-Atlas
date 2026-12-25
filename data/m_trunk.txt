@@ -1,0 +1,68 @@
+@등 (깊은층)
+serratus-posterior-superior|2236|위뒤톱니근|상후거근|C7–T3 가시돌기, 목덜미인대|둘째~다섯째 갈비뼈 위모서리|갈비사이신경(T1–T4)|Serratus posterior superior muscle|C7,T1,T2|rib2.r,rib3.r,rib4.r,rib5.r|rib.upp|note=갈비뼈 올림 작용은 교과서 설명이며 근전도 근거는 부족해 고유감각 역할로 보는 견해도 있다.
+serratus-posterior-inferior|2235|아래뒤톱니근|하후거근|T11–L2 가시돌기|아홉째~열두째 갈비뼈 아래모서리|갈비사이신경(T9–T11), 갈비밑신경(T12)|Serratus posterior inferior muscle|T11,T12,L1,L2|rib9.r,rib10.r,rib11.r,rib12.r|rib.dnp|note=갈비뼈 내림 작용은 교과서 설명이며 근전도 근거는 부족하다.
+splenius-capitis|2273|머리널판근|두판상근|목덜미인대 아래쪽 절반, C7–T3 가시돌기|관자뼈 꼭지돌기, 뒤통수뼈 위목덜미선 가쪽|목신경 뒤가지|Splenius capitis muscle|C7,T1,T2,T3|skull|nk.ext,nk.roti,nk.latp|
+splenius-colli|2274|목널판근|경판상근|T3–T6 가시돌기|C1–C3 가로돌기|목신경 뒤가지|Splenius colli muscle|T3,T4,T5,T6|C1,C2,C3|nk.ext,nk.roti|
+iliocostalis-lumborum|2258|허리엉덩갈비근|요장늑근|엉치뼈, 엉덩뼈능선, 허리뼈(척주세움근널힘줄)|아래쪽 여섯~일곱 갈비뼈각, 허리뼈 가로돌기|척수신경 뒤가지|Iliocostalis lumborum muscle|pelvis|rib6.r,rib8.r,rib10.r,rib12.r|tr.ext,tr.latp|via=L4,L2,T12,T10
+iliocostalis-thoracis|2260|등엉덩갈비근|흉장늑근|아래쪽 여섯 갈비뼈각|위쪽 여섯 갈비뼈각, C7 가로돌기|척수신경 뒤가지|Iliocostalis thoracis muscle|rib12.r,rib10.r,rib8.r,rib7.r|rib1.r,rib3.r,rib5.r,C7|tx.ext|
+iliocostalis-colli|2261|목엉덩갈비근|경장늑근|셋째~여섯째 갈비뼈각|C4–C6 가로돌기|척수신경 뒤가지|Iliocostalis colli muscle|rib3.r,rib4.r,rib5.r,rib6.r|C4,C5,C6|nk.ext,nk.latp|split=1
+longissimus-thoracis|2263|등가장긴근|흉최장근|엉치뼈, 엉덩뼈능선, 허리뼈 돌기|등뼈 가로돌기, 아래쪽 아홉~열 갈비뼈|척수신경 뒤가지|Longissimus thoracis muscle|pelvis,L5,L3|T1,T4,T7,T10,rib8.r,rib10.r|tr.ext,tr.latp|
+longissimus-colli|2265|목가장긴근|경최장근|T1–T5 가로돌기|C2–C6 가로돌기|척수신경 뒤가지|Longissimus colli muscle|T1,T3,T5|C2,C3,C4,C5,C6|nk.ext,nk.latp|
+longissimus-capitis|2266|머리가장긴근|두최장근|C4–T4 가로돌기·관절돌기|관자뼈 꼭지돌기|척수신경 뒤가지|Longissimus capitis muscle|C5,C7,T2,T3|skull|nk.ext,nk.roti,nk.latp|
+spinalis-thoracis|2268|등가시근|흉극근|T11–L2 가시돌기|T2–T8 가시돌기|척수신경 뒤가지|Spinalis thoracis muscle|T11,T12,L1,L2|T2,T4,T6,T8|tx.ext|
+spinalis-colli|2269|목가시근|경극근|목덜미인대, C7(–T2) 가시돌기|C2–C4 가시돌기|척수신경 뒤가지|Spinalis colli muscle|C7,T1,T2|C2,C3,C4|nk.ext|
+spinalis-capitis|2270|머리가시근|두극근|C7–T1 부근 돌기|뒤통수뼈(머리반가시근과 함께)|척수신경 뒤가지|Spinalis capitis muscle|C7,T1|skull|nk.ext|note=머리반가시근과 합쳐져 있는 경우가 많다.
+semispinalis-thoracis|2281|등반가시근|흉반극근|T6–T10 가로돌기|C6–T4 가시돌기|척수신경 뒤가지|Semispinalis thoracis muscle|T6,T8,T10|C6,C7,T2,T4|tx.ext,tr.rotcp|
+semispinalis-colli|2282|목반가시근|경반극근|T1–T6 가로돌기|C2–C5 가시돌기|척수신경 뒤가지|Semispinalis colli muscle|T1,T3,T5|C2,C3,C4,C5|nk.ext,nk.rotcp|
+semispinalis-capitis|2283|머리반가시근|두반극근|C4–C6 관절돌기, C7–T6 가로돌기|뒤통수뼈 위·아래목덜미선 사이|큰뒤통수신경 등 목신경 뒤가지|Semispinalis capitis muscle|C5,C7,T2,T4,T6|skull|nk.ext|
+multifidus-lumborum|2277|허리뭇갈래근|요다열근|엉치뼈, 뒤위엉덩뼈가시, 허리뼈 꼭지돌기|2~4마디 위 허리뼈 가시돌기|척수신경 뒤가지 안쪽가지|Multifidus lumborum muscle|pelvis,L5,L4|L1,L2,L3|lx.ext,tr.rotcp|
+multifidus-thoracis|2278|등뭇갈래근|흉다열근|등뼈 가로돌기|2~4마디 위 가시돌기|척수신경 뒤가지 안쪽가지|Multifidus thoracis muscle|T12,T10,T8,T6|T1,T3,T5|tx.ext,tr.rotcp|via=T2,T4,T7,T9,T11
+multifidus-colli|2279|목뭇갈래근|경다열근|C4–C7 관절돌기|2~4마디 위 가시돌기|척수신경 뒤가지 안쪽가지|Multifidus colli muscle|C7,C6,C5|C2,C3,C4|nk.ext,nk.rotcp|
+rotatores|2284|돌림근|회선근|척추뼈 가로돌기|한두 마디 위 척추뼈 가시돌기 뿌리|척수신경 뒤가지 안쪽가지|Rotatores|T12,T10,T8,T6,T4|T1,T3,T5,T7,T9,T11|tr.rotcp|note=등부위에서 가장 뚜렷하다. 허리·목 돌림근은 변이라 함께 묶었다.
+interspinales-lumborum|2291|허리가시사이근|요극간근|이웃한 허리뼈 가시돌기 사이|이웃한 허리뼈 가시돌기 사이|척수신경 뒤가지|Interspinales lumborum muscles|L5,L4,L3|L2,L1|lx.ext|foc=L5+L4+L3+L2+L1;hid=arms;trk=@L1
+interspinales-thoracis|2292|등가시사이근|흉극간근|이웃한 등뼈 가시돌기 사이(위·아래 끝부분)|이웃한 등뼈 가시돌기 사이|척수신경 뒤가지|Interspinales thoracis muscles|T12,T11,T3|T1,T2,L1|tx.ext|note=중간 등뼈에서는 없는 경우가 많다.;foc=T1+T2+T3+T4+T5+T12+L1;hid=arms+ribs;trk=@T1
+interspinales-colli|2293|목가시사이근|경극간근|이웃한 목뼈 가시돌기 사이|이웃한 목뼈 가시돌기 사이|척수신경 뒤가지|Interspinales colli muscles|T1,C7,C6|C2,C3,C4,C5|nk.ext|
+intertransversarii-lumborum-laterales|2239|허리가쪽가로돌기사이근|요외측횡돌간근|이웃한 허리뼈 가로돌기 사이|이웃한 허리뼈 가로돌기 사이|척수신경 앞가지|Dorsal parts of lateral intertransversarii lumborum muscles;Ventral parts of lateral intertransversarii lumborum muscles|L5,L4,L3|L2,L1|tr.latp|foc=L5+L4+L3+L2+L1;hid=arms;trk=@L1
+intertransversarii-lumborum-mediales|2295|허리안쪽가로돌기사이근|요내측횡돌간근|허리뼈 덧돌기|아래 허리뼈 꼭지돌기|척수신경 뒤가지|Medial intertransversarii lumborum muscles|L5,L4,L3|L2,L1|tr.latp|foc=L5+L4+L3+L2+L1;hid=arms;trk=@L1
+intertransversarii-thoracis|2296|등가로돌기사이근|흉횡돌간근|이웃한 아래쪽 등뼈 가로돌기 사이|이웃한 등뼈 가로돌기 사이|척수신경 뒤가지|proc:intertransthor|T12,T11|T10,L1|tr.latp|foc=T9+T10+T11+T12+L1+L2;hid=arms+ribs;trk=@T9
+intertransversarii-colli-anteriores|2237|앞목가로돌기사이근|전경횡돌간근|이웃한 목뼈 가로돌기 앞결절 사이|이웃한 목뼈 가로돌기 앞결절 사이|목신경 앞가지|Anterior intertransversarii colli muscles|C7,C6,C5|C1,C2,C3|nk.lat|foc=C7+C6+C5+C4+C3+C2+C1;hid=skull+mandible+hyoid+thyroid+cricoid+aryt.r+aryt.l;trk=@C1
+intertransversarii-colli-posteriores|2238|뒤목가로돌기사이근(가쪽·안쪽)|후경횡돌간근|이웃한 목뼈 가로돌기 뒤결절 사이|이웃한 목뼈 가로돌기 뒤결절 사이|가쪽: 목신경 앞가지 / 안쪽: 뒤가지|Posterior intertransversarii colli muscles|C7,C6,C5|C1,C2,C3|nk.latp|also=2297;note=TA2의 가쪽·안쪽 두 항목을 한 모형으로 묶었다.;foc=C7+C6+C5+C4+C3+C2+C1;hid=skull+mandible+hyoid+thyroid+cricoid+aryt.r+aryt.l;trk=@C1
+@뒤통수밑
+rectus-capitis-posterior-major|2249|큰뒤머리곧은근|대후두직근|C2 가시돌기|뒤통수뼈 아래목덜미선 가쪽|뒤통수밑신경(C1)|Rectus posterior major capitis muscle|C2|skull|hd.ext,hd.roti|
+rectus-capitis-posterior-minor|2250|작은뒤머리곧은근|소후두직근|C1 뒤결절|뒤통수뼈 아래목덜미선 안쪽|뒤통수밑신경(C1)|Rectus posterior minor capitis muscle|C1|skull|hd.ext|
+obliquus-capitis-superior|2251|위머리빗근|상두사근|C1 가로돌기|뒤통수뼈 위·아래목덜미선 사이|뒤통수밑신경(C1)|Obliquus superior capitis muscle|C1|skull|hd.ext,hd.lat|
+obliquus-capitis-inferior|2252|아래머리빗근|하두사근|C2 가시돌기|C1 가로돌기|뒤통수밑신경(C1)|Obliquus inferior capitis muscle|C2|C1|hd.roti|
+@가슴우리
+external-intercostals|2311|바깥갈비사이근|외늑간근|위 갈비뼈 아래모서리|아래 갈비뼈 위모서리|갈비사이신경(T1–T11)|External intercostal muscles|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r|rib7.r,rib8.r,rib9.r,rib10.r,rib11.r,rib12.r|rib.up|
+internal-intercostals|2312|속갈비사이근|내늑간근|아래 갈비뼈 위모서리|위 갈비뼈 아래모서리(갈비뼈고랑)|갈비사이신경(T1–T11)|Internal intercostal muscles|rib7.r,rib8.r,rib9.r,rib10.r,rib11.r,rib12.r|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r|rib.dn|note=갈비연골 사이 부분은 들숨을 돕는다.
+innermost-intercostals|2313|맨속갈비사이근|최내늑간근|아래 갈비뼈 위모서리 안쪽면|위 갈비뼈 안쪽면|갈비사이신경|Innermost intercostal muscles|rib7.r,rib8.r,rib9.r,rib10.r,rib11.r,rib12.r|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r|rib.dn|note=속갈비사이근과 같은 작용으로 본다.
+subcostales|2314|갈비밑근|늑하근|아래쪽 갈비뼈각 안쪽면|두세 마디 아래 갈비뼈 안쪽면|갈비사이신경|proc:subcostal|rib8.r,rib9.r|rib10.r,rib11.r|rib.dnsc|foc=T8+T9+T10+T11+rib8.r
+transversus-thoracis|2315|가슴가로근|흉횡근|복장뼈몸통 아래쪽·칼돌기 뒤면|둘째~여섯째 갈비연골 안쪽면|갈비사이신경|Transversus thoracis muscle|sternum|rib2.r,rib3.r,rib4.r,rib5.r,rib6.r|rib.dnin|
+levatores-costarum|2308|갈비올림근|늑골거근|C7–T11 가로돌기|한두 마디 아래 갈비뼈(결절과 각 사이)|척수신경 뒤가지(또는 갈비사이신경)|Levatores breves costarum;Levatores longi costarum|C7,T2,T4,T6,T8,T10|rib1.r,rib3.r,rib5.r,rib7.r,rib9.r,rib11.r,rib12.r|rib.upp|via=T1,T3,T5,T7,T9,T11,rib2.r,rib4.r,rib6.r,rib8.r,rib10.r
+diaphragm|2327|가로막|횡격막|칼돌기, 아래쪽 여섯 갈비뼈·갈비연골, L1–L3(가로막다리)|중심널힘줄|가로막신경(C3–C5)|Diaphragm|T12|sternum|soft:diaphragm|mid=1
+@배
+rectus-abdominis|2357|배곧은근|복직근|두덩뼈능선, 두덩결합|칼돌기, 다섯째~일곱째 갈비연골|갈비사이신경(T7–T11), 갈비밑신경(T12)|Rectus abdominis muscle|pelvis|sternum,rib5.r,rib6.r,rib7.r|tr.flex|skip=T5,T6,T7;pathskip=1
+pyramidalis|2363|배세모근|추체근|두덩뼈 앞면|백색선|갈비밑신경(T12)|Pyramidalis muscle|pelvis|pelvis|soft:pyramidalis|note=사람에 따라 없을 수 있다.
+external-oblique|2364|배바깥빗근|외복사근|다섯째~열두째 갈비뼈 바깥면|엉덩뼈능선, 두덩뼈결절, 백색선|갈비사이신경(T7–T11), 갈비밑신경(T12)|External abdominal oblique muscle|rib5.r,rib6.r,rib7.r,rib8.r,rib9.r,rib10.r,rib11.r,rib12.r|pelvis|tr.flex,tr.rotc,tr.lat|pathskip=1;str=tr.rotc~0;fs=tr.rotc~y+;fd=tr.rotc~y-
+internal-oblique|2373|배속빗근|내복사근|등허리근막, 엉덩뼈능선, 샅고랑인대 가쪽|열째~열두째 갈비뼈, 백색선, 두덩뼈빗|갈비사이신경(T7–T11), 갈비밑신경, L1|Internal abdominal oblique muscle|pelvis|rib10.r,rib11.r,rib12.r,rib8.r|tr.flex,tr.roti,tr.lat|pathskip=1;str=tr.roti~0;fs=tr.roti~y+;fd=tr.roti~y-
+transversus-abdominis|2375|배가로근|복횡근|일곱째~열두째 갈비연골, 등허리근막, 엉덩뼈능선|백색선, 두덩뼈능선|갈비사이신경(T7–T11), 갈비밑신경, L1|Transversus abdominis muscle|pelvis|rib8.r,rib10.r,rib12.r|soft:tra|pathskip=1
+cremaster|2374|고환올림근|고환거근|배속빗근 아래모서리, 샅고랑인대|정삭과 고환집막|음부넙다리신경 음부가지(L1–L2)|proc:cremaster|pelvis|pelvis|soft:cremaster|
+quadratus-lumborum|2382|허리네모근|요방형근|엉덩뼈능선 뒤쪽, 엉덩허리인대|열두째 갈비뼈, L1–L4 가로돌기|T12–L4 앞가지|Quadratus lumborum muscle|pelvis|rib12.r,L1,L2,L3|tr.latp,pv.hike,lx.ext|
+@골반바닥·샅
+iliococcygeus|2404|엉덩꼬리근|장골미골근|항문올림근 힘줄활, 궁둥뼈가시|꼬리뼈, 항문꼬리인대|항문올림근신경(S3–S4), 음부신경|Iliococcygeus muscle|pelvis|pelvis|soft:pelvicfloor|
+pubococcygeus|2405|두덩꼬리근|치골미골근|두덩뼈몸통 뒤면|꼬리뼈, 항문꼬리인대|항문올림근신경(S3–S4), 음부신경|Pubococcygeus muscle|pelvis|pelvis|soft:pelvicfloor|
+puborectalis|TA98|두덩곧창자근|치골직장근|두덩뼈몸통 뒤면|곧창자항문이음부 뒤를 고리처럼 돌아 반대쪽과 만남|항문올림근신경(S3–S4), 음부신경|Puborectalis muscle|pelvis|pelvis|soft:puborectalis|note=TA2 목록(영어·라틴어 CSV)에는 독립 항목이 없으나 임상에서 따로 다루어 넣었다.
+puboanalis|2406|두덩항문근|치골항문근|두덩뼈몸통 뒤면|항문관 벽(속·바깥조임근 사이)|항문올림근신경(S3–S4), 음부신경|Pubo-analis muscle|pelvis|pelvis|soft:pelvicfloor|
+puboperinealis|2407|두덩샅근|치골회음근|두덩뼈몸통 뒤면|샅힘줄중심|항문올림근신경(S3–S4), 음부신경|proc:puboperinealis|pelvis|pelvis|soft:pfant|
+puboprostaticus|2408|두덩전립샘근(남)|치골전립선근|두덩뼈몸통 뒤면|전립샘 옆|항문올림근신경(S3–S4), 음부신경|proc:puboprostaticus|pelvis|pelvis|soft:pfant|
+pubovaginalis|2409|두덩질근(여)|치골질근|두덩뼈몸통 뒤면|질 벽|항문올림근신경(S3–S4), 음부신경|proc:pubovaginalis|pelvis|pelvis|soft:pubovag|note=남성 골격 모형 위에 여성 구조를 도식으로 그렸다.
+coccygeus|2412|꼬리근|미골근|궁둥뼈가시|꼬리뼈와 엉치뼈 아래쪽 모서리|S3–S4 앞가지|Coccygeus muscle|pelvis|pelvis|soft:coccygeus|
+superficial-transverse-perineal|2416|얕은샅가로근|천회음횡근|궁둥뼈결절 안쪽|샅힘줄중심|음부신경(S2–S4)|proc:stp|pelvis|pelvis|soft:perbody|
+deep-transverse-perineal|2420|깊은샅가로근|심회음횡근|궁둥뼈가지 안쪽면|샅힘줄중심, 반대쪽 근육|음부신경(S2–S4)|proc:dtp|pelvis|pelvis|soft:perbody|
+ischiocavernosus|2417|궁둥해면체근|좌골해면체근|궁둥뼈결절·궁둥뼈가지|음경(음핵)다리|음부신경(S2–S4)|proc:ischiocav|pelvis|pelvis|soft:ischiocav|
+bulbospongiosus|2418|망울해면체근|구해면체근|샅힘줄중심, 망울 솔기|음경망울·해면체 둘레 / 질어귀 둘레|음부신경(S2–S4)|proc:bulbospong|pelvis|pelvis|soft:bulbospong|
+external-urethral-sphincter-male|2421|바깥요도조임근(남)|외요도괄약근(남)|막요도 둘레|막요도 둘레를 고리로 둘러쌈|음부신경(S2–S4)|proc:eus|pelvis|pelvis|soft:eus|
+external-urethral-sphincter-female|2422|바깥요도조임근(여)|외요도괄약근(여)|요도 중간 둘레|요도를 고리로 둘러쌈|음부신경(S2–S4)|proc:eusf|pelvis|pelvis|soft:eusf|note=남성 골격 모형 위에 여성 구조를 도식으로 그렸다.
+compressor-urethrae|2423|요도누름근(여)|요도압박근|궁둥두덩가지|요도 앞에서 반대쪽과 만남|음부신경(S2–S4)|proc:compurethrae|pelvis|pelvis|soft:compur|note=남성 골격 모형 위에 여성 구조를 도식으로 그렸다.
+sphincter-urethrovaginalis|2424|요도질조임근(여)|요도질괄약근|샅힘줄중심|요도 앞을 지나 질과 요도를 함께 둘러쌈|음부신경(S2–S4)|proc:suv|pelvis|pelvis|soft:suv|note=남성 골격 모형 위에 여성 구조를 도식으로 그렸다.
+external-anal-sphincter|2426|바깥항문조임근|외항문괄약근|샅힘줄중심|항문을 둘러싸고 항문꼬리인대로 이어짐|음부신경 아래곧창자가지(S2–S4)|proc:eas|pelvis|pelvis|soft:eas|

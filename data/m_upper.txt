@@ -1,0 +1,64 @@
+# id|TA2|새이름|옛이름|이는곳|닿는곳|신경|메시|o|i|동작|옵션
+@어깨·가슴·등
+trapezius-descending|2227|등세모근 위섬유|상부 승모근|뒤통수뼈 위목덜미선, 바깥뒤통수뼈융기, 목덜미인대|빗장뼈 가쪽 1/3|더부신경(CN XI), C3–C4|Ascending part of trapezius muscle|skull,C3,C5|clav.r,scap.r|scap.elev,scap.up,nk.latp,nk.rotcp|part=2226
+trapezius-transverse|2228|등세모근 중간섬유|중부 승모근|C7–T3 가시돌기와 가시위인대|봉우리 안쪽 모서리, 어깨뼈가시 위쪽 입술|더부신경(CN XI), C3–C4|Transverse part of trapezius muscle|C6,C7,T1,T2,T3|scap.r|scap.ret|part=2226
+trapezius-ascending|2229|등세모근 아래섬유|하부 승모근|T4–T12 가시돌기와 가시위인대|어깨뼈가시 안쪽 끝의 결절|더부신경(CN XI), C3–C4|Descending part of trapezius muscle|T4,T6,T8,T10,T12|scap.r|scap.dep,scap.up|part=2226;str=*~0
+latissimus-dorsi|2231|넓은등근|광배근|T7–L5 가시돌기, 등허리근막, 엉덩뼈능선, 아래쪽 3–4개 갈비뼈, 어깨뼈 아래각|위팔뼈 결절사이고랑 바닥|가슴등신경(C6–C8)|Latissimus dorsi muscle|pelvis,L3,L1,T11,T9,T7|hum.r|sh.extf,sh.add,sh.irot:post|via=rib10.r,rib11.r;str=sh.irot~0
+rhomboid-major|2232|큰마름근|대능형근|T2–T5 가시돌기|어깨뼈 안쪽모서리(가시 아래)|등쪽어깨신경(C4–C5)|Rhomboid major muscle|T2,T3,T4,T5|scap.r|scap.ret,scap.down|
+rhomboid-minor|2233|작은마름근|소능형근|C7–T1 가시돌기, 목덜미인대|어깨뼈 안쪽모서리(가시 높이)|등쪽어깨신경(C4–C5)|Rhomboid minor muscle|C7,T1|scap.r|scap.ret,scap.down|
+levator-scapulae|2234|어깨올림근|견갑거근|C1–C4 가로돌기 뒤결절|어깨뼈 안쪽모서리 위쪽(위각~가시뿌리)|등쪽어깨신경(C5), C3–C4|Levator scapulae|C1,C2,C3,C4|scap.r|scap.elev,scap.down,nk.latp|
+pectoralis-major-clavicular|2302|큰가슴근 빗장갈래|대흉근 쇄골지|빗장뼈 안쪽 절반 앞면|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|가쪽가슴신경(C5–C7)|Clavicular head of pectoralis major muscle|clav.r|hum.r|sh.flex:antlat,sh.hadd,sh.irot|part=2301
+pectoralis-major-sternocostal|2303|큰가슴근 복장갈비갈래|대흉근 흉늑지|복장뼈, 첫째~여섯째 갈비연골, 배바깥빗근 널힘줄|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|안쪽·가쪽가슴신경(C6–T1)|Sternocostal head of pectoralis major muscle;(Abdominal part of pectoralis major muscle)|sternum,rib3.r,rib5.r|hum.r|sh.hadd,sh.add:ant,sh.irot,sh.extf:latant|part=2301
+pectoralis-minor|2305|작은가슴근|소흉근|셋째~다섯째 갈비뼈 앞면|어깨뼈 부리돌기|안쪽가슴신경(C8–T1)|Pectoralis minor muscle|rib3.r,rib4.r,rib5.r|scap.r|scap.atilt:latant,scap.prot:antlat,scap.dep:ant|
+subclavius|2306|빗장밑근|쇄골하근|첫째 갈비뼈와 갈비연골 경계|빗장뼈 중간 1/3 아래면|빗장밑근신경(C5–C6)|Subclavius muscle|rib1.r,sternum|clav.r|clav.dep|
+serratus-anterior|2307|앞톱니근|전거근|첫째~여덟·아홉째 갈비뼈 가쪽면|어깨뼈 안쪽모서리 갈비면|긴가슴신경(C5–C7)|Serratus anterior muscle|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r,rib7.r,rib8.r,rib9.r|scap.r|scap.prot,scap.up:latant|str=*~0;hidebones=arm
+@어깨관절
+deltoid-clavicular|2453|어깨세모근 앞섬유|전삼각근|빗장뼈 가쪽 1/3|위팔뼈 세모근거친면|겨드랑신경(C5–C6)|Clavicular part of deltoid muscle|clav.r,scap.r|hum.r|sh.flex,sh.irot,sh.hadd|part=2452
+deltoid-acromial|2454|어깨세모근 중간섬유|중삼각근|어깨뼈 봉우리|위팔뼈 세모근거친면|겨드랑신경(C5–C6)|Acromial part of deltoid muscle|scap.r|hum.r|sh.abd|part=2452
+deltoid-spinal|2455|어깨세모근 뒤섬유|후삼각근|어깨뼈가시|위팔뼈 세모근거친면|겨드랑신경(C5–C6)|Scapular spinal part of deltoid muscle|scap.r|hum.r|sh.ext,sh.erot,sh.habd|part=2452
+supraspinatus|2457|가시위근|극상근|어깨뼈 가시위오목|위팔뼈 큰결절 위쪽면|어깨위신경(C5–C6)|Supraspinatus muscle|scap.r|hum.r|sh.abd30|
+infraspinatus|2458|가시아래근|극하근|어깨뼈 가시아래오목|위팔뼈 큰결절 중간면|어깨위신경(C5–C6)|Infraspinatus muscle|scap.r|hum.r|sh.erot,sh.habd|
+teres-minor|2459|작은원근|소원근|어깨뼈 가쪽모서리 뒤면 위쪽 2/3|위팔뼈 큰결절 아래쪽면|겨드랑신경(C5–C6)|Teres minor muscle|scap.r|hum.r|sh.erot|
+subscapularis|2460|어깨밑근|견갑하근|어깨뼈 어깨밑오목|위팔뼈 작은결절|위·아래어깨밑신경(C5–C6)|Subscapularis muscle|scap.r|hum.r|sh.irot|hidebones=ribs
+teres-major|2462|큰원근|대원근|어깨뼈 아래각 뒤면|위팔뼈 작은결절능선(결절사이고랑 안쪽 입술)|아래어깨밑신경(C5–C6)|Teres major muscle|scap.r|hum.r|sh.extf,sh.add,sh.irot:post|
+@위팔
+biceps-brachii|2464|위팔두갈래근|상완이두근|긴갈래: 어깨뼈 관절위결절 / 짧은갈래: 부리돌기|노뼈거친면, 위팔두갈래근널힘줄(아래팔근막)|근육피부신경(C5–C6)|Long head of biceps brachii;Short head of biceps brachii|scap.r|rad.r|elb.flex,fa.supb,sh.flex|
+coracobrachialis|2468|부리위팔근|오훼완근|어깨뼈 부리돌기|위팔뼈 몸통 중간 1/3 안쪽면|근육피부신경(C5–C7)|Coracobrachialis muscle|scap.r|hum.r|sh.flex:antlat,sh.add:ant|
+brachialis|2469|위팔근|상완근|위팔뼈 앞면 아래쪽 절반|자뼈 갈고리돌기, 자뼈거친면|근육피부신경(C5–C6), 노신경 일부|Brachialis muscle|hum.r|uln.r|elb.flex|
+# 3D 원본은 등세모근 위·아래섬유 이름표가 서로 바뀌어 있어 메시를 맞바꿔 연결했다
+triceps-brachii|2471|위팔세갈래근|상완삼두근|긴갈래: 어깨뼈 관절아래결절 / 가쪽·안쪽갈래: 위팔뼈 뒤면|자뼈 팔꿈치머리|노신경(C6–C8)|Long head of triceps brachii;Lateral head of triceps brachii;Medial head of triceps brachii|scap.r,hum.r|uln.r|elb.ext,sh.extf|fs=sh.extf~x+
+articularis-cubiti|2475|팔꿉관절근|주관절근|위팔세갈래근 안쪽갈래의 깊은 섬유|팔꿉관절주머니 뒤쪽|노신경(C6–C8)|proc:artcub|hum.r|uln.r|elb.ext|focus=elb;note=팔꿉을 펼 때 관절주머니가 끼지 않게 당긴다.
+@아래팔 앞칸
+pronator-teres|2478|원엎침근|원회내근|위팔갈래: 위팔뼈 안쪽위관절융기 / 자갈래: 자뼈 갈고리돌기|노뼈 가쪽면 중간|정중신경(C6–C7)|Superficial head of pronator teres;Deep head of pronator teres|hum.r,uln.r|rad.r|fa.pron,elb.flex|str=*~0
+flexor-carpi-radialis|2481|노쪽손목굽힘근|요측수근굴근|위팔뼈 안쪽위관절융기|둘째(·셋째) 손허리뼈 바닥 앞면|정중신경(C6–C7)|Flexor carpi radialis|hum.r|hand.r|wr.flex,wr.rad:ant|
+palmaris-longus|2482|긴손바닥근|장장근|위팔뼈 안쪽위관절융기|굽힘근지지띠, 손바닥널힘줄|정중신경(C7–C8)|Palmaris longus muscle|hum.r|hand.r|wr.flex|note=사람에 따라 없을 수 있다.
+flexor-carpi-ulnaris|2483|자쪽손목굽힘근|척측수근굴근|위팔갈래: 안쪽위관절융기 / 자갈래: 팔꿈치머리와 자뼈 뒤모서리|콩알뼈, 갈고리뼈갈고리, 다섯째 손허리뼈 바닥|자신경(C7–T1)|Humeral head of flexor carpi ulnaris;Ulnar head of flexor carpi ulnaris|hum.r,uln.r|hand.r|wr.flex:med2,wr.uln|
+flexor-digitorum-superficialis|2486|얕은손가락굽힘근|천지굴근|위팔자갈래: 안쪽위관절융기, 자뼈 갈고리돌기 / 노갈래: 노뼈 앞면|둘째~다섯째 손가락 중간마디뼈 옆면|정중신경(C8–T1)|Humero-ulnar head of flexor digitorum superficialis;Radial head of flexor digitorum superficialis|hum.r,rad.r|m2.r,m3.r,m4.r,m5.r|f.pip,wr.flex|
+flexor-digitorum-profundus|2491|깊은손가락굽힘근|심지굴근|자뼈 앞·안쪽면 위쪽 3/4, 뼈사이막|둘째~다섯째 손가락 끝마디뼈 바닥 앞면|앞뼈사이신경(정중신경), 자신경(C8–T1)|Flexor digitorum profundus|uln.r|d2.r,d3.r,d4.r,d5.r|f.dip|
+flexor-pollicis-longus|2492|긴엄지굽힘근|장무지굴근|노뼈 앞면 중간, 뼈사이막|엄지 끝마디뼈 바닥 앞면|앞뼈사이신경(정중신경, C7–C8)|Flexor pollicis longus|rad.r|d1.r|th.ip|
+pronator-quadratus|2493|네모엎침근|방형회내근|자뼈 앞면 아래쪽 1/4|노뼈 앞면 아래쪽 1/4|앞뼈사이신경(정중신경, C7–C8)|Pronator quadratus|uln.r|rad.r|fa.pronq|str=*~0
+@아래팔 뒤칸
+brachioradialis|2496|위팔노근|상완요골근|위팔뼈 가쪽관절융기위능선 위쪽 2/3|노뼈 붓돌기 바닥 가쪽면|노신경(C5–C6)|Brachioradialis muscle|hum.r|rad.r|elb.flexm|
+extensor-carpi-radialis-longus|2497|긴노쪽손목폄근|장요측수근신근|위팔뼈 가쪽관절융기위능선 아래쪽 1/3|둘째 손허리뼈 바닥 등쪽|노신경(C6–C7)|Extensor carpi radialis longus|hum.r|hand.r|wr.ext,wr.rad|
+extensor-carpi-radialis-brevis|2499|짧은노쪽손목폄근|단요측수근신근|위팔뼈 가쪽위관절융기(온폄근힘줄)|셋째 손허리뼈 바닥 등쪽|노신경 깊은가지(C7–C8)|Extensor carpi radialis brevis|hum.r|hand.r|wr.ext,wr.rad|
+extensor-digitorum|2500|손가락폄근|지신근|위팔뼈 가쪽위관절융기(온폄근힘줄)|둘째~다섯째 손가락 폄근널힘줄(중간·끝마디뼈)|뒤뼈사이신경(노신경, C7–C8)|Extensor digitorum|hum.r|d2.r,d3.r,d4.r,d5.r|f.ext,wr.ext|
+extensor-digiti-minimi|2506|새끼폄근|소지신근|위팔뼈 가쪽위관절융기(온폄근힘줄)|새끼손가락 폄근널힘줄|뒤뼈사이신경(노신경, C7–C8)|Extensor digiti minimi|hum.r|d5.r|f5.ext|
+extensor-carpi-ulnaris|2507|자쪽손목폄근|척측수근신근|위팔갈래: 가쪽위관절융기 / 자갈래: 자뼈 뒤모서리|다섯째 손허리뼈 바닥 등쪽|뒤뼈사이신경(노신경, C7–C8)|Humeral head of extensor carpi ulnaris;Ulnar head of extensor carpi ulnaris|hum.r,uln.r|hand.r|wr.ext,wr.uln:post|
+anconeus|2510|팔꿈치근|주근|위팔뼈 가쪽위관절융기 뒤면|팔꿈치머리 가쪽면, 자뼈 위쪽 뒤면|노신경(C7–C8)|Anconeus muscle|hum.r|uln.r|elb.ext|focus=elb
+supinator|2512|손뒤침근|회외근|위팔뼈 가쪽위관절융기, 자뼈 뒤침근능선, 노쪽곁인대·머리띠인대|노뼈 위쪽 1/3 가쪽·앞·뒤면|노신경 깊은가지(C6–C7)|Supinator|hum.r,uln.r|rad.r|fa.sup|
+extensor-indicis|2515|집게폄근|시지신근|자뼈 뒤면 아래쪽, 뼈사이막|집게손가락 폄근널힘줄|뒤뼈사이신경(노신경, C7–C8)|Extensor indicis|uln.r|d2.r|f2.ext|
+extensor-pollicis-longus|2516|긴엄지폄근|장무지신근|자뼈 뒤면 중간 1/3, 뼈사이막|엄지 끝마디뼈 바닥 등쪽|뒤뼈사이신경(노신경, C7–C8)|Extensor pollicis longus|uln.r|d1.r|th.ext|
+abductor-pollicis-longus|2517|긴엄지벌림근|장무지외전근|자뼈·노뼈 뒤면, 뼈사이막|첫째 손허리뼈 바닥 가쪽|뒤뼈사이신경(노신경, C7–C8)|Abductor pollicis longus|uln.r,rad.r|mc1.r|th.rabd,wr.rad|
+extensor-pollicis-brevis|2518|짧은엄지폄근|단무지신근|노뼈 뒤면 아래쪽, 뼈사이막|엄지 첫마디뼈 바닥 등쪽|뒤뼈사이신경(노신경, C7–C8)|Extensor pollicis brevis|rad.r|p1.r|th.mext|
+@손
+palmaris-brevis|2520|짧은손바닥근|단장근|손바닥널힘줄, 굽힘근지지띠|손바닥 자쪽 모서리 피부|자신경 얕은가지(C8–T1)|proc:palbrev|hand.r|hand.r|soft:palbrev|
+abductor-pollicis-brevis|2521|짧은엄지벌림근|단무지외전근|굽힘근지지띠, 손배뼈·큰마름뼈 결절|엄지 첫마디뼈 바닥 가쪽|정중신경 되돌이가지(C8–T1)|Abductor pollicis brevis|hand.r|p1.r|th.pabd|
+flexor-pollicis-brevis|2522|짧은엄지굽힘근|단무지굴근|얕은갈래: 굽힘근지지띠, 큰마름뼈 / 깊은갈래: 작은마름뼈, 알머리뼈|엄지 첫마디뼈 바닥 가쪽|얕은갈래: 정중신경 / 깊은갈래: 자신경(C8–T1)|Superficial head of flexor pollicis brevis;Deep head of flexor pollicis brevis|hand.r|p1.r|th.flex|str=th.flex~0
+opponens-pollicis|2525|엄지맞섬근|무지대립근|굽힘근지지띠, 큰마름뼈 결절|첫째 손허리뼈 가쪽모서리|정중신경 되돌이가지(C8–T1)|Opponens pollicis muscle|hand.r|mc1.r|th.opp|
+adductor-pollicis|2526|엄지모음근|무지내전근|빗갈래: 알머리뼈, 둘째·셋째 손허리뼈 바닥 / 가로갈래: 셋째 손허리뼈 앞면|엄지 첫마디뼈 바닥 안쪽|자신경 깊은가지(C8–T1)|Oblique head of adductor pollicis;Transverse head of adductor pollicis|hand.r|p1.r|th.add|
+abductor-digiti-minimi-manus|2529|새끼벌림근(손)|소지외전근|콩알뼈, 자쪽손목굽힘근 힘줄|새끼손가락 첫마디뼈 바닥 자쪽|자신경 깊은가지(C8–T1)|Abductor digiti minimi of hand|hand.r|p5.r|f5.abd|
+flexor-digiti-minimi-manus|2530|짧은새끼굽힘근(손)|단소지굴근|갈고리뼈갈고리, 굽힘근지지띠|새끼손가락 첫마디뼈 바닥|자신경 깊은가지(C8–T1)|Flexor digiti minimi of hand|hand.r|p5.r|f5.flex|
+opponens-digiti-minimi-manus|2531|새끼맞섬근(손)|소지대립근|갈고리뼈갈고리, 굽힘근지지띠|다섯째 손허리뼈 자쪽모서리|자신경 깊은가지(C8–T1)|Opponens digiti minimi muscle of hand|hand.r|mc5.r|f5.opp|
+lumbricals-manus|2532|벌레근(손)|충양근(손)|깊은손가락굽힘근 힘줄|둘째~다섯째 손가락 폄근널힘줄 노쪽|첫째·둘째: 정중신경 / 셋째·넷째: 자신경(C8–T1)|Lumbrical muscles of hand|hand.r|p2.r,p3.r,p4.r,p5.r|f.lumb|
+dorsal-interossei-manus|2533|등쪽뼈사이근(손)|배측골간근(손)|이웃한 두 손허리뼈의 마주 보는 면|둘째~넷째 손가락 첫마디뼈 바닥, 폄근널힘줄|자신경 깊은가지(C8–T1)|Dorsal interossei muscles of hand|hand.r|p2.r,p3.r,p4.r|f.abd,f.lumb|
+palmar-interossei|2534|바닥쪽뼈사이근(손)|장측골간근|둘째·넷째·다섯째 손허리뼈 앞면|둘째·넷째·다섯째 손가락 첫마디뼈 바닥, 폄근널힘줄|자신경 깊은가지(C8–T1)|proc:palmint|hand.r|p2.r,p4.r,p5.r|f.add,f.lumb|

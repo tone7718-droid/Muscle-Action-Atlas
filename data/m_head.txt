@@ -1,0 +1,94 @@
+@목 앞·옆
+platysma|2147|넓은목근|광경근|큰가슴근·어깨세모근 덮는 근막|아래턱뼈 아래모서리, 아래얼굴 피부|얼굴신경 목가지(CN VII)|Platysma|clav.r,rib2.r|mandible|soft:platysma,jaw.open|
+sternocleidomastoid|2156|목빗근|흉쇄유돌근|복장갈래: 복장뼈자루 / 빗장갈래: 빗장뼈 안쪽 1/3|관자뼈 꼭지돌기, 위목덜미선 가쪽|더부신경(CN XI), C2–C3|Sternocleidomastoid muscle|sternum,clav.r|skull|nk.rotc,nk.lat,nk.flex|pathskip=1
+longus-colli|2148|긴목근|경장근|C3–T3 척추뼈몸통, C3–C5 가로돌기|C1 앞결절, C2–C4 몸통, C5–C6 가로돌기|목신경 앞가지(C2–C6)|Longus colli muscle|T3,T1,C6,C5|C1,C2,C3|nk.flex:ant|
+longus-capitis|2149|긴머리근|두장근|C3–C6 가로돌기 앞결절|뒤통수뼈 바닥부분|목신경 앞가지(C1–C3)|Longus capitis muscle|C3,C4,C5,C6|skull|nk.flex:latant|hid=mandible+hyoid+thyroid+cricoid+aryt.r+aryt.l;foc=skull+C7+C4
+rectus-capitis-anterior|2150|앞머리곧은근|전두직근|C1 가쪽덩이|뒤통수뼈 바닥부분|C1–C2 앞가지|Rectus anterior capitis muscle|C1|skull|hd.flex:ant|
+rectus-capitis-lateralis|2151|가쪽머리곧은근|외측두직근|C1 가로돌기|뒤통수뼈 목정맥돌기|C1–C2 앞가지|Rectus lateralis capitis muscle|C1|skull|hd.lat:post2|
+scalenus-anterior|2152|앞목갈비근|전사각근|C3–C6 가로돌기 앞결절|첫째 갈비뼈 앞목갈비근결절|목신경 앞가지(C4–C6)|Scalenus anterior muscle|C3,C4,C5,C6|rib1.r|nk.lat,rib1.up|pathskip=1
+scalenus-medius|2153|중간목갈비근|중사각근|C2–C7 가로돌기 뒤결절|첫째 갈비뼈(빗장밑동맥고랑 뒤)|목신경 앞가지(C3–C8)|Scalenus medius muscle|C2,C3,C4,C5,C6,C7|rib1.r|nk.lat,rib1.up|pathskip=1
+scalenus-posterior|2154|뒤목갈비근|후사각근|C4–C6 가로돌기 뒤결절|둘째 갈비뼈 바깥면|목신경 앞가지(C6–C8)|Scalenus posterior muscle|C4,C5,C6|rib2.r|nk.lat,rib1.up|pathskip=1
+@목뿔뼈 주위
+digastric|2160|두힘살근|악이복근|앞힘살: 아래턱뼈 두힘살근오목 / 뒤힘살: 관자뼈 꼭지패임|중간힘줄이 목뿔뼈에 고리로 붙음|앞힘살: 턱목뿔근신경(CN V3) / 뒤힘살: 얼굴신경(CN VII)|Anterior belly of digastric muscle;Posterior belly of digastric muscle;Intermediate tendon of digastric muscle|skull,mandible|hyoid|hy.up,jaw.open|pathskip=1;str=*~0;fs=jaw.open~y-
+stylohyoid|2164|붓목뿔근|경돌설골근|관자뼈 붓돌기|목뿔뼈 몸통|얼굴신경(CN VII)|Stylohyoid muscle|skull|hyoid|hy.back|pathskip=1
+mylohyoid|2165|턱목뿔근|악설골근|아래턱뼈 턱목뿔근선|목뿔뼈 몸통, 정중 솔기|턱목뿔근신경(CN V3)|Mylohyoid muscle|mandible|hyoid|hy.up,jaw.open:jawinf|pathskip=1;cutjaw=1;str=*~0;fs=*~y+;fd=*~z-
+geniohyoid|2166|턱끝목뿔근|이설골근|아래턱뼈 아래턱끝가시|목뿔뼈 몸통 앞면|C1(혀밑신경을 따라감)|Geniohyoid muscle|mandible|hyoid|hy.ant,jaw.open:jawinf|pathskip=1;cutjaw=1
+sternohyoid|2168|복장목뿔근|흉골설골근|복장뼈자루 뒤면, 빗장뼈 안쪽 끝|목뿔뼈 몸통 아래모서리|목신경고리(C1–C3)|Sternohyoid muscle|sternum|hyoid|hy.dn|pathskip=1
+omohyoid|2169|어깨목뿔근|견갑설골근|어깨뼈 위모서리|목뿔뼈 몸통 아래모서리|목신경고리(C1–C3)|Omohyoid muscle|scap.r|hyoid|hy.dn|pathskip=1;via=clav.r
+sternothyroid|2173|복장방패근|흉골갑상근|복장뼈자루 뒤면, 첫째 갈비연골|방패연골 빗선|목신경고리(C1–C3)|Sternothyroid muscle|sternum|thyroid|thy.dn|pathskip=1
+thyrohyoid|2174|방패목뿔근|갑상설골근|방패연골 빗선|목뿔뼈 큰뿔과 몸통|C1(혀밑신경을 따라감)|Thyrohyoid muscle|thyroid|hyoid|thy.up|pathskip=1
+@씹기근육
+masseter|2105|깨물근|교근|광대활|아래턱뼈가지와 턱뼈각 바깥면|깨물근신경(CN V3)|Superficial part of masseter;Deep part of masseter|skull|mandible|jaw.close|
+temporalis|2108|관자근|측두근|관자우묵, 관자근막|아래턱뼈 근육돌기, 가지 앞모서리|깊은관자신경(CN V3)|Temporalis muscle|skull|mandible|jaw.close,jaw.ret|
+lateral-pterygoid|2109|가쪽날개근|외측익돌근|위갈래: 나비뼈 큰날개 / 아래갈래: 가쪽날개판 가쪽면|아래턱뼈목 날개근오목, 관절원반|가쪽날개근신경(CN V3)|Superior head of lateral pterygoid muscle;Inferior head of lateral pterygoid muscle|skull|mandible|jaw.prot,jaw.latc,jaw.open|cutjaw=1;str=*~0
+medial-pterygoid|2113|안쪽날개근|내측익돌근|가쪽날개판 안쪽면, 위턱뼈결절|아래턱뼈각 안쪽면|안쪽날개근신경(CN V3)|Medial pterygoid muscle|skull|mandible|jaw.close,jaw.prot,jaw.latc|cutjaw=1
+@얼굴표정
+frontalis|2056|이마힘살근|전두근|머리덮개널힘줄|눈썹과 이마 피부|얼굴신경 관자가지(CN VII)|Frontalis muscle|skull|skull|soft:browup|
+occipitalis|2057|뒤통수힘살근|후두근|뒤통수뼈 맨위목덜미선, 관자뼈 꼭지돌기|머리덮개널힘줄|얼굴신경 뒤귓바퀴가지(CN VII)|Occipitalis muscle|skull|skull|soft:scalpback|
+temporoparietalis|2058|관자마루근|측두두정근|관자근막, 귀 위쪽|머리덮개널힘줄 가쪽|얼굴신경 관자가지(CN VII)|Temporoparietalis muscle|skull|skull|soft:scalplat|
+procerus|2061|눈살근|비근근|코뼈 아래쪽 근막|눈썹 사이 피부|얼굴신경 광대·볼가지(CN VII)|Procerus muscle|skull|skull|soft:procerus|
+corrugator-supercilii|2071|눈썹주름근|추미근|이마뼈 눈썹활 안쪽 끝|눈썹 중간 피부|얼굴신경 관자가지(CN VII)|Corrugator supercilii|skull|skull|soft:corrugator|
+depressor-supercilii|2072|눈썹내림근|미하제근|이마뼈 코부분(안쪽눈구석 위)|눈썹 안쪽 피부|얼굴신경(CN VII)|proc:depsuper|skull|skull|soft:depsuper|
+orbicularis-oculi|2066|눈둘레근|안륜근|안쪽눈구석인대, 눈확 안쪽모서리|눈꺼풀, 눈 주위 피부|얼굴신경 관자·광대가지(CN VII)|Orbital part of orbicularis oculi;Palpebral part of orbicularis oculi|skull|skull|soft:eyeclose|
+nasalis|2062|코근|비근|위턱뼈(송곳니·앞니 위)|콧등널힘줄(가로부분), 콧방울연골(콧방울부분)|얼굴신경 볼가지(CN VII)|Nasalis muscle|skull|skull|soft:nasalis|
+depressor-septi-nasi|2065|코중격내림근|비중격하제근|위턱뼈 앞니오목|코중격 움직임부분|얼굴신경 볼가지(CN VII)|Depressor septi nasi|skull|skull|soft:depsepti|
+levator-labii-superioris-alaeque-nasi|2082|위입술콧방울올림근|상순비익거근|위턱뼈 이마돌기|콧방울, 위입술 피부|얼굴신경 광대·볼가지(CN VII)|Levator nasolabialis|skull|skull|soft:llsan|
+levator-labii-superioris|2081|위입술올림근|상순거근|눈확아래모서리(위턱뼈)|위입술 피부|얼굴신경 광대·볼가지(CN VII)|Levator labii superioris|skull|skull|soft:lls|
+zygomaticus-minor|2080|작은광대근|소관골근|광대뼈 앞면|위입술 피부|얼굴신경 광대·볼가지(CN VII)|Zygomaticus minor muscle|skull|skull|soft:zmin|
+zygomaticus-major|2079|큰광대근|대관골근|광대뼈 가쪽면|입꼬리(볼굴대)|얼굴신경 광대·볼가지(CN VII)|Zygomaticus major muscle|skull|skull|soft:smile|
+levator-anguli-oris|2084|입꼬리올림근|구각거근|위턱뼈 송곳니오목|입꼬리(볼굴대)|얼굴신경 광대·볼가지(CN VII)|Levator anguli oris|skull|skull|soft:lao|
+risorius|2078|입꼬리당김근|소근|깨물근막, 귀밑샘근막|입꼬리(볼굴대)|얼굴신경 볼가지(CN VII)|Risorius muscle|skull|skull|soft:risorius|
+buccinator|2086|볼근|협근|위턱뼈·아래턱뼈 이틀돌기, 날개아래턱솔기|입꼬리, 입둘레근|얼굴신경 볼가지(CN VII)|Bucinator|skull|skull|soft:buccinator|
+orbicularis-oris|2073|입둘레근|구륜근|볼굴대, 위턱뼈·아래턱뼈 앞니부위|입술 피부와 점막|얼굴신경 볼·턱모서리가지(CN VII)|Orbicularis oris muscle|skull|skull|soft:pucker|
+depressor-anguli-oris|2076|입꼬리내림근|구각하제근|아래턱뼈 빗선|입꼬리(볼굴대)|얼굴신경 턱모서리가지(CN VII)|Depressor anguli oris|mandible|mandible|soft:frown|
+transversus-menti|2077|턱끝가로근|이횡근|입꼬리내림근 안쪽 섬유|턱 아래에서 반대쪽 섬유와 만남|얼굴신경 턱모서리가지(CN VII)|proc:transmenti|mandible|mandible|soft:transmenti|note=사람에 따라 없을 수 있다.
+depressor-labii-inferioris|2083|아랫입술내림근|하순하제근|아래턱뼈 빗선 앞쪽|아랫입술 피부|얼굴신경 턱모서리가지(CN VII)|Depressor labii inferioris|mandible|mandible|soft:lipdown|
+mentalis|2087|턱끝근|이근|아래턱뼈 앞니오목|턱끝 피부|얼굴신경 턱모서리가지(CN VII)|Mentalis muscle|mandible|mandible|soft:mentalis|
+@귀
+auricularis-anterior|2089|앞귓바퀴근|전이개근|관자근막 앞쪽|귓바퀴둘레가시|얼굴신경 관자가지(CN VII)|proc:auriant|skull|skull|soft:earant|
+auricularis-superior|2090|위귓바퀴근|상이개근|머리덮개널힘줄|귓바퀴 뒤면 위쪽|얼굴신경 관자가지(CN VII)|proc:aurisup|skull|skull|soft:earsup|
+auricularis-posterior|2091|뒤귓바퀴근|후이개근|관자뼈 꼭지돌기|귓바퀴 뒤면(귀조가비융기)|얼굴신경 뒤귓바퀴가지(CN VII)|proc:auripost|skull|skull|soft:earpost|
+helicis-major|2093|큰귀둘레근|대이륜근|귀둘레가시|귀둘레 앞쪽 모서리|얼굴신경(CN VII)|proc:helmaj|skull|skull|soft:earint|
+helicis-minor|2094|작은귀둘레근|소이륜근|귀둘레다리 바닥|귀둘레다리|얼굴신경(CN VII)|proc:helmin|skull|skull|soft:earint|
+tragicus|2095|귀구슬근|이주근|귀구슬 바깥면 아래|귀구슬 바깥면 위|얼굴신경(CN VII)|proc:tragicus|skull|skull|soft:earint|
+pyramidalis-auriculae|2097|귀세모근|이개추체근|귀구슬|귀둘레가시|얼굴신경(CN VII)|proc:pyrauri|skull|skull|soft:earint|note=귀구슬근에서 이어지는 변이성 섬유다.
+antitragicus|2098|맞구슬근|대이주근|맞구슬|귀둘레꼬리·맞둘레|얼굴신경(CN VII)|proc:antitrag|skull|skull|soft:earint|
+transversus-auriculae|2099|귓바퀴가로근|이개횡근|귀조가비융기(귓바퀴 뒤면)|배오목융기|얼굴신경 뒤귓바퀴가지(CN VII)|proc:transauri|skull|skull|soft:earintb|
+obliquus-auriculae|2100|귓바퀴빗근|이개사근|귀조가비융기 위쪽(뒤면)|세모오목융기|얼굴신경 뒤귓바퀴가지(CN VII)|proc:oblauri|skull|skull|soft:earintb|
+tensor-tympani|2102|고막긴장근|고막장근|귀관 연골부분, 나비뼈 큰날개, 자신의 뼈관|망치뼈자루 위쪽|안쪽날개근신경 가지(CN V3)|proc:tensortymp|skull|skull|soft:tensortymp|
+stapedius|2103|등자근|등골근|고실 뒤벽 피라미드융기|등자뼈목|얼굴신경(CN VII)|proc:stapedius|skull|skull|soft:stapedius|
+@눈
+rectus-superior|2042|위곧은근|상직근|온힘줄고리|공막 위쪽(가장자리 뒤 약 7.7 mm)|눈돌림신경 위가지(CN III)|Superior rectus muscle|skull|eye.r|eye.up|
+rectus-inferior|2043|아래곧은근|하직근|온힘줄고리|공막 아래쪽(가장자리 뒤 약 6.5 mm)|눈돌림신경 아래가지(CN III)|Inferior rectus muscle|skull|eye.r|eye.down|
+rectus-medialis|2044|안쪽곧은근|내직근|온힘줄고리|공막 안쪽(가장자리 뒤 약 5.5 mm)|눈돌림신경 아래가지(CN III)|Medial rectus muscle|skull|eye.r|eye.add|
+rectus-lateralis|2045|가쪽곧은근|외직근|온힘줄고리|공막 가쪽(가장자리 뒤 약 6.9 mm)|갓돌림신경(CN VI)|Lateral rectus muscle|skull|eye.r|eye.abd|
+obliquus-superior-bulbi|2048|위빗근|상사근|나비뼈 몸통(온힘줄고리 위안쪽)|도르래를 돌아 공막 위뒤가쪽|도르래신경(CN IV)|Superior oblique muscle|skull|eye.r|eye.int,eye.downadd|
+obliquus-inferior-bulbi|2051|아래빗근|하사근|눈확바닥 앞안쪽(위턱뼈)|공막 아래뒤가쪽|눈돌림신경 아래가지(CN III)|Inferior oblique muscle|skull|eye.r|eye.ext,eye.upadd|
+levator-palpebrae-superioris|2052|위눈꺼풀올림근|상안검거근|나비뼈 작은날개(시각신경관 위)|위눈꺼풀판, 위눈꺼풀 피부|눈돌림신경 위가지(CN III)|Levator palpebrae superioris|skull|lid.r|eye.lid|
+@혀
+genioglossus|2117|턱끝혀근|이설근|아래턱뼈 위턱끝가시|혀 전체, 목뿔뼈 몸통|혀밑신경(CN XII)|Genioglossus muscle|mandible|hyoid|soft:tongueout|
+hyoglossus|2118|목뿔혀근|설골설근|목뿔뼈 큰뿔과 몸통|혀 옆면|혀밑신경(CN XII)|Hyoglossus muscle|hyoid|hyoid|soft:tonguedown|note=TA2의 연골혀근·큰뿔혀근은 이 근육의 부분으로 함께 묶었다.
+styloglossus|2121|붓혀근|경돌설근|관자뼈 붓돌기, 붓턱인대|혀 옆면과 아래면|혀밑신경(CN XII)|proc:styloglossus|skull|skull|soft:tongueback|
+superior-longitudinal|2122|혀위세로근|상종설근|혀뿌리 점막밑층, 혀중격|혀끝과 혀모서리|혀밑신경(CN XII)|proc:suplong|hyoid|hyoid|soft:tipup|
+inferior-longitudinal|2123|혀아래세로근|하종설근|혀뿌리, 목뿔뼈|혀끝 아래면|혀밑신경(CN XII)|proc:inflong|hyoid|hyoid|soft:tipdown|
+transversus-linguae|2124|혀가로근|횡설근|혀중격|혀 옆모서리|혀밑신경(CN XII)|proc:translin|hyoid|hyoid|soft:tonguenarrow|
+verticalis-linguae|2125|혀수직근|수직설근|혀등 점막밑층|혀 아래면|혀밑신경(CN XII)|proc:vertlin|hyoid|hyoid|soft:tongueflat|
+@물렁입천장·인두
+levator-veli-palatini|2128|입천장올림근|구개거근|관자뼈 바위부분, 귀관 연골|입천장널힘줄|미주신경 인두가지(CN X)|proc:lvp|skull|skull|soft:palup|
+tensor-veli-palatini|2129|입천장긴장근|구개장근|나비뼈 배오목·가시, 귀관 연골|날개갈고리를 돌아 입천장널힘줄|안쪽날개근신경(CN V3)|proc:tvp|skull|skull|soft:paltense|
+musculus-uvulae|2130|목젖근|구개수근|뒤코가시, 입천장널힘줄|목젖 점막|미주신경 인두가지(CN X)|proc:uvulae|skull|skull|soft:uvula|
+palatoglossus|2131|입천장혀근|구개설근|입천장널힘줄|혀 옆면|미주신경 인두가지(CN X)|proc:palatoglossus|skull|skull|soft:palglo|
+palatopharyngeus|2132|입천장인두근|구개인두근|단단입천장 뒤모서리, 입천장널힘줄|방패연골 뒤모서리, 인두벽|미주신경 인두가지(CN X)|Palatopharyngeus muscle|skull|thyroid|soft:pharup|
+stylopharyngeus|2190|붓인두근|경돌인두근|관자뼈 붓돌기 안쪽면|방패연골 뒤모서리, 인두벽|혀인두신경(CN IX)|Stylopharyngeus muscle|skull|thyroid|soft:pharup|
+salpingopharyngeus|2191|귀관인두근|이관인두근|귀관 연골 아래쪽|입천장인두근과 합쳐져 인두벽|미주신경 인두가지(CN X)|proc:salpingo|skull|thyroid|soft:pharup|
+superior-pharyngeal-constrictor|2179|위인두수축근|상인두수축근|날개갈고리, 날개아래턱솔기, 아래턱뼈|인두결절, 인두솔기|미주신경 인두가지(CN X)|Superior pharyngeal constrictor|skull|skull|soft:pcsup|
+middle-pharyngeal-constrictor|2184|중간인두수축근|중인두수축근|목뿔뼈 큰뿔·작은뿔, 붓목뿔인대|인두솔기|미주신경 인두가지(CN X)|Middle pharyngeal constrictor|hyoid|hyoid|soft:pcmid|
+inferior-pharyngeal-constrictor|2187|아래인두수축근|하인두수축근|방패연골 빗선, 반지연골 옆면|인두솔기|미주신경 인두가지(CN X)|Inferior pharyngeal constrictor|thyroid|thyroid|soft:pcinf|
+@후두
+cricothyroid|2193|반지방패근|윤상갑상근|반지연골 활 앞가쪽|방패연골 아래모서리·아래뿔|위후두신경 바깥가지(CN X)|Straight part of cricothyroid muscle;Oblique part of cricothyroid muscle|cricoid|thyroid|lar.tense|pathskip=1
+posterior-cricoarytenoid|2196|뒤반지모뿔근|후윤상피열근|반지연골판 뒤면|모뿔연골 근육돌기|되돌이후두신경(CN X)|Posterior crico-arytenoid muscle|cricoid|aryt.r|lar.abd|
+lateral-cricoarytenoid|2198|가쪽반지모뿔근|외측윤상피열근|반지연골 활 위모서리|모뿔연골 근육돌기|되돌이후두신경(CN X)|Lateral crico-arytenoid muscle|cricoid|aryt.r|lar.add|
+thyroarytenoid|2199|방패모뿔근|갑상피열근|방패연골 뒤면|모뿔연골 앞가쪽면|되돌이후두신경(CN X)|External part of thyro-arytenoid muscle;Thyro-epiglottic part of thyro-arytenoid muscle|thyroid|aryt.r|lar.relax|pathskip=1
+vocalis|2202|성대근|성대근|방패연골각 뒤면|모뿔연골 성대돌기|되돌이후두신경(CN X)|proc:vocalis|thyroid|aryt.r|lar.vocalis|pathskip=1
+oblique-arytenoid|2203|빗모뿔근|사피열근|모뿔연골 근육돌기|반대쪽 모뿔연골 꼭대기(모뿔후두덮개부분으로 이어짐)|되돌이후두신경(CN X)|Ary-epiglottic part of oblique arytenoid muscle;proc:oblary|aryt.r|aryt.l|lar.close|
+transverse-arytenoid|2205|가로모뿔근|횡피열근|한쪽 모뿔연골 뒤면|반대쪽 모뿔연골 뒤면|되돌이후두신경(CN X)|Transverse arytenoid muscle|aryt.r|aryt.l|lar.close|mid=1
