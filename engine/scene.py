@@ -4,7 +4,7 @@ R_ARM=['clav.r','scap.r','hum.r','uln.r','rad.r','hand.r','mc4.r','mc5.r','mc1.r
 R_LEG=['fem.r','pat.r','tib.r','tal.r','foot.r','tp1.r','td1.r']+[f't{a}{k}.r' for k in range(2,6) for a in 'pmd']
 AX=SPINE+['pelvis','sternum','skull','mandible','hyoid','thyroid','cricoid','aryt.r','aryt.l']+[f'rib{i}.{d}' for i in range(1,13) for d in 'rl']
 SHOW=dict(arm=AX+R_ARM+['clav.l','scap.l'],fore=['hum.r','uln.r','rad.r']+R_ARM[5:],shortfore=['hum.r','uln.r','rad.r']+R_ARM[5:],hand=['uln.r','rad.r']+R_ARM[5:],leg=['pelvis','L5','L4','L3','L2','L1','T12']+R_LEG,shank=['fem.r']+R_LEG[1:],foot=['tib.r']+R_LEG[3:],trunk=AX+['clav.r','clav.l','scap.r','scap.l','hum.r','hum.l','fem.r','fem.l'],head=AX+['clav.r','clav.l','scap.r','scap.l','hum.r','hum.l'],skull=['skull','mandible','hyoid','C1','C2','C3','C4'])
-ALIAS=dict(post2=(.35,-1,.12),hipin=(-.35,1,-.2),jawinf=(.75,.7,.75),antmed2=(-.12,1,-.05),medv=(-1,.35,-.05),med2=(-.55,1,-.05),inflat=(.45,.3,1),postmed=(-.75,-1,-.05))
+ALIAS=dict(obt=(.15,-1,-.55),medarm=(-.8,.75,-.1),jawinf2=(.25,.75,1),post2=(.35,-1,.12),hipin=(-.35,1,-.2),jawinf=(.75,.7,.75),antmed2=(-.12,1,-.05),medv=(-1,.35,-.05),med2=(-.55,1,-.05),inflat=(.45,.3,1),postmed=(-.75,-1,-.05))
 def trackpt(B,k):
     J=B.J; V=B.V
     def tip(b,ref): v=V(b); return v[((v-ref)**2).sum(1).argmax()]

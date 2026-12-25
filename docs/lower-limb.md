@@ -1,6 +1,6 @@
 # 다리
 
-근육 카드 52개, 작용 89개. [처음으로](../README.md)
+근육 카드 52개, 작용 95개. [처음으로](../README.md)
 
 바로가기: [엉덩이·골반](#엉덩이골반), [넙다리](#넙다리), [종아리](#종아리), [발](#발)
 
@@ -52,9 +52,13 @@
 - 닿는곳: 엉덩정강근막띠, 넙다리뼈 볼기근거친면
 - 신경: 아래볼기신경(L5–S2)
 
-| 엉덩관절 폄 (고관절 신전) | 엉덩관절 가쪽돌림 (고관절 외회전) |
-|---|---|
-| <img src="../gif/gluteus-maximus--hip-ext.gif" width="260" loading="lazy" alt="큰볼기근: 엉덩관절 폄 (고관절 신전)"> | <img src="../gif/gluteus-maximus--hip-erot.gif" width="260" loading="lazy" alt="큰볼기근: 엉덩관절 가쪽돌림 (고관절 외회전)"> |
+| 엉덩관절 폄 (고관절 신전) | 엉덩관절 가쪽돌림 (고관절 외회전) | 엉덩관절 벌림 (고관절 외전) · 위섬유 |
+|---|---|---|
+| <img src="../gif/gluteus-maximus--hip-ext.gif" width="260" loading="lazy" alt="큰볼기근: 엉덩관절 폄 (고관절 신전)"> | <img src="../gif/gluteus-maximus--hip-erot.gif" width="260" loading="lazy" alt="큰볼기근: 엉덩관절 가쪽돌림 (고관절 외회전)"> | <img src="../gif/gluteus-maximus--hip-abd.gif" width="260" loading="lazy" alt="큰볼기근: 엉덩관절 벌림 (고관절 외전)"> |
+
+| 엉덩관절 모음 (고관절 내전) · 아래섬유 |
+|---|
+| <img src="../gif/gluteus-maximus--hip-add.gif" width="260" loading="lazy" alt="큰볼기근: 엉덩관절 모음 (고관절 내전)"> |
 
 ### 중간볼기근 (중둔근)
 
@@ -67,6 +71,10 @@
 | 엉덩관절 벌림 (고관절 외전) | 한 발 서기에서 골반 수평 유지 | 엉덩관절 안쪽돌림 (고관절 내회전) · 앞섬유 |
 |---|---|---|
 | <img src="../gif/gluteus-medius--hip-abd.gif" width="260" loading="lazy" alt="중간볼기근: 엉덩관절 벌림 (고관절 외전)"> | <img src="../gif/gluteus-medius--hip-stab.gif" width="260" loading="lazy" alt="중간볼기근: 한 발 서기에서 골반 수평 유지"> | <img src="../gif/gluteus-medius--hip-irotn.gif" width="260" loading="lazy" alt="중간볼기근: 엉덩관절 안쪽돌림 (고관절 내회전)"> |
+
+| 엉덩관절 가쪽돌림 (고관절 외회전) · 뒤섬유 | 엉덩관절 폄 (고관절 신전) · 뒤섬유 |
+|---|---|
+| <img src="../gif/gluteus-medius--hip-erot.gif" width="260" loading="lazy" alt="중간볼기근: 엉덩관절 가쪽돌림 (고관절 외회전)"> | <img src="../gif/gluteus-medius--hip-ext.gif" width="260" loading="lazy" alt="중간볼기근: 엉덩관절 폄 (고관절 신전)"> |
 
 ### 작은볼기근 (소둔근)
 
@@ -252,9 +260,9 @@
 - 닿는곳: 넙다리뼈 거친선 중간 1/3
 - 신경: 폐쇄신경 앞가지(L2–L4)
 
-| 엉덩관절 모음 (고관절 내전) |
-|---|
-| <img src="../gif/adductor-longus--hip-add.gif" width="260" loading="lazy" alt="긴모음근: 엉덩관절 모음 (고관절 내전)"> |
+| 엉덩관절 모음 (고관절 내전) | 엉덩관절 굽힘 (고관절 굴곡) |
+|---|---|
+| <img src="../gif/adductor-longus--hip-add.gif" width="260" loading="lazy" alt="긴모음근: 엉덩관절 모음 (고관절 내전)"> | <img src="../gif/adductor-longus--hip-flexa.gif" width="260" loading="lazy" alt="긴모음근: 엉덩관절 굽힘 (고관절 굴곡)"> |
 
 ### 짧은모음근 (단내전근)
 
@@ -264,9 +272,9 @@
 - 닿는곳: 넙다리뼈 두덩근선, 거친선 위쪽
 - 신경: 폐쇄신경(L2–L4)
 
-| 엉덩관절 모음 (고관절 내전) |
-|---|
-| <img src="../gif/adductor-brevis--hip-add.gif" width="260" loading="lazy" alt="짧은모음근: 엉덩관절 모음 (고관절 내전)"> |
+| 엉덩관절 모음 (고관절 내전) | 엉덩관절 굽힘 (고관절 굴곡) |
+|---|---|
+| <img src="../gif/adductor-brevis--hip-add.gif" width="260" loading="lazy" alt="짧은모음근: 엉덩관절 모음 (고관절 내전)"> | <img src="../gif/adductor-brevis--hip-flexa.gif" width="260" loading="lazy" alt="짧은모음근: 엉덩관절 굽힘 (고관절 굴곡)"> |
 
 ### 큰모음근 (대내전근)
 
@@ -570,21 +578,21 @@
 - 닿는곳: 새끼발가락 첫마디뼈 바닥 가쪽
 - 신경: 가쪽발바닥신경(S1–S3)
 
-| 새끼발가락 벌림 (소지 외전) |
+| 새끼발가락 벌림 (제5족지 외전) |
 |---|
-| <img src="../gif/abductor-digiti-minimi-pedis--t5-abd.gif" width="260" loading="lazy" alt="새끼벌림근(발): 새끼발가락 벌림 (소지 외전)"> |
+| <img src="../gif/abductor-digiti-minimi-pedis--t5-abd.gif" width="260" loading="lazy" alt="새끼벌림근(발): 새끼발가락 벌림 (제5족지 외전)"> |
 
 ### 짧은새끼굽힘근(발) (단소지굴근(발))
 
-*Flexor digiti minimi pedis pedis* / Flexor digiti minimi of foot
+*Flexor digiti minimi pedis* / Flexor digiti minimi of foot
 
 - 이는곳: 다섯째 발허리뼈 바닥
 - 닿는곳: 새끼발가락 첫마디뼈 바닥
 - 신경: 가쪽발바닥신경(S2–S3)
 
-| 새끼발가락 굽힘 (소지 굴곡) |
+| 새끼발가락 굽힘 (제5족지 굴곡) |
 |---|
-| <img src="../gif/flexor-digiti-minimi-pedis--t5-flex.gif" width="260" loading="lazy" alt="짧은새끼굽힘근(발): 새끼발가락 굽힘 (소지 굴곡)"> |
+| <img src="../gif/flexor-digiti-minimi-pedis--t5-flex.gif" width="260" loading="lazy" alt="짧은새끼굽힘근(발): 새끼발가락 굽힘 (제5족지 굴곡)"> |
 
 ### 짧은발가락굽힘근 (단지굴근)
 

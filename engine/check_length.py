@@ -59,7 +59,7 @@ def skel(x):
     try:
         mo=spec(B,m,a); mu=muscles(B,m,code=a['code']); w=None
         if a.get('fib'):
-            y=mu.v[:,1]; q=np.quantile(y,[.30,.52]); w=np.clip((q[1]-y)/(q[1]-q[0]),0,1); w=w if a['fib']=='ant' else 1-w
+            w=partw(B,mu,a['fib'])
         q0,q1=mo.get('q0',{}),mo['q1']; P=lambda q:mu.deform(B.pose(q)); S_=fibres(B,m,mu,a['code'])
         mix=lambda e:{k:(q0.get(k,0)*(1-e)+q1.get(k,q0.get(k,0))*e if k!='_fix' else q1.get(k,q0.get(k))) for k in {**q0,**q1}}
         pu=pull(B,mu,m,S_,mix); kk=np.array([w[p].mean()>.6 for p in S_]) if w is not None else np.ones(len(S_),bool); pu=pu[kk] if kk.any() else pu

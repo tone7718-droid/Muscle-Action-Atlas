@@ -1,6 +1,6 @@
 # 팔·어깨
 
-근육 카드 56개, 작용 96개. [처음으로](../README.md)
+근육 카드 56개, 작용 98개. [처음으로](../README.md)
 
 바로가기: [어깨·가슴·등](#어깨가슴등), [어깨관절](#어깨관절), [위팔](#위팔), [아래팔 앞칸](#아래팔-앞칸), [아래팔 뒤칸](#아래팔-뒤칸), [손](#손)
 
@@ -133,6 +133,10 @@
 | 어깨뼈 앞쪽기울임 (견갑골 전방경사) | 어깨뼈 벌림 (견갑골 외전·전인) | 어깨뼈 내림 (견갑골 하강) |
 |---|---|---|
 | <img src="../gif/pectoralis-minor--scap-atilt.gif" width="260" loading="lazy" alt="작은가슴근: 어깨뼈 앞쪽기울임 (견갑골 전방경사)"> | <img src="../gif/pectoralis-minor--scap-prot.gif" width="260" loading="lazy" alt="작은가슴근: 어깨뼈 벌림 (견갑골 외전·전인)"> | <img src="../gif/pectoralis-minor--scap-dep.gif" width="260" loading="lazy" alt="작은가슴근: 어깨뼈 내림 (견갑골 하강)"> |
+
+| 어깨뼈 아래쪽돌림 (견갑골 하방회전) |
+|---|
+| <img src="../gif/pectoralis-minor--scap-down.gif" width="260" loading="lazy" alt="작은가슴근: 어깨뼈 아래쪽돌림 (견갑골 하방회전)"> |
 
 ### 빗장밑근 (쇄골하근)
 
@@ -302,9 +306,9 @@
 - 닿는곳: 자뼈 팔꿈치머리
 - 신경: 노신경(C6–C8)
 
-| 팔꿉 폄 (주관절 신전) | 굽힌 팔을 뒤로 당겨 폄 (굴곡 위치에서 신전) |
-|---|---|
-| <img src="../gif/triceps-brachii--elb-ext.gif" width="260" loading="lazy" alt="위팔세갈래근: 팔꿉 폄 (주관절 신전)"> | <img src="../gif/triceps-brachii--sh-extf.gif" width="260" loading="lazy" alt="위팔세갈래근: 굽힌 팔을 뒤로 당겨 폄 (굴곡 위치에서 신전)"> |
+| 팔꿉 폄 (주관절 신전) | 굽힌 팔을 뒤로 당겨 폄 (굴곡 위치에서 신전) | 어깨 모음 (견관절 내전) · 긴갈래 |
+|---|---|---|
+| <img src="../gif/triceps-brachii--elb-ext.gif" width="260" loading="lazy" alt="위팔세갈래근: 팔꿉 폄 (주관절 신전)"> | <img src="../gif/triceps-brachii--sh-extf.gif" width="260" loading="lazy" alt="위팔세갈래근: 굽힌 팔을 뒤로 당겨 폄 (굴곡 위치에서 신전)"> | <img src="../gif/triceps-brachii--sh-add.gif" width="260" loading="lazy" alt="위팔세갈래근: 어깨 모음 (견관절 내전)"> |
 
 ### 팔꿉관절근 (주관절근)
 
@@ -373,7 +377,7 @@
 
 ### 얕은손가락굽힘근 (천지굴근)
 
-*Flexor superficialis digitorum superficialis* / Flexor digitorum superficialis
+*Flexor superficialis digitorum* / Flexor digitorum superficialis
 
 - 이는곳: 위팔자갈래: 안쪽위관절융기, 자뼈 갈고리돌기 / 노갈래: 노뼈 앞면
 - 닿는곳: 둘째~다섯째 손가락 중간마디뼈 옆면

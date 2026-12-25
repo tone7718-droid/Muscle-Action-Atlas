@@ -1,6 +1,6 @@
 # 머리·목
 
-근육 카드 85개, 작용 101개. [처음으로](../README.md)
+근육 카드 85개, 작용 102개. [처음으로](../README.md)
 
 바로가기: [목 앞·옆](#목-앞옆), [목뿔뼈 주위](#목뿔뼈-주위), [씹기근육](#씹기근육), [얼굴표정](#얼굴표정), [귀](#귀), [눈](#눈), [혀](#혀), [물렁입천장·인두](#물렁입천장인두), [후두](#후두)
 
@@ -29,6 +29,10 @@
 | 반대쪽으로 머리 돌림 (대측 회전) | 같은 쪽 목 가쪽굽힘 (동측 측굴) | 목 굽힘 (경추 굴곡) |
 |---|---|---|
 | <img src="../gif/sternocleidomastoid--nk-rotc.gif" width="260" loading="lazy" alt="목빗근: 반대쪽으로 머리 돌림 (대측 회전)"> | <img src="../gif/sternocleidomastoid--nk-lat.gif" width="260" loading="lazy" alt="목빗근: 같은 쪽 목 가쪽굽힘 (동측 측굴)"> | <img src="../gif/sternocleidomastoid--nk-flex.gif" width="260" loading="lazy" alt="목빗근: 목 굽힘 (경추 굴곡)"> |
+
+| 머리 젖힘: 윗목 폄 (두부 신전) |
+|---|
+| <img src="../gif/sternocleidomastoid--hd-exts.gif" width="260" loading="lazy" alt="목빗근: 머리 젖힘: 윗목 폄 (두부 신전)"> |
 
 ### 긴목근 (경장근)
 
@@ -1011,7 +1015,7 @@
 
 ### 가쪽반지모뿔근 (외측윤상피열근)
 
-*Musculus cricoarytendoideus lateralis* / Lateral crico-arytenoid muscle
+*Musculus cricoarytenoideus lateralis* / Lateral crico-arytenoid muscle
 
 - 이는곳: 반지연골 활 위모서리
 - 닿는곳: 모뿔연골 근육돌기

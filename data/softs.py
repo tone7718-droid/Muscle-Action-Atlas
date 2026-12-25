@@ -42,7 +42,7 @@ TG=('Tongue',(.90,.55,.55),1.); PAL=[('Soft palate',(.92,.62,.58),1.),('Uvula of
 TGG=('Tongue',(.90,.55,.55),.38)
 def tongue(k,ko,en,f,arr,jaw=14,**x): S[k]=dict(dict(ko=ko,en=en,joint='tongue',dir=en.lower(),f=f,arr=arr,c=(0,-45,1522),h=62,bones=SKULL+NECK,soft=[TGG]+PAL,q0={'jaw.open':jaw},follow='mandible',**CUT),**x)
 tongue('tongueout','혀 내밀기 (전돌)','Tongue protrusion',[g((0,-30,1528),(0,-15,-1),15),g((0,-55,1536),(0,-15,0),15),g((0,-80,1528),(0,-17,-2),10),('p',(0,-79,1503),11)],[(0,-80,1523)],jaw=18,h=66,c=(0,-55,1516))
-tongue('tonguedown','혀 옆모서리·혀등 내림 (하강)','Tongue depression',[g((0,-46,1540),(0,2,-9),14)],[(0,-48,1546)],view=(1,.35,0))
+tongue('tonguedown','혀 옆모서리·혀등 내림 (하강)','Tongue depression',[g((0,-46,1540),(0,2,-9),14)],[(0,-48,1546)],view=(1,.35,0),keep=['Soft palate','Uvula of palate'])
 tongue('tongueback','혀를 뒤·위로 당김 (후퇴)','Tongue retraction',[g((0,-70,1520),(0,12,5),18),g((0,-38,1530),(0,7,7),13)],[(0,-74,1523)],cut=0,cutsoft=0,side='rl',c=(0,-36,1538),h=74,view=(1,.35,0),bones=['Temporal bone.r','Hyoid bone','Sphenoid bone','Occipital bone'],ghost=['Mandible']+[b for b in SKULL if b.startswith('Lower')])
 tongue('tipup','혀끝을 위·뒤로 말아 올림, 혀 짧아짐','Tip elevation, tongue shortening',[g((0,-75,1520),(0,8,13),12)],[(0,-80,1518)],jaw=18)
 tongue('tipdown','혀끝을 아래로 내림, 혀 짧아짐','Tip depression, tongue shortening',[g((0,-75,1520),(0,6,-9),12)],[(0,-80,1524)],jaw=18)

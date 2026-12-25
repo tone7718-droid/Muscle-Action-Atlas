@@ -1,0 +1,45 @@
+# 검색에만 쓰는 이름. 묶음·별칭|근육 id 들 (쉼표). '접두*' 를 쓸 수 있다.
+장요근 엉덩허리근 iliopsoas|iliacus,psoas-major
+대퇴사두근 넙다리네갈래근 쿼드 quadriceps quadriceps femoris|rectus-femoris,vastus-lateralis,vastus-intermedius,vastus-medialis
+햄스트링 뒤넙다리근 슬굴곡근 hamstring hamstrings|biceps-femoris,semitendinosus,semimembranosus
+회전근개 돌림근띠 로테이터커프 rotator cuff|supraspinatus,infraspinatus,teres-minor,subscapularis
+척추기립근 척주세움근 기립근 erector spinae|iliocostalis-*,longissimus-*,spinalis-*
+대퇴근막긴장근 대퇴근막장근 TFL|tensor-fasciae-latae
+고관절 외회전근 심부 외회전근 deep external rotators|piriformis,obturator-internus,obturator-externus,superior-gemellus,inferior-gemellus,quadratus-femoris
+고관절 내전근 모음근 adductors|pectineus,adductor-longus,adductor-brevis,adductor-magnus,gracilis
+거위발 pes anserinus|sartorius,gracilis,semitendinosus
+하퇴삼두근 종아리세갈래근 triceps surae 아킬레스 calf|gastrocnemius,soleus
+사각근 목갈비근 scalene scalenes|scalenus-*
+능형근 마름근 rhomboids|rhomboid-*
+복근 복부근 abdominals|rectus-abdominis,external-oblique,internal-oblique,transversus-abdominis
+후두하근 뒤통수밑근 suboccipital|rectus-capitis-posterior-*,obliquus-capitis-*
+무지구근 엄지두덩근 thenar|abductor-pollicis-brevis,flexor-pollicis-brevis,opponens-pollicis
+소지구근 새끼두덩근 hypothenar|abductor-digiti-minimi-manus,flexor-digiti-minimi-manus,opponens-digiti-minimi-manus
+골반저근 골반바닥근 항문올림근 항문거근 levator ani pelvic floor|iliococcygeus,pubococcygeus,puborectalis,puboanalis,puboperinealis,puboprostaticus,pubovaginalis
+저작근 씹기근육 muscles of mastication|masseter,temporalis,lateral-pterygoid,medial-pterygoid
+SCM 흉쇄유돌근|sternocleidomastoid
+QL|quadratus-lumborum
+FCR|flexor-carpi-radialis
+FCU|flexor-carpi-ulnaris
+FDS|flexor-digitorum-superficialis
+FDP|flexor-digitorum-profundus
+FPL|flexor-pollicis-longus
+ECRL|extensor-carpi-radialis-longus
+ECRB|extensor-carpi-radialis-brevis
+ECU|extensor-carpi-ulnaris
+EDL|extensor-digitorum-longus
+EHL|extensor-hallucis-longus
+FDL|flexor-digitorum-longus
+FHL|flexor-hallucis-longus
+peroneus longus peroneal|fibularis-longus
+peroneus brevis peroneal|fibularis-brevis
+peroneus tertius|fibularis-tertius
+buccinator|buccinator
+occipitofrontalis epicranius 머리덮개근 뒤통수이마근|frontalis,occipitalis
+levator labii superioris alaeque nasi|levator-labii-superioris-alaeque-nasi
+cervicis splenius cervicis|splenius-colli
+cervicis semispinalis cervicis|semispinalis-colli
+cervicis longissimus cervicis|longissimus-colli
+cervicis iliocostalis cervicis|iliocostalis-colli
+cervicis spinalis cervicis|spinalis-colli
+cervicis multifidus cervicis|multifidus-colli

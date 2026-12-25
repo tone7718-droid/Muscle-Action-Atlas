@@ -14,7 +14,7 @@ def muscles(B,m,mir=False,code=None):
     k=code if code in st else '*' if '*' in st else None
     if k:
         fl=lambda L:[x[:-2]+'.l' if mir and x.endswith('.r') else x for x in L]; mu.use_string(fl(m['o']),fl(m['i']),float(st[k]))
-    mu.endpull=float(m['opt'].get('endpull',0)); return mu
+    mu.endpull=float(m['opt'].get('endpull',0)); mu.sink=float(dict(x.split('~') for x in m['opt'].get('sink','').split(',') if x).get(code,0)); return mu
 def muscles_(B,m,mir=False):
     op=m['opt']; d='l' if mir else 'r'; fl=lambda L:[(x[:-2]+'.l' if x.endswith('.r') else x[:-2]+'.r' if x.endswith('.l') else x) if mir else x for x in L]
     names=[]
@@ -38,17 +38,22 @@ def spec(B,m,a):
     if L('trk'): mo['track']=L('trk')
     mo['gho']=L('gho')
     return mo
+FIB={'ant':'앞섬유','post':'뒤섬유','upper':'위섬유','lower':'아래섬유','long':'긴갈래'}
+def partw(B,mu,fib):
+    """수축하는 섬유의 비중 0..1. ant/post: 앞뒤, upper/lower: 위아래, long: 첫째 메시(긴갈래)"""
+    if fib=='long': n=len(B.o[mu.names[0]]['v']); return (np.arange(len(mu.v))<n).astype(np.float32)
+    y=mu.v[:,1] if fib in('ant','post') else -(mu.v[:,2]+.35*np.abs(mu.v[:,0])); q=np.quantile(y,[.30,.52] if fib in('ant','post') else [.42,.62]); w=np.clip((q[1]-y)/(q[1]-q[0]),0,1)
+    return (w if fib in('ant','upper') else 1-w).astype(np.float32)
 def clip(m,a,out,sheet=False):
     B=G['B']; mo=spec(B,m,a); mus=[muscles(B,m,code=a['code'])]
     fib=a.get('fib')
-    if fib:  # 일부 섬유만 수축: ant/post
-        y=mus[0].v[:,1]; q=np.quantile(y,[.30,.52]); w=np.clip((q[1]-y)/(q[1]-q[0]),0,1); mus[0].part=(w if fib=='ant' else 1-w).astype(np.float32); mus[0].bell=mus[0].bell*mus[0].part
+    if fib: mus[0].part=partw(B,mus[0],fib); mus[0].bell=mus[0].bell*mus[0].part  # 일부 섬유만 수축
     if mo.get('both') and not m['opt'].get('mid'): mus.append(muscles(B,m,True,code=a['code']))
     gh=['Mandible','Lower','Zygomatic'] if m['opt'].get('cutjaw') else mo.get('gho',[])
     hd=[f'rib{i}.{d}' for i in range(1,13) for d in 'rl']+['sternum'] if m['opt'].get('hidebones')=='ribs' else [g for g in R_ARM if g not in('clav.r','scap.r')] if m['opt'].get('hidebones')=='arm' else []
     aux=[Mus(B,['proc_cord.'+d],['thyroid'],['aryt.'+d],nopath=True) for d in 'rl'] if mo.get('cords') else []
     fr,rep=build(B,mus,mo,only=[0,11] if sheet else None,aux=aux,ghost=gh,hide=hd)
-    t1=f"{m['ko']} ({m['old']})" if m['old']!=m['ko'] else m['ko']; cap=mo['ko']+({'ant':' · 앞섬유','post':' · 뒤섬유'}[fib] if fib else ''); r=0
+    t1=f"{m['ko']} ({m['old']})" if m['old']!=m['ko'] else m['ko']; cap=mo['ko']+(' · '+FIB[fib] if fib else ''); r=0
     fs=[frame(im,t1,m['la'],cap,e) for im,e in fr]; n=f"{m['id']}--{a['code'].replace('.','-')}"
     if sheet:
         w=Image.new('RGB',(W*2,H)); w.paste(fs[0],(0,0));w.paste(fs[1],(W,0)); w.resize((W,H//2),Image.LANCZOS).save(f'{out}/{n}.png')

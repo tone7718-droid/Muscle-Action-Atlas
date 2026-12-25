@@ -47,7 +47,7 @@ def sclip(m,a,out,sheet=False,N=12):
             for v,f,mv in carts(B,T,{f'rib{j}.{d}' for j in range(1,13) for d in 'rl'},set()): it.append((v,f,IV*np.float32(.93),c['ribs'],k)); k+=1
         for n,col,al in SL:
             x=o[n]; f=x['f'] if al<1 and not c.get('cutsoft') else cutf(x['v'],x['f'])
-            if len(f): it.append((ap(FT,x['v'] if n.startswith(('Sclera','Cornea')) else field(x['v'],fl,e)).astype(np.float32),f,col,al,9000 if al<1 or x['s']==9 and 'airs' not in n else k)); k+=1
+            if len(f): it.append((ap(FT,x['v'] if n.startswith(('Sclera','Cornea')) else field(x['v'],fl,e if n not in c.get('keep',()) else 0.)).astype(np.float32),f,col,al,9000 if al<1 or x['s']==9 and 'airs' not in n else k)); k+=1
         for mu,b in zip(MU,bell):
             v=field(mu.v,fl,e); v=v+gfx.vnormals(v,mu.f)*(b*min(mu.r,.004)*.28*e*c.get('bulge',1))[:,None]; it.append((ap(FT,v).astype(np.float32),mu.f,mu.color(e),1.,k)); k+=1
         im=Image.fromarray(gfx.render(cam,it))

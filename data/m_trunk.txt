@@ -41,7 +41,7 @@ transversus-thoracis|2315|가슴가로근|흉횡근|복장뼈몸통 아래쪽·�
 levatores-costarum|2308|갈비올림근|늑골거근|C7–T11 가로돌기|한두 마디 아래 갈비뼈(결절과 각 사이)|척수신경 뒤가지(또는 갈비사이신경)|Levatores breves costarum;Levatores longi costarum|C7,T2,T4,T6,T8,T10|rib1.r,rib3.r,rib5.r,rib7.r,rib9.r,rib11.r,rib12.r|rib.upp|via=T1,T3,T5,T7,T9,T11,rib2.r,rib4.r,rib6.r,rib8.r,rib10.r
 diaphragm|2327|가로막|횡격막|칼돌기, 아래쪽 여섯 갈비뼈·갈비연골, L1–L3(가로막다리)|중심널힘줄|가로막신경(C3–C5)|Diaphragm|T12|sternum|soft:diaphragm|mid=1
 @배
-rectus-abdominis|2357|배곧은근|복직근|두덩뼈능선, 두덩결합|칼돌기, 다섯째~일곱째 갈비연골|갈비사이신경(T7–T11), 갈비밑신경(T12)|Rectus abdominis muscle|pelvis|sternum,rib5.r,rib6.r,rib7.r|tr.flex|skip=T5,T6,T7;pathskip=1
+rectus-abdominis|2357|배곧은근|복직근|두덩뼈능선, 두덩결합|칼돌기, 다섯째~일곱째 갈비연골|갈비사이신경(T7–T11), 갈비밑신경(T12)|Rectus abdominis muscle|pelvis|sternum,rib5.r,rib6.r,rib7.r|tr.flex,pv.postr|skip=T5,T6,T7;pathskip=1
 pyramidalis|2363|배세모근|추체근|두덩뼈 앞면|백색선|갈비밑신경(T12)|Pyramidalis muscle|pelvis|pelvis|soft:pyramidalis|note=사람에 따라 없을 수 있다.
 external-oblique|2364|배바깥빗근|외복사근|다섯째~열두째 갈비뼈 바깥면|엉덩뼈능선, 두덩뼈결절, 백색선|갈비사이신경(T7–T11), 갈비밑신경(T12)|External abdominal oblique muscle|rib5.r,rib6.r,rib7.r,rib8.r,rib9.r,rib10.r,rib11.r,rib12.r|pelvis|tr.flex,tr.rotc,tr.lat|pathskip=1;str=tr.rotc~0;fs=tr.rotc~y+;fd=tr.rotc~y-
 internal-oblique|2373|배속빗근|내복사근|등허리근막, 엉덩뼈능선, 샅고랑인대 가쪽|열째~열두째 갈비뼈, 백색선, 두덩뼈빗|갈비사이신경(T7–T11), 갈비밑신경, L1|Internal abdominal oblique muscle|pelvis|rib10.r,rib11.r,rib12.r,rib8.r|tr.flex,tr.roti,tr.lat|pathskip=1;str=tr.roti~0;fs=tr.roti~y+;fd=tr.roti~y-

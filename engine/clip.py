@@ -71,13 +71,15 @@ class Mus:
         eo=Do[go,n]; ei=Di[gi,n]; d1=eo[sa]*(1-ro[:,None])+eo*ro[:,None]; d2=ei[sb]*(1-ri[:,None])+ei*ri[:,None]
         for _ in range(8): d1=s.A@d1; d2=s.A@d2
         return v+d1*(1-u[:,None])+d2*u[:,None]
-    endpull=0.
+    endpull=0.; sink=0.
     def pullend(s,v,act):
         """닿는곳이 뼈가 아니라 힘줄인 근육(발바닥네모근): 앞쪽 끝을 뒤로 당긴다 (mm)"""
         if not s.endpull: return v
         y=s.v[:,1]; w=(y.max()-y)/np.ptp(y); return v+(w*s.endpull*act/1000)[:,None]*np.array([0,1.,0])
     def at(s,T,act):
         v=s.pullend(s.deform(T),act)
+        if s.sink:  # 뼈 뒤로 비치지 않도록 닿는곳 쪽을 가슴우리 안쪽으로 조금 넣는다 (mm)
+            w=np.clip((s.t-.45)/.35,0,1); w=w*w*(3-2*w); d=s.B.thorax()[0]-v; d[:,2]=0; d/=np.linalg.norm(d,axis=1,keepdims=True); v=v+d*(w*s.sink*act/1000)[:,None]
         n=gfx.vnormals(v,s.f); return (v+n*(s.bell*s.r*.30*s.bulge*act)[:,None]).astype(np.float32)
     part=None
     def color(s,act):

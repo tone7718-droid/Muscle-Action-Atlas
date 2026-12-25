@@ -1,6 +1,6 @@
 @목 앞·옆
 platysma|2147|넓은목근|광경근|큰가슴근·어깨세모근 덮는 근막|아래턱뼈 아래모서리, 아래얼굴 피부|얼굴신경 목가지(CN VII)|Platysma|clav.r,rib2.r|mandible|soft:platysma,jaw.open|
-sternocleidomastoid|2156|목빗근|흉쇄유돌근|복장갈래: 복장뼈자루 / 빗장갈래: 빗장뼈 안쪽 1/3|관자뼈 꼭지돌기, 위목덜미선 가쪽|더부신경(CN XI), C2–C3|Sternocleidomastoid muscle|sternum,clav.r|skull|nk.rotc,nk.lat,nk.flex|pathskip=1
+sternocleidomastoid|2156|목빗근|흉쇄유돌근|복장갈래: 복장뼈자루 / 빗장갈래: 빗장뼈 안쪽 1/3|관자뼈 꼭지돌기, 위목덜미선 가쪽|더부신경(CN XI), C2–C3|Sternocleidomastoid muscle|sternum,clav.r|skull|nk.rotc,nk.lat,nk.flex,hd.exts|pathskip=1;str=hd.exts~0
 longus-colli|2148|긴목근|경장근|C3–T3 척추뼈몸통, C3–C5 가로돌기|C1 앞결절, C2–C4 몸통, C5–C6 가로돌기|목신경 앞가지(C2–C6)|Longus colli muscle|T3,T1,C6,C5|C1,C2,C3|nk.flex:ant|
 longus-capitis|2149|긴머리근|두장근|C3–C6 가로돌기 앞결절|뒤통수뼈 바닥부분|목신경 앞가지(C1–C3)|Longus capitis muscle|C3,C4,C5,C6|skull|nk.flex:latant|hid=mandible+hyoid+thyroid+cricoid+aryt.r+aryt.l;foc=skull+C7+C4
 rectus-capitis-anterior|2150|앞머리곧은근|전두직근|C1 가쪽덩이|뒤통수뼈 바닥부분|C1–C2 앞가지|Rectus anterior capitis muscle|C1|skull|hd.flex:ant|
@@ -20,7 +20,7 @@ thyrohyoid|2174|방패목뿔근|갑상설골근|방패연골 빗선|목뿔뼈 �
 @씹기근육
 masseter|2105|깨물근|교근|광대활|아래턱뼈가지와 턱뼈각 바깥면|깨물근신경(CN V3)|Superficial part of masseter;Deep part of masseter|skull|mandible|jaw.close|
 temporalis|2108|관자근|측두근|관자우묵, 관자근막|아래턱뼈 근육돌기, 가지 앞모서리|깊은관자신경(CN V3)|Temporalis muscle|skull|mandible|jaw.close,jaw.ret|
-lateral-pterygoid|2109|가쪽날개근|외측익돌근|위갈래: 나비뼈 큰날개 / 아래갈래: 가쪽날개판 가쪽면|아래턱뼈목 날개근오목, 관절원반|가쪽날개근신경(CN V3)|Superior head of lateral pterygoid muscle;Inferior head of lateral pterygoid muscle|skull|mandible|jaw.prot,jaw.latc,jaw.open|cutjaw=1;str=*~0
+lateral-pterygoid|2109|가쪽날개근|외측익돌근|위갈래: 나비뼈 큰날개 / 아래갈래: 가쪽날개판 가쪽면|아래턱뼈목 날개근오목, 관절원반|가쪽날개근신경(CN V3)|Superior head of lateral pterygoid muscle;Inferior head of lateral pterygoid muscle|skull|mandible|jaw.prot,jaw.latc:jawinf2,jaw.open|cutjaw=1;str=*~0;hid=jaw.latc~C1+C2+C3+C4+hyoid
 medial-pterygoid|2113|안쪽날개근|내측익돌근|가쪽날개판 안쪽면, 위턱뼈결절|아래턱뼈각 안쪽면|안쪽날개근신경(CN V3)|Medial pterygoid muscle|skull|mandible|jaw.close,jaw.prot,jaw.latc|cutjaw=1
 @얼굴표정
 frontalis|2056|이마힘살근|전두근|머리덮개널힘줄|눈썹과 이마 피부|얼굴신경 관자가지(CN VII)|Frontalis muscle|skull|skull|soft:browup|

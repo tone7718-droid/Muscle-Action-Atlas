@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>근육 작용 도감</title>
+<meta name="description" content="근육 251개의 작용 381가지를 짧은 3D 애니메이션으로 보여 주는 해부학 도감. 이는곳, 닿는곳, 신경과 함께 새 이름과 옛 이름으로 찾는다.">
+<link rel="canonical" href="https://muscle-action-atlas.vercel.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website"><meta property="og:locale" content="ko_KR"><meta property="og:site_name" content="근육 작용 도감">
+<meta property="og:title" content="근육 작용 도감"><meta property="og:description" content="근육 251개의 작용 381가지를 짧은 3D 애니메이션으로 본다.">
+<meta property="og:url" content="https://muscle-action-atlas.vercel.app/"><meta property="og:image" content="https://muscle-action-atlas.vercel.app/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="앞톱니근, 중간볼기근, 위팔두갈래근의 작용을 보여 주는 해부 그림">
+<meta name="twitter:card" content="summary_large_image">
 <style>
 :root{--bg:#fff;--ink:#1c202c;--sub:#5d6678;--line:#dde3ec;--soft:#f3f6fb;--blue:#185fd2;--red:#c4201a}
 *{box-sizing:border-box}
@@ -24,7 +31,8 @@ button{font:inherit;cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:28px 24px;padding-bottom:48px}
 .card{display:flex;flex-direction:column;min-width:0;scroll-margin-top:130px}
 .pic{aspect-ratio:540/600;background:var(--soft);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.pic img{display:block;width:100%;height:100%}
+.pic video,.pic img{display:block;width:100%;height:100%;cursor:pointer}[hidden]{display:none!important}
+.stop{border:1px solid var(--line);background:#fff;color:var(--ink);padding:7px 14px;border-radius:8px;min-height:40px}
 .card h2{font-size:18px;margin:10px 0 0;line-height:1.35}
 .card h2 span{font-weight:400;color:var(--sub);font-size:15px}
 .la{margin:0;color:var(--sub);font-size:13px;overflow-wrap:anywhere}
@@ -59,48 +67,54 @@ footer{border-top:1px solid var(--line);color:var(--sub);font-size:14px;padding:
 </main>
 <footer><div class="wrap">
 그림은 교육용으로 단순화한 모형이다. 움직인 각도는 정상 관절가동범위가 아니며 진단이나 치료 판단에 쓰지 않는다.<br>
-3D 모형: Z-Anatomy (CC BY-SA 4.0), BodyParts3D © Life Science Integrated Database Center (CC BY-SA 2.1 JP). 이 도감의 그림과 데이터: CC BY-SA 4.0.
+3D 모형: Z-Anatomy (CC BY-SA 4.0), BodyParts3D, © The Database Center for Life Science (CC BY 4.0). 이 도감의 그림과 데이터: CC BY-SA 4.0.
 </div></footer>
 <script src="data/muscles.js"></script>
 <script>
 (function(){
 var D=window.ATLAS,L=D.muscles,$=function(i){return document.getElementById(i)},PAGE=24;
 var regs=['전체'].concat(L.map(function(m){return m.region}).filter(function(x,i,a){return a.indexOf(x)===i}));
-var st={q:'',r:'전체',j:'',n:PAGE};
+var st={q:'',r:'전체',j:'',n:PAGE,play:!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)};
 $('lead').textContent='근육 '+D.counts.muscles+'개의 작용 '+D.counts.actions+'가지를 짧은 그림으로 보여 준다. 붉어지는 것이 수축하는 근육, 푸른 것이 움직이는 뼈, 화살표가 움직이는 방향이다.';
 function norm(s){return s.toLowerCase().replace(/[\s·()（）,\-]/g,'')}
-L.forEach(function(m){m._s=norm([m.name_ko,m.name_ko_old,m.name_en,m.name_la,m.group,m.nerve,m.actions.map(function(a){return a.ko+a.en+a.joint_ko}).join('')].join('|'))});
+L.forEach(function(m){m._s=norm([m.name_ko,m.name_ko_old,m.name_en,m.name_la,m.group,m.nerve,m.search||''].join('|'));m.actions.forEach(function(a){a._s=norm([a.ko,a.en,a.joint_ko,a.search||'',a.fibres||''].join('|'))})});
+// 여러 낱말로 찾으면 근육 정보와 '한 가지 작용'이 함께 맞아야 한다. 맞는 작용의 번호를, 없으면 -1을 준다.
+function hit(m,q){var best=-1,b=-1;m.actions.forEach(function(a,i){if(st.j&&a.joint_ko!==st.j)return;var c=0;if(q.every(function(w){var x=a._s.indexOf(w)>=0;if(x)c++;return x||m._s.indexOf(w)>=0})&&c>b){b=c;best=i}});return best}
+// 화면에 보이는 동영상만 받아서 돌린다
+var io='IntersectionObserver' in window?new IntersectionObserver(function(E){E.forEach(function(e){e.target._in=e.isIntersecting;run(e.target)})},{rootMargin:'150px 0px'}):null;
+function run(v){if(!v.isConnected)return;if(v._in&&st.play&&!v._stop){if(v.getAttribute('src')!==v._src){v.src=v._src}var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}
 var js={};L.forEach(function(m){m.actions.forEach(function(a){js[a.joint_ko]=1})});
 Object.keys(js).sort(function(a,b){return a.localeCompare(b,'ko')}).forEach(function(k){var o=document.createElement('option');o.value=o.textContent=k;$('joint').appendChild(o)});
 regs.forEach(function(r){var b=document.createElement('button');b.type='button';b.textContent=r;b.onclick=function(){st.r=r;st.n=PAGE;draw()};$('reg').appendChild(b)});
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function card(m){
+function card(m,first){
   var c=el('article','card');c.id=m.id;
-  var p=el('div','pic'),im=el('img');im.loading='lazy';im.width=540;im.height=600;p.appendChild(im);c.appendChild(p);
+  var p=el('div','pic'),im=el('video');im.muted=true;im.loop=true;im.playsInline=true;im.setAttribute('muted','');im.setAttribute('playsinline','');im.preload='none';im.width=540;im.height=600;im.setAttribute('role','img');im.onclick=function(){if(im.paused){im._stop=false;im._in=true;var k=st.play;st.play=true;run(im);st.play=k}else{im._stop=true;im.pause()}};p.appendChild(im);if(io)io.observe(im);else im._in=true;c.appendChild(p);
   var h=el('h2','',m.name_ko+' ');if(m.name_ko_old!==m.name_ko)h.appendChild(el('span','',m.name_ko_old));c.appendChild(h);
   c.appendChild(el('p','la',m.name_la));
   var A=el('div','acts'),bs=[];
-  function pick(i){var a=m.actions[i];im.src=a.gif;im.alt=m.name_ko+': '+a.ko;bs.forEach(function(b,k){b.setAttribute('aria-pressed',k===i)})}
+  function pick(i){var a=m.actions[i];im.pause();im.poster=a.poster;im._src=a.mp4;im.setAttribute('aria-label',m.name_ko+': '+a.ko+(a.fibres?', '+a.fibres:''));if(im.getAttribute('src')){im.src=a.mp4}run(im);bs.forEach(function(b,k){b.setAttribute('aria-pressed',k===i)})}
   m.actions.forEach(function(a,i){var b=el('button','',a.ko+(a.fibres?' · '+a.fibres:''));b.type='button';b.onclick=function(){pick(i)};bs.push(b);A.appendChild(b)});
   c.appendChild(A);
-  var first=0;if(st.j)m.actions.some(function(a,i){if(a.joint_ko===st.j){first=i;return true}});pick(first);
+  pick(first);
   var d=el('dl');[['이는곳',m.origin],['닿는곳',m.insertion],['신경',m.nerve]].forEach(function(x){d.appendChild(el('dt','',x[0]));d.appendChild(el('dd','',x[1]))});c.appendChild(d);
   var n=[m.note,m.model==='schematic'?'원본 3D 모형에 없어 단순한 도식으로 그렸다.':''].filter(Boolean).join(' ');if(n)c.appendChild(el('p','note',n));
   return c}
 function draw(){
   var q=st.q.split(/\s+/).map(norm).filter(Boolean);
-  var R=L.filter(function(m){return(st.r==='전체'||m.region===st.r)&&(!st.j||m.actions.some(function(a){return a.joint_ko===st.j}))&&q.every(function(w){return m._s.indexOf(w)>=0})});
+  var R=[];L.forEach(function(m){if(st.r!=='전체'&&m.region!==st.r)return;var i=hit(m,q);if(i>=0)R.push([m,i])});
   Array.prototype.forEach.call($('reg').children,function(b){b.setAttribute('aria-pressed',b.textContent===st.r)});
   $('count').textContent=R.length?R.length+'개 카드':'';
-  var g=$('grid');g.textContent='';R.slice(0,st.n).forEach(function(m){g.appendChild(card(m))});
+  var g=$('grid');if(io)io.disconnect();g.textContent='';R.slice(0,st.n).forEach(function(x){g.appendChild(card(x[0],x[1]))});if(!io)Array.prototype.forEach.call(g.querySelectorAll('video'),run);
   if(!R.length)g.appendChild(el('p','none','맞는 근육이 없다. 다른 이름으로 찾거나 부위를 전체로 바꿔 보자.'));
   $('more').hidden=R.length<=st.n}
 $('q').oninput=function(){st.q=this.value;st.n=PAGE;draw()};
 $('joint').onchange=function(){st.j=this.value;st.n=PAGE;draw()};
 $('more').onclick=function(){st.n+=PAGE;draw()};
-var h=decodeURIComponent(location.hash.slice(1)),m=h&&L.filter(function(x){return x.id===h})[0];
-if(m){$('q').value=st.q=m.name_ko}
-draw();
+var sb=el('button','stop');sb.type='button';function lab(){sb.textContent=st.play?'움직임 멈추기':'움직임 켜기'}
+sb.onclick=function(){st.play=!st.play;lab();Array.prototype.forEach.call(document.querySelectorAll('video'),function(v){v._stop=false;run(v)})};lab();$('reg').parentNode.appendChild(sb);sb.style.marginTop='8px';
+function link(){var h=decodeURIComponent(location.hash.slice(1)),m=h&&L.filter(function(x){return x.id===h})[0];if(m){$('q').value=st.q=m.name_ko;st.r='전체';st.j=$('joint').value='';st.n=PAGE}}
+window.addEventListener('hashchange',function(){link();draw()});link();draw();
 })();
 </script>
 </body>

@@ -9,9 +9,9 @@ rhomboid-minor|2233|작은마름근|소능형근|C7–T1 가시돌기, 목덜미
 levator-scapulae|2234|어깨올림근|견갑거근|C1–C4 가로돌기 뒤결절|어깨뼈 안쪽모서리 위쪽(위각~가시뿌리)|등쪽어깨신경(C5), C3–C4|Levator scapulae|C1,C2,C3,C4|scap.r|scap.elev,scap.down,nk.latp|
 pectoralis-major-clavicular|2302|큰가슴근 빗장갈래|대흉근 쇄골지|빗장뼈 안쪽 절반 앞면|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|가쪽가슴신경(C5–C7)|Clavicular head of pectoralis major muscle|clav.r|hum.r|sh.flex:antlat,sh.hadd,sh.irot|part=2301
 pectoralis-major-sternocostal|2303|큰가슴근 복장갈비갈래|대흉근 흉늑지|복장뼈, 첫째~여섯째 갈비연골, 배바깥빗근 널힘줄|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|안쪽·가쪽가슴신경(C6–T1)|Sternocostal head of pectoralis major muscle;(Abdominal part of pectoralis major muscle)|sternum,rib3.r,rib5.r|hum.r|sh.hadd,sh.add:ant,sh.irot,sh.extf:latant|part=2301
-pectoralis-minor|2305|작은가슴근|소흉근|셋째~다섯째 갈비뼈 앞면|어깨뼈 부리돌기|안쪽가슴신경(C8–T1)|Pectoralis minor muscle|rib3.r,rib4.r,rib5.r|scap.r|scap.atilt:latant,scap.prot:antlat,scap.dep:ant|
+pectoralis-minor|2305|작은가슴근|소흉근|셋째~다섯째 갈비뼈 앞면|어깨뼈 부리돌기|안쪽가슴신경(C8–T1)|Pectoralis minor muscle|rib3.r,rib4.r,rib5.r|scap.r|scap.atilt:latant,scap.prot:antlat,scap.dep:ant,scap.down:ant|
 subclavius|2306|빗장밑근|쇄골하근|첫째 갈비뼈와 갈비연골 경계|빗장뼈 중간 1/3 아래면|빗장밑근신경(C5–C6)|Subclavius muscle|rib1.r,sternum|clav.r|clav.dep|
-serratus-anterior|2307|앞톱니근|전거근|첫째~여덟·아홉째 갈비뼈 가쪽면|어깨뼈 안쪽모서리 갈비면|긴가슴신경(C5–C7)|Serratus anterior muscle|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r,rib7.r,rib8.r,rib9.r|scap.r|scap.prot,scap.up:latant|str=*~0;hidebones=arm
+serratus-anterior|2307|앞톱니근|전거근|첫째~여덟·아홉째 갈비뼈 가쪽면|어깨뼈 안쪽모서리 갈비면|긴가슴신경(C5–C7)|Serratus anterior muscle|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r,rib7.r,rib8.r,rib9.r|scap.r|scap.prot,scap.up:latant|str=*~0;hidebones=arm;sink=scap.up~4
 @어깨관절
 deltoid-clavicular|2453|어깨세모근 앞섬유|전삼각근|빗장뼈 가쪽 1/3|위팔뼈 세모근거친면|겨드랑신경(C5–C6)|Clavicular part of deltoid muscle|clav.r,scap.r|hum.r|sh.flex,sh.irot,sh.hadd|part=2452
 deltoid-acromial|2454|어깨세모근 중간섬유|중삼각근|어깨뼈 봉우리|위팔뼈 세모근거친면|겨드랑신경(C5–C6)|Acromial part of deltoid muscle|scap.r|hum.r|sh.abd|part=2452
@@ -23,13 +23,13 @@ subscapularis|2460|어깨밑근|견갑하근|어깨뼈 어깨밑오목|위팔뼈
 teres-major|2462|큰원근|대원근|어깨뼈 아래각 뒤면|위팔뼈 작은결절능선(결절사이고랑 안쪽 입술)|아래어깨밑신경(C5–C6)|Teres major muscle|scap.r|hum.r|sh.extf,sh.add,sh.irot:post|
 @위팔
 biceps-brachii|2464|위팔두갈래근|상완이두근|긴갈래: 어깨뼈 관절위결절 / 짧은갈래: 부리돌기|노뼈거친면, 위팔두갈래근널힘줄(아래팔근막)|근육피부신경(C5–C6)|Long head of biceps brachii;Short head of biceps brachii|scap.r|rad.r|elb.flex,fa.supb,sh.flex|
-coracobrachialis|2468|부리위팔근|오훼완근|어깨뼈 부리돌기|위팔뼈 몸통 중간 1/3 안쪽면|근육피부신경(C5–C7)|Coracobrachialis muscle|scap.r|hum.r|sh.flex:antlat,sh.add:ant|
+coracobrachialis|2468|부리위팔근|오훼완근|어깨뼈 부리돌기|위팔뼈 몸통 중간 1/3 안쪽면|근육피부신경(C5–C7)|Coracobrachialis muscle|scap.r|hum.r|sh.flex:medarm,sh.add:ant|hid=sh.flex~ribs
 brachialis|2469|위팔근|상완근|위팔뼈 앞면 아래쪽 절반|자뼈 갈고리돌기, 자뼈거친면|근육피부신경(C5–C6), 노신경 일부|Brachialis muscle|hum.r|uln.r|elb.flex|
 # 3D 원본은 등세모근 위·아래섬유 이름표가 서로 바뀌어 있어 메시를 맞바꿔 연결했다
-triceps-brachii|2471|위팔세갈래근|상완삼두근|긴갈래: 어깨뼈 관절아래결절 / 가쪽·안쪽갈래: 위팔뼈 뒤면|자뼈 팔꿈치머리|노신경(C6–C8)|Long head of triceps brachii;Lateral head of triceps brachii;Medial head of triceps brachii|scap.r,hum.r|uln.r|elb.ext,sh.extf|fs=sh.extf~x+
+triceps-brachii|2471|위팔세갈래근|상완삼두근|긴갈래: 어깨뼈 관절아래결절 / 가쪽·안쪽갈래: 위팔뼈 뒤면|자뼈 팔꿈치머리|노신경(C6–C8)|Long head of triceps brachii;Lateral head of triceps brachii;Medial head of triceps brachii|scap.r,hum.r|uln.r|elb.ext,sh.extf,sh.add/long|fs=sh.extf~x+
 articularis-cubiti|2475|팔꿉관절근|주관절근|위팔세갈래근 안쪽갈래의 깊은 섬유|팔꿉관절주머니 뒤쪽|노신경(C6–C8)|proc:artcub|hum.r|uln.r|elb.ext|focus=elb;note=팔꿉을 펼 때 관절주머니가 끼지 않게 당긴다.
 @아래팔 앞칸
-pronator-teres|2478|원엎침근|원회내근|위팔갈래: 위팔뼈 안쪽위관절융기 / 자갈래: 자뼈 갈고리돌기|노뼈 가쪽면 중간|정중신경(C6–C7)|Superficial head of pronator teres;Deep head of pronator teres|hum.r,uln.r|rad.r|fa.pron,elb.flex|str=*~0
+pronator-teres|2478|원엎침근|원회내근|위팔갈래: 위팔뼈 안쪽위관절융기 / 자갈래: 자뼈 갈고리돌기|노뼈 가쪽면 중간|정중신경(C6–C7)|Superficial head of pronator teres;Deep head of pronator teres|hum.r,uln.r|rad.r|fa.pron,elb.flex:medarm|str=*~0;hid=elb.flex~ribs
 flexor-carpi-radialis|2481|노쪽손목굽힘근|요측수근굴근|위팔뼈 안쪽위관절융기|둘째(·셋째) 손허리뼈 바닥 앞면|정중신경(C6–C7)|Flexor carpi radialis|hum.r|hand.r|wr.flex,wr.rad:ant|
 palmaris-longus|2482|긴손바닥근|장장근|위팔뼈 안쪽위관절융기|굽힘근지지띠, 손바닥널힘줄|정중신경(C7–C8)|Palmaris longus muscle|hum.r|hand.r|wr.flex|note=사람에 따라 없을 수 있다.
 flexor-carpi-ulnaris|2483|자쪽손목굽힘근|척측수근굴근|위팔갈래: 안쪽위관절융기 / 자갈래: 팔꿈치머리와 자뼈 뒤모서리|콩알뼈, 갈고리뼈갈고리, 다섯째 손허리뼈 바닥|자신경(C7–T1)|Humeral head of flexor carpi ulnaris;Ulnar head of flexor carpi ulnaris|hum.r,uln.r|hand.r|wr.flex:med2,wr.uln|
