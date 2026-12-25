@@ -8,6 +8,15 @@ JK={'abdomen':'배','ankle':'발목관절','atlanto-axial':'고리중쇠관절',
 MED={'transversus-menti'}
 URL='https://muscle-action-atlas.vercel.app/'
 SYN={'an.pf':'족저굴곡 저굴','an.df':'족배굴곡 배굴','hip.stab':'트렌델렌버그','scap.up':'상방회전 상회전','scap.down':'하방회전 하회전'}
+# 움직임 연결 도감(Movement-Chain-Atlas)의 움직임 id. 오른쪽 근육 기준이라 "같은 쪽"은 오른쪽, "반대쪽"은 왼쪽이다
+MOVE={'glenohumeral':('shoulder','flexion extension abduction adduction external-rotation internal-rotation horizontal-abduction horizontal-adduction'),'scapulothoracic':('scapula','elevation depression protraction retraction upward-rotation downward-rotation anterior-tilt posterior-tilt'),'elbow':('elbow','flexion extension'),'hip':('hip','flexion extension abduction adduction external-rotation internal-rotation'),'knee':('knee','flexion extension'),'ankle':('ankle','dorsiflexion plantarflexion'),'subtalar':('ankle','inversion eversion'),'radioulnar':('forearm','pronation supination'),'wrist':('wrist','flexion extension radial-deviation ulnar-deviation'),'cervical':('neck','flexion extension'),'spine':('trunk','flexion extension')}
+SIDE={'lateral flexion':'side-bending-right','ipsilateral rotation':'rotation-right','contralateral rotation':'rotation-left'}
+NOMOVE={'hip-abdf'}  # 굽힌 자세의 벌림은 저쪽에서 시작 자세가 다르다
+def movement(mo,motion):
+    x=MOVE.get(mo['joint']); d=mo['dir'].replace(' ','-')
+    if not x or motion in NOMOVE: return None
+    if x[0] in('neck','trunk') and mo['dir'] in SIDE: return x[0]+'-'+SIDE[mo['dir']]
+    return x[0]+'-'+d if d in x[1].split() else None
 def aliases(ids):
     import fnmatch; al={}
     for l in open(HERE+'/../data/aliases.txt',encoding='utf8'):
@@ -32,10 +41,12 @@ def export():
             if fib: d['fibres']=fib
             d['poster']=f'poster/{f}.webp'
             if c in SYN: d['search']=SYN[c]
+            if movement(mo,d['motion']): d['movement']=movement(mo,d['motion'])
             A.append(d)
         e=dict(id=m['id'],ta2=m['ta2'],name_ko=m['ko'],name_ko_old=m['old'],name_en=m['en'],name_la=m['la'],region=m['region'],group=m['section'],origin=m['origin'],insertion=m['insertion'],nerve=m['nerve'],model='schematic' if any('proc:' in x for x in m['mesh']) else '3d-atlas',actions=A)
         if m['opt'].get('part'): e['part_of_ta2']=m['opt']['part']
         if m['opt'].get('note'): e['note']=m['opt']['note']
+        if m['opt'].get('ref'): e['refs']=[dict(zip(('label','doi'),x.split('>'))) for x in m['opt']['ref'].split(',')]
         if m['id'] in AL: e['search']=' '.join(AL[m['id']])
         out.append(e)
     return out,miss
@@ -62,7 +73,7 @@ def main():
             t+=[f'## {x}','']
             for m in X:
                 if m['group']!=x: continue
-                t+=[f'### {m["name_ko"]}'+(f' ({m["name_ko_old"]})' if m['name_ko_old']!=m['name_ko'] else ''),'',f'*{m["name_la"]}* / {m["name_en"]}','',f'- 이는곳: {m["origin"]}',f'- 닿는곳: {m["insertion"]}',f'- 신경: {m["nerve"]}']+([f'- 참고: {m["note"]}'] if m.get('note') else [])+(['- 그림: 단순한 도식 모양'] if m['model']=='schematic' else [])+['']
+                t+=[f'### {m["name_ko"]}'+(f' ({m["name_ko_old"]})' if m['name_ko_old']!=m['name_ko'] else ''),'',f'*{m["name_la"]}* / {m["name_en"]}','',f'- 이는곳: {m["origin"]}',f'- 닿는곳: {m["insertion"]}',f'- 신경: {m["nerve"]}']+([f'- 참고: {m["note"]}'] if m.get('note') else [])+([f'- 출처: '+', '.join(f"[{r['label']}](https://doi.org/{r['doi'].replace('(','%28').replace(')','%29')})" for r in m['refs'])] if m.get('refs') else [])+(['- 그림: 단순한 도식 모양'] if m['model']=='schematic' else [])+['']
                 A=m['actions']
                 for i in range(0,len(A),3):
                     B=A[i:i+3]; t+=['| '+' | '.join(a['ko']+(f' · {a["fibres"]}' if a.get('fibres') else '') for a in B)+' |','|'+'---|'*len(B),'| '+' | '.join(f'<img src="../{a["gif"]}" width="260" loading="lazy" alt="{m["name_ko"]}: {a["ko"]}">' for a in B)+' |','']

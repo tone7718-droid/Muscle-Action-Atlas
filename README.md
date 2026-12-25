@@ -60,6 +60,10 @@
 
 틀린 곳을 찾으면 근육 이름과 작용을 적어 이슈로 남긴다.
 
+## 주소로 바로 열기
+
+`#levator-scapulae`는 근육 카드를, `#levator-scapulae--scap-down`은 그 작용까지 연다. 작용을 누르면 주소가 따라 바뀐다. [움직임 연결 도감](https://movement-chain-atlas-x.vercel.app/)은 `#근육id/관절/방향`으로 연결하고, 카드에서 같은 움직임으로 돌아갈 수 있다.
+
 ## 데이터 구조
 
 `data/muscles.json`의 근육마다 바뀌지 않는 `id`가 있고, 작용마다 관절(`joint`)과 방향(`direction`)이 따로 들어 있다. 같은 `motion` 값을 가진 작용을 모으면 함께 일하는 근육을 찾을 수 있다.
@@ -71,7 +75,7 @@
 
 ## 다시 만들기
 
-근육 자료는 `data/m_*.txt`, 검색용 별칭은 `data/aliases.txt`, 관절 동작은 `data/motions.py`, 뼈가 움직이지 않는 동작은 `data/softs.py`에 있다. 고친 뒤 아래 순서로 만든다. 원본 3D 모형 파일은 커서 넣지 않았다.
+근육 자료는 `data/m_*.txt`(마지막 칸의 `note=`는 설명, `ref=이름>DOI`는 출처), 검색용 별칭은 `data/aliases.txt`, 관절 동작은 `data/motions.py`, 뼈가 움직이지 않는 동작은 `data/softs.py`에 있다. 고친 뒤 아래 순서로 만든다. 원본 3D 모형 파일은 커서 넣지 않았다.
 
 ```bash
 pip install numpy scipy pillow bpy        # ffmpeg 도 필요하다
@@ -87,7 +91,7 @@ python engine/soft.py gif     # 표정·혀·골반바닥 등
 python site/build.py .        # 데이터, 갤러리, 문서
 ```
 
-일부만 다시 만들 때는 `--only serratus-anterior`처럼 근육 `id`를 준다.
+작용 이름만 바꿀 때는 3D 모형 없이 `python tools/relabel.py <클립 id>`로 그림 속 글자를 고친다. 일부만 다시 만들 때는 `--only serratus-anterior`처럼 근육 `id`를 준다.
 
 ## 출처와 이용 조건
 

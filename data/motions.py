@@ -17,7 +17,7 @@ mo('sh.flex','어깨 굽힘 (견관절 굴곡)','Shoulder flexion','glenohumeral
 mo('sh.ext','어깨 폄 (견관절 신전)','Shoulder extension','glenohumeral','extension',{'sh.flex':-48},'latpost','arm',ARM,'hand')
 mo('sh.extf','굽힌 팔을 뒤로 당겨 폄 (굴곡 위치에서 신전)','Shoulder extension from flexion','glenohumeral','extension',{'sh.flex':-12},'latpost','arm',ARM,'hand',{'sh.flex':95,'scap.up':14})
 mo('sh.abd','어깨 벌림 (견관절 외전)','Shoulder abduction','glenohumeral','abduction',{'sh.abd':66,'scap.up':24},'ant','arm',ARM,'hand')
-mo('sh.abd30','어깨 벌림 시작 (견관절 외전)','Shoulder abduction (initiation)','glenohumeral','abduction',{'sh.abd':38,'scap.up':7},'post','arm',ARM[:3],'elbow')
+mo('sh.abd30','어깨 벌림 (견관절 외전)','Shoulder abduction','glenohumeral','abduction',{'sh.abd':38,'scap.up':7},'post','arm',ARM[:3],'elbow')
 mo('sh.add','어깨 모음 (견관절 내전)','Shoulder adduction','glenohumeral','adduction',{'sh.abd':0},'post','arm',ARM[:3],'elbow',{'sh.abd':68,'scap.up':22})
 mo('sh.irot','어깨 안쪽돌림 (견관절 내회전)','Shoulder internal rotation','glenohumeral','internal rotation',{'elb.flex':90,'sh.irot':58},(.35,1,-.45),'arm',ARM,'hand',{'elb.flex':90,'sh.irot':-35})
 mo('sh.erot','어깨 가쪽돌림 (견관절 외회전)','Shoulder external rotation','glenohumeral','external rotation',{'elb.flex':90,'sh.irot':-58},(.75,-1,-.3),'arm',ARM,'hand',{'elb.flex':90,'sh.irot':30})

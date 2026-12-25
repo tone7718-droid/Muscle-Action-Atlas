@@ -70,7 +70,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/sternocleidomastoid--nk-rotc.gif",
      "mp4": "mp4/sternocleidomastoid--nk-rotc.mp4",
-     "poster": "poster/sternocleidomastoid--nk-rotc.webp"
+     "poster": "poster/sternocleidomastoid--nk-rotc.webp",
+     "movement": "neck-rotation-left"
     },
     {
      "id": "sternocleidomastoid--nk-lat",
@@ -82,7 +83,8 @@
      "direction": "lateral flexion",
      "gif": "gif/sternocleidomastoid--nk-lat.gif",
      "mp4": "mp4/sternocleidomastoid--nk-lat.mp4",
-     "poster": "poster/sternocleidomastoid--nk-lat.webp"
+     "poster": "poster/sternocleidomastoid--nk-lat.webp",
+     "movement": "neck-side-bending-right"
     },
     {
      "id": "sternocleidomastoid--nk-flex",
@@ -94,7 +96,8 @@
      "direction": "flexion",
      "gif": "gif/sternocleidomastoid--nk-flex.gif",
      "mp4": "mp4/sternocleidomastoid--nk-flex.mp4",
-     "poster": "poster/sternocleidomastoid--nk-flex.webp"
+     "poster": "poster/sternocleidomastoid--nk-flex.webp",
+     "movement": "neck-flexion"
     },
     {
      "id": "sternocleidomastoid--hd-exts",
@@ -135,7 +138,8 @@
      "direction": "flexion",
      "gif": "gif/longus-colli--nk-flex.gif",
      "mp4": "mp4/longus-colli--nk-flex.mp4",
-     "poster": "poster/longus-colli--nk-flex.webp"
+     "poster": "poster/longus-colli--nk-flex.webp",
+     "movement": "neck-flexion"
     }
    ]
   },
@@ -163,7 +167,8 @@
      "direction": "flexion",
      "gif": "gif/longus-capitis--nk-flex.gif",
      "mp4": "mp4/longus-capitis--nk-flex.mp4",
-     "poster": "poster/longus-capitis--nk-flex.webp"
+     "poster": "poster/longus-capitis--nk-flex.webp",
+     "movement": "neck-flexion"
     }
    ]
   },
@@ -247,7 +252,8 @@
      "direction": "lateral flexion",
      "gif": "gif/scalenus-anterior--nk-lat.gif",
      "mp4": "mp4/scalenus-anterior--nk-lat.mp4",
-     "poster": "poster/scalenus-anterior--nk-lat.webp"
+     "poster": "poster/scalenus-anterior--nk-lat.webp",
+     "movement": "neck-side-bending-right"
     },
     {
      "id": "scalenus-anterior--rib1-up",
@@ -288,7 +294,8 @@
      "direction": "lateral flexion",
      "gif": "gif/scalenus-medius--nk-lat.gif",
      "mp4": "mp4/scalenus-medius--nk-lat.mp4",
-     "poster": "poster/scalenus-medius--nk-lat.webp"
+     "poster": "poster/scalenus-medius--nk-lat.webp",
+     "movement": "neck-side-bending-right"
     },
     {
      "id": "scalenus-medius--rib1-up",
@@ -329,7 +336,8 @@
      "direction": "lateral flexion",
      "gif": "gif/scalenus-posterior--nk-lat.gif",
      "mp4": "mp4/scalenus-posterior--nk-lat.mp4",
-     "poster": "poster/scalenus-posterior--nk-lat.webp"
+     "poster": "poster/scalenus-posterior--nk-lat.webp",
+     "movement": "neck-side-bending-right"
     },
     {
      "id": "scalenus-posterior--rib1-up",
@@ -2629,7 +2637,8 @@
      "direction": "elevation",
      "gif": "gif/trapezius-descending--scap-elev.gif",
      "mp4": "mp4/trapezius-descending--scap-elev.mp4",
-     "poster": "poster/trapezius-descending--scap-elev.webp"
+     "poster": "poster/trapezius-descending--scap-elev.webp",
+     "movement": "scapula-elevation"
     },
     {
      "id": "trapezius-descending--scap-up",
@@ -2642,7 +2651,8 @@
      "gif": "gif/trapezius-descending--scap-up.gif",
      "mp4": "mp4/trapezius-descending--scap-up.mp4",
      "poster": "poster/trapezius-descending--scap-up.webp",
-     "search": "상방회전 상회전"
+     "search": "상방회전 상회전",
+     "movement": "scapula-upward-rotation"
     },
     {
      "id": "trapezius-descending--nk-latp",
@@ -2654,7 +2664,8 @@
      "direction": "lateral flexion",
      "gif": "gif/trapezius-descending--nk-latp.gif",
      "mp4": "mp4/trapezius-descending--nk-latp.mp4",
-     "poster": "poster/trapezius-descending--nk-latp.webp"
+     "poster": "poster/trapezius-descending--nk-latp.webp",
+     "movement": "neck-side-bending-right"
     },
     {
      "id": "trapezius-descending--nk-rotcp",
@@ -2666,10 +2677,18 @@
      "direction": "contralateral rotation",
      "gif": "gif/trapezius-descending--nk-rotcp.gif",
      "mp4": "mp4/trapezius-descending--nk-rotcp.mp4",
-     "poster": "poster/trapezius-descending--nk-rotcp.webp"
+     "poster": "poster/trapezius-descending--nk-rotcp.webp",
+     "movement": "neck-rotation-left"
     }
    ],
-   "part_of_ta2": "2226"
+   "part_of_ta2": "2226",
+   "note": "양쪽이 함께 일하면 목 폄을 돕는다(그림 없음). 섬유가 주로 가로로 지나서, 어깨뼈를 곧바로 끌어올리기보다 빗장뼈를 돌려 올린다고 본 해부 연구가 있다.",
+   "refs": [
+    {
+     "label": "Johnson 1994",
+     "doi": "10.1016/0268-0033(94)90057-4"
+    }
+   ]
   },
   {
    "id": "trapezius-transverse",
@@ -2695,7 +2714,8 @@
      "direction": "retraction",
      "gif": "gif/trapezius-transverse--scap-ret.gif",
      "mp4": "mp4/trapezius-transverse--scap-ret.mp4",
-     "poster": "poster/trapezius-transverse--scap-ret.webp"
+     "poster": "poster/trapezius-transverse--scap-ret.webp",
+     "movement": "scapula-retraction"
     }
    ],
    "part_of_ta2": "2226"
@@ -2724,7 +2744,8 @@
      "direction": "depression",
      "gif": "gif/trapezius-ascending--scap-dep.gif",
      "mp4": "mp4/trapezius-ascending--scap-dep.mp4",
-     "poster": "poster/trapezius-ascending--scap-dep.webp"
+     "poster": "poster/trapezius-ascending--scap-dep.webp",
+     "movement": "scapula-depression"
     },
     {
      "id": "trapezius-ascending--scap-up",
@@ -2737,10 +2758,12 @@
      "gif": "gif/trapezius-ascending--scap-up.gif",
      "mp4": "mp4/trapezius-ascending--scap-up.mp4",
      "poster": "poster/trapezius-ascending--scap-up.webp",
-     "search": "상방회전 상회전"
+     "search": "상방회전 상회전",
+     "movement": "scapula-upward-rotation"
     }
    ],
-   "part_of_ta2": "2226"
+   "part_of_ta2": "2226",
+   "note": "어깨뼈 뒤쪽기울임도 돕는 것으로 알려져 있다(그림 없음)."
   },
   {
    "id": "latissimus-dorsi",
@@ -2766,7 +2789,8 @@
      "direction": "extension",
      "gif": "gif/latissimus-dorsi--sh-extf.gif",
      "mp4": "mp4/latissimus-dorsi--sh-extf.mp4",
-     "poster": "poster/latissimus-dorsi--sh-extf.webp"
+     "poster": "poster/latissimus-dorsi--sh-extf.webp",
+     "movement": "shoulder-extension"
     },
     {
      "id": "latissimus-dorsi--sh-add",
@@ -2778,7 +2802,8 @@
      "direction": "adduction",
      "gif": "gif/latissimus-dorsi--sh-add.gif",
      "mp4": "mp4/latissimus-dorsi--sh-add.mp4",
-     "poster": "poster/latissimus-dorsi--sh-add.webp"
+     "poster": "poster/latissimus-dorsi--sh-add.webp",
+     "movement": "shoulder-adduction"
     },
     {
      "id": "latissimus-dorsi--sh-irot",
@@ -2790,7 +2815,8 @@
      "direction": "internal rotation",
      "gif": "gif/latissimus-dorsi--sh-irot.gif",
      "mp4": "mp4/latissimus-dorsi--sh-irot.mp4",
-     "poster": "poster/latissimus-dorsi--sh-irot.webp"
+     "poster": "poster/latissimus-dorsi--sh-irot.webp",
+     "movement": "shoulder-internal-rotation"
     }
    ]
   },
@@ -2818,7 +2844,8 @@
      "direction": "retraction",
      "gif": "gif/rhomboid-major--scap-ret.gif",
      "mp4": "mp4/rhomboid-major--scap-ret.mp4",
-     "poster": "poster/rhomboid-major--scap-ret.webp"
+     "poster": "poster/rhomboid-major--scap-ret.webp",
+     "movement": "scapula-retraction"
     },
     {
      "id": "rhomboid-major--scap-down",
@@ -2831,7 +2858,8 @@
      "gif": "gif/rhomboid-major--scap-down.gif",
      "mp4": "mp4/rhomboid-major--scap-down.mp4",
      "poster": "poster/rhomboid-major--scap-down.webp",
-     "search": "하방회전 하회전"
+     "search": "하방회전 하회전",
+     "movement": "scapula-downward-rotation"
     }
    ],
    "search": "능형근 마름근 rhomboids"
@@ -2860,7 +2888,8 @@
      "direction": "retraction",
      "gif": "gif/rhomboid-minor--scap-ret.gif",
      "mp4": "mp4/rhomboid-minor--scap-ret.mp4",
-     "poster": "poster/rhomboid-minor--scap-ret.webp"
+     "poster": "poster/rhomboid-minor--scap-ret.webp",
+     "movement": "scapula-retraction"
     },
     {
      "id": "rhomboid-minor--scap-down",
@@ -2873,7 +2902,8 @@
      "gif": "gif/rhomboid-minor--scap-down.gif",
      "mp4": "mp4/rhomboid-minor--scap-down.mp4",
      "poster": "poster/rhomboid-minor--scap-down.webp",
-     "search": "하방회전 하회전"
+     "search": "하방회전 하회전",
+     "movement": "scapula-downward-rotation"
     }
    ],
    "search": "능형근 마름근 rhomboids"
@@ -2902,7 +2932,8 @@
      "direction": "elevation",
      "gif": "gif/levator-scapulae--scap-elev.gif",
      "mp4": "mp4/levator-scapulae--scap-elev.mp4",
-     "poster": "poster/levator-scapulae--scap-elev.webp"
+     "poster": "poster/levator-scapulae--scap-elev.webp",
+     "movement": "scapula-elevation"
     },
     {
      "id": "levator-scapulae--scap-down",
@@ -2915,7 +2946,8 @@
      "gif": "gif/levator-scapulae--scap-down.gif",
      "mp4": "mp4/levator-scapulae--scap-down.mp4",
      "poster": "poster/levator-scapulae--scap-down.webp",
-     "search": "하방회전 하회전"
+     "search": "하방회전 하회전",
+     "movement": "scapula-downward-rotation"
     },
     {
      "id": "levator-scapulae--nk-latp",
@@ -2927,9 +2959,11 @@
      "direction": "lateral flexion",
      "gif": "gif/levator-scapulae--nk-latp.gif",
      "mp4": "mp4/levator-scapulae--nk-latp.mp4",
-     "poster": "poster/levator-scapulae--nk-latp.webp"
+     "poster": "poster/levator-scapulae--nk-latp.webp",
+     "movement": "neck-side-bending-right"
     }
-   ]
+   ],
+   "note": "같은 쪽 목 돌림을 돕고, 양쪽이 함께 일하면 목 폄을 돕는다(그림 없음)."
   },
   {
    "id": "pectoralis-major-clavicular",
@@ -2955,7 +2989,8 @@
      "direction": "flexion",
      "gif": "gif/pectoralis-major-clavicular--sh-flex.gif",
      "mp4": "mp4/pectoralis-major-clavicular--sh-flex.mp4",
-     "poster": "poster/pectoralis-major-clavicular--sh-flex.webp"
+     "poster": "poster/pectoralis-major-clavicular--sh-flex.webp",
+     "movement": "shoulder-flexion"
     },
     {
      "id": "pectoralis-major-clavicular--sh-hadd",
@@ -2967,7 +3002,8 @@
      "direction": "horizontal adduction",
      "gif": "gif/pectoralis-major-clavicular--sh-hadd.gif",
      "mp4": "mp4/pectoralis-major-clavicular--sh-hadd.mp4",
-     "poster": "poster/pectoralis-major-clavicular--sh-hadd.webp"
+     "poster": "poster/pectoralis-major-clavicular--sh-hadd.webp",
+     "movement": "shoulder-horizontal-adduction"
     },
     {
      "id": "pectoralis-major-clavicular--sh-irot",
@@ -2979,7 +3015,8 @@
      "direction": "internal rotation",
      "gif": "gif/pectoralis-major-clavicular--sh-irot.gif",
      "mp4": "mp4/pectoralis-major-clavicular--sh-irot.mp4",
-     "poster": "poster/pectoralis-major-clavicular--sh-irot.webp"
+     "poster": "poster/pectoralis-major-clavicular--sh-irot.webp",
+     "movement": "shoulder-internal-rotation"
     }
    ],
    "part_of_ta2": "2301"
@@ -3008,7 +3045,8 @@
      "direction": "horizontal adduction",
      "gif": "gif/pectoralis-major-sternocostal--sh-hadd.gif",
      "mp4": "mp4/pectoralis-major-sternocostal--sh-hadd.mp4",
-     "poster": "poster/pectoralis-major-sternocostal--sh-hadd.webp"
+     "poster": "poster/pectoralis-major-sternocostal--sh-hadd.webp",
+     "movement": "shoulder-horizontal-adduction"
     },
     {
      "id": "pectoralis-major-sternocostal--sh-add",
@@ -3020,7 +3058,8 @@
      "direction": "adduction",
      "gif": "gif/pectoralis-major-sternocostal--sh-add.gif",
      "mp4": "mp4/pectoralis-major-sternocostal--sh-add.mp4",
-     "poster": "poster/pectoralis-major-sternocostal--sh-add.webp"
+     "poster": "poster/pectoralis-major-sternocostal--sh-add.webp",
+     "movement": "shoulder-adduction"
     },
     {
      "id": "pectoralis-major-sternocostal--sh-irot",
@@ -3032,7 +3071,8 @@
      "direction": "internal rotation",
      "gif": "gif/pectoralis-major-sternocostal--sh-irot.gif",
      "mp4": "mp4/pectoralis-major-sternocostal--sh-irot.mp4",
-     "poster": "poster/pectoralis-major-sternocostal--sh-irot.webp"
+     "poster": "poster/pectoralis-major-sternocostal--sh-irot.webp",
+     "movement": "shoulder-internal-rotation"
     },
     {
      "id": "pectoralis-major-sternocostal--sh-extf",
@@ -3044,7 +3084,8 @@
      "direction": "extension",
      "gif": "gif/pectoralis-major-sternocostal--sh-extf.gif",
      "mp4": "mp4/pectoralis-major-sternocostal--sh-extf.mp4",
-     "poster": "poster/pectoralis-major-sternocostal--sh-extf.webp"
+     "poster": "poster/pectoralis-major-sternocostal--sh-extf.webp",
+     "movement": "shoulder-extension"
     }
    ],
    "part_of_ta2": "2301"
@@ -3073,7 +3114,8 @@
      "direction": "anterior tilt",
      "gif": "gif/pectoralis-minor--scap-atilt.gif",
      "mp4": "mp4/pectoralis-minor--scap-atilt.mp4",
-     "poster": "poster/pectoralis-minor--scap-atilt.webp"
+     "poster": "poster/pectoralis-minor--scap-atilt.webp",
+     "movement": "scapula-anterior-tilt"
     },
     {
      "id": "pectoralis-minor--scap-prot",
@@ -3085,7 +3127,8 @@
      "direction": "protraction",
      "gif": "gif/pectoralis-minor--scap-prot.gif",
      "mp4": "mp4/pectoralis-minor--scap-prot.mp4",
-     "poster": "poster/pectoralis-minor--scap-prot.webp"
+     "poster": "poster/pectoralis-minor--scap-prot.webp",
+     "movement": "scapula-protraction"
     },
     {
      "id": "pectoralis-minor--scap-dep",
@@ -3097,7 +3140,8 @@
      "direction": "depression",
      "gif": "gif/pectoralis-minor--scap-dep.gif",
      "mp4": "mp4/pectoralis-minor--scap-dep.mp4",
-     "poster": "poster/pectoralis-minor--scap-dep.webp"
+     "poster": "poster/pectoralis-minor--scap-dep.webp",
+     "movement": "scapula-depression"
     },
     {
      "id": "pectoralis-minor--scap-down",
@@ -3110,7 +3154,8 @@
      "gif": "gif/pectoralis-minor--scap-down.gif",
      "mp4": "mp4/pectoralis-minor--scap-down.mp4",
      "poster": "poster/pectoralis-minor--scap-down.webp",
-     "search": "하방회전 하회전"
+     "search": "하방회전 하회전",
+     "movement": "scapula-downward-rotation"
     }
    ]
   },
@@ -3166,7 +3211,8 @@
      "direction": "protraction",
      "gif": "gif/serratus-anterior--scap-prot.gif",
      "mp4": "mp4/serratus-anterior--scap-prot.mp4",
-     "poster": "poster/serratus-anterior--scap-prot.webp"
+     "poster": "poster/serratus-anterior--scap-prot.webp",
+     "movement": "scapula-protraction"
     },
     {
      "id": "serratus-anterior--scap-up",
@@ -3179,9 +3225,11 @@
      "gif": "gif/serratus-anterior--scap-up.gif",
      "mp4": "mp4/serratus-anterior--scap-up.mp4",
      "poster": "poster/serratus-anterior--scap-up.webp",
-     "search": "상방회전 상회전"
+     "search": "상방회전 상회전",
+     "movement": "scapula-upward-rotation"
     }
-   ]
+   ],
+   "note": "어깨뼈 뒤쪽기울임도 돕는 것으로 알려져 있다(그림 없음)."
   },
   {
    "id": "deltoid-clavicular",
@@ -3207,7 +3255,8 @@
      "direction": "flexion",
      "gif": "gif/deltoid-clavicular--sh-flex.gif",
      "mp4": "mp4/deltoid-clavicular--sh-flex.mp4",
-     "poster": "poster/deltoid-clavicular--sh-flex.webp"
+     "poster": "poster/deltoid-clavicular--sh-flex.webp",
+     "movement": "shoulder-flexion"
     },
     {
      "id": "deltoid-clavicular--sh-irot",
@@ -3219,7 +3268,8 @@
      "direction": "internal rotation",
      "gif": "gif/deltoid-clavicular--sh-irot.gif",
      "mp4": "mp4/deltoid-clavicular--sh-irot.mp4",
-     "poster": "poster/deltoid-clavicular--sh-irot.webp"
+     "poster": "poster/deltoid-clavicular--sh-irot.webp",
+     "movement": "shoulder-internal-rotation"
     },
     {
      "id": "deltoid-clavicular--sh-hadd",
@@ -3231,7 +3281,8 @@
      "direction": "horizontal adduction",
      "gif": "gif/deltoid-clavicular--sh-hadd.gif",
      "mp4": "mp4/deltoid-clavicular--sh-hadd.mp4",
-     "poster": "poster/deltoid-clavicular--sh-hadd.webp"
+     "poster": "poster/deltoid-clavicular--sh-hadd.webp",
+     "movement": "shoulder-horizontal-adduction"
     }
    ],
    "part_of_ta2": "2452"
@@ -3260,7 +3311,8 @@
      "direction": "abduction",
      "gif": "gif/deltoid-acromial--sh-abd.gif",
      "mp4": "mp4/deltoid-acromial--sh-abd.mp4",
-     "poster": "poster/deltoid-acromial--sh-abd.webp"
+     "poster": "poster/deltoid-acromial--sh-abd.webp",
+     "movement": "shoulder-abduction"
     }
    ],
    "part_of_ta2": "2452"
@@ -3289,7 +3341,8 @@
      "direction": "extension",
      "gif": "gif/deltoid-spinal--sh-ext.gif",
      "mp4": "mp4/deltoid-spinal--sh-ext.mp4",
-     "poster": "poster/deltoid-spinal--sh-ext.webp"
+     "poster": "poster/deltoid-spinal--sh-ext.webp",
+     "movement": "shoulder-extension"
     },
     {
      "id": "deltoid-spinal--sh-erot",
@@ -3301,7 +3354,8 @@
      "direction": "external rotation",
      "gif": "gif/deltoid-spinal--sh-erot.gif",
      "mp4": "mp4/deltoid-spinal--sh-erot.mp4",
-     "poster": "poster/deltoid-spinal--sh-erot.webp"
+     "poster": "poster/deltoid-spinal--sh-erot.webp",
+     "movement": "shoulder-external-rotation"
     },
     {
      "id": "deltoid-spinal--sh-habd",
@@ -3313,7 +3367,8 @@
      "direction": "horizontal abduction",
      "gif": "gif/deltoid-spinal--sh-habd.gif",
      "mp4": "mp4/deltoid-spinal--sh-habd.mp4",
-     "poster": "poster/deltoid-spinal--sh-habd.webp"
+     "poster": "poster/deltoid-spinal--sh-habd.webp",
+     "movement": "shoulder-horizontal-abduction"
     }
    ],
    "part_of_ta2": "2452"
@@ -3335,14 +3390,22 @@
     {
      "id": "supraspinatus--sh-abd30",
      "motion": "sh-abd30",
-     "ko": "어깨 벌림 시작 (견관절 외전)",
-     "en": "Shoulder abduction (initiation)",
+     "ko": "어깨 벌림 (견관절 외전)",
+     "en": "Shoulder abduction",
      "joint": "glenohumeral",
      "joint_ko": "어깨관절",
      "direction": "abduction",
      "gif": "gif/supraspinatus--sh-abd30.gif",
      "mp4": "mp4/supraspinatus--sh-abd30.mp4",
-     "poster": "poster/supraspinatus--sh-abd30.webp"
+     "poster": "poster/supraspinatus--sh-abd30.webp",
+     "movement": "shoulder-abduction"
+    }
+   ],
+   "note": "흔히 벌림을 \"시작하는\" 근육이라고 하지만, 근전도 연구에서 어깨세모근보다 먼저 켜지지는 않았다. 위팔뼈머리를 접시오목에 눌러 안정시키는 일도 한다(그림 없음).",
+   "refs": [
+    {
+     "label": "Reed 2013",
+     "doi": "10.1016/j.jelekin.2012.11.008"
     }
    ],
    "search": "회전근개 돌림근띠 로테이터커프 rotator cuff"
@@ -3371,7 +3434,8 @@
      "direction": "external rotation",
      "gif": "gif/infraspinatus--sh-erot.gif",
      "mp4": "mp4/infraspinatus--sh-erot.mp4",
-     "poster": "poster/infraspinatus--sh-erot.webp"
+     "poster": "poster/infraspinatus--sh-erot.webp",
+     "movement": "shoulder-external-rotation"
     },
     {
      "id": "infraspinatus--sh-habd",
@@ -3383,7 +3447,8 @@
      "direction": "horizontal abduction",
      "gif": "gif/infraspinatus--sh-habd.gif",
      "mp4": "mp4/infraspinatus--sh-habd.mp4",
-     "poster": "poster/infraspinatus--sh-habd.webp"
+     "poster": "poster/infraspinatus--sh-habd.webp",
+     "movement": "shoulder-horizontal-abduction"
     }
    ],
    "search": "회전근개 돌림근띠 로테이터커프 rotator cuff"
@@ -3412,7 +3477,8 @@
      "direction": "external rotation",
      "gif": "gif/teres-minor--sh-erot.gif",
      "mp4": "mp4/teres-minor--sh-erot.mp4",
-     "poster": "poster/teres-minor--sh-erot.webp"
+     "poster": "poster/teres-minor--sh-erot.webp",
+     "movement": "shoulder-external-rotation"
     }
    ],
    "search": "회전근개 돌림근띠 로테이터커프 rotator cuff"
@@ -3441,7 +3507,8 @@
      "direction": "internal rotation",
      "gif": "gif/subscapularis--sh-irot.gif",
      "mp4": "mp4/subscapularis--sh-irot.mp4",
-     "poster": "poster/subscapularis--sh-irot.webp"
+     "poster": "poster/subscapularis--sh-irot.webp",
+     "movement": "shoulder-internal-rotation"
     }
    ],
    "search": "회전근개 돌림근띠 로테이터커프 rotator cuff"
@@ -3470,7 +3537,8 @@
      "direction": "extension",
      "gif": "gif/teres-major--sh-extf.gif",
      "mp4": "mp4/teres-major--sh-extf.mp4",
-     "poster": "poster/teres-major--sh-extf.webp"
+     "poster": "poster/teres-major--sh-extf.webp",
+     "movement": "shoulder-extension"
     },
     {
      "id": "teres-major--sh-add",
@@ -3482,7 +3550,8 @@
      "direction": "adduction",
      "gif": "gif/teres-major--sh-add.gif",
      "mp4": "mp4/teres-major--sh-add.mp4",
-     "poster": "poster/teres-major--sh-add.webp"
+     "poster": "poster/teres-major--sh-add.webp",
+     "movement": "shoulder-adduction"
     },
     {
      "id": "teres-major--sh-irot",
@@ -3494,7 +3563,8 @@
      "direction": "internal rotation",
      "gif": "gif/teres-major--sh-irot.gif",
      "mp4": "mp4/teres-major--sh-irot.mp4",
-     "poster": "poster/teres-major--sh-irot.webp"
+     "poster": "poster/teres-major--sh-irot.webp",
+     "movement": "shoulder-internal-rotation"
     }
    ]
   },
@@ -3522,7 +3592,8 @@
      "direction": "flexion",
      "gif": "gif/biceps-brachii--elb-flex.gif",
      "mp4": "mp4/biceps-brachii--elb-flex.mp4",
-     "poster": "poster/biceps-brachii--elb-flex.webp"
+     "poster": "poster/biceps-brachii--elb-flex.webp",
+     "movement": "elbow-flexion"
     },
     {
      "id": "biceps-brachii--fa-supb",
@@ -3534,7 +3605,8 @@
      "direction": "supination",
      "gif": "gif/biceps-brachii--fa-supb.gif",
      "mp4": "mp4/biceps-brachii--fa-supb.mp4",
-     "poster": "poster/biceps-brachii--fa-supb.webp"
+     "poster": "poster/biceps-brachii--fa-supb.webp",
+     "movement": "forearm-supination"
     },
     {
      "id": "biceps-brachii--sh-flex",
@@ -3546,7 +3618,8 @@
      "direction": "flexion",
      "gif": "gif/biceps-brachii--sh-flex.gif",
      "mp4": "mp4/biceps-brachii--sh-flex.mp4",
-     "poster": "poster/biceps-brachii--sh-flex.webp"
+     "poster": "poster/biceps-brachii--sh-flex.webp",
+     "movement": "shoulder-flexion"
     }
    ]
   },
@@ -3574,7 +3647,8 @@
      "direction": "flexion",
      "gif": "gif/coracobrachialis--sh-flex.gif",
      "mp4": "mp4/coracobrachialis--sh-flex.mp4",
-     "poster": "poster/coracobrachialis--sh-flex.webp"
+     "poster": "poster/coracobrachialis--sh-flex.webp",
+     "movement": "shoulder-flexion"
     },
     {
      "id": "coracobrachialis--sh-add",
@@ -3586,7 +3660,8 @@
      "direction": "adduction",
      "gif": "gif/coracobrachialis--sh-add.gif",
      "mp4": "mp4/coracobrachialis--sh-add.mp4",
-     "poster": "poster/coracobrachialis--sh-add.webp"
+     "poster": "poster/coracobrachialis--sh-add.webp",
+     "movement": "shoulder-adduction"
     }
    ]
   },
@@ -3614,7 +3689,8 @@
      "direction": "flexion",
      "gif": "gif/brachialis--elb-flex.gif",
      "mp4": "mp4/brachialis--elb-flex.mp4",
-     "poster": "poster/brachialis--elb-flex.webp"
+     "poster": "poster/brachialis--elb-flex.webp",
+     "movement": "elbow-flexion"
     }
    ]
   },
@@ -3642,7 +3718,8 @@
      "direction": "extension",
      "gif": "gif/triceps-brachii--elb-ext.gif",
      "mp4": "mp4/triceps-brachii--elb-ext.mp4",
-     "poster": "poster/triceps-brachii--elb-ext.webp"
+     "poster": "poster/triceps-brachii--elb-ext.webp",
+     "movement": "elbow-extension"
     },
     {
      "id": "triceps-brachii--sh-extf",
@@ -3654,7 +3731,8 @@
      "direction": "extension",
      "gif": "gif/triceps-brachii--sh-extf.gif",
      "mp4": "mp4/triceps-brachii--sh-extf.mp4",
-     "poster": "poster/triceps-brachii--sh-extf.webp"
+     "poster": "poster/triceps-brachii--sh-extf.webp",
+     "movement": "shoulder-extension"
     },
     {
      "id": "triceps-brachii--sh-add",
@@ -3667,7 +3745,8 @@
      "gif": "gif/triceps-brachii--sh-add.gif",
      "mp4": "mp4/triceps-brachii--sh-add.mp4",
      "fibres": "긴갈래",
-     "poster": "poster/triceps-brachii--sh-add.webp"
+     "poster": "poster/triceps-brachii--sh-add.webp",
+     "movement": "shoulder-adduction"
     }
    ]
   },
@@ -3695,7 +3774,8 @@
      "direction": "extension",
      "gif": "gif/articularis-cubiti--elb-ext.gif",
      "mp4": "mp4/articularis-cubiti--elb-ext.mp4",
-     "poster": "poster/articularis-cubiti--elb-ext.webp"
+     "poster": "poster/articularis-cubiti--elb-ext.webp",
+     "movement": "elbow-extension"
     }
    ],
    "note": "팔꿉을 펼 때 관절주머니가 끼지 않게 당긴다."
@@ -3724,7 +3804,8 @@
      "direction": "pronation",
      "gif": "gif/pronator-teres--fa-pron.gif",
      "mp4": "mp4/pronator-teres--fa-pron.mp4",
-     "poster": "poster/pronator-teres--fa-pron.webp"
+     "poster": "poster/pronator-teres--fa-pron.webp",
+     "movement": "forearm-pronation"
     },
     {
      "id": "pronator-teres--elb-flex",
@@ -3736,7 +3817,8 @@
      "direction": "flexion",
      "gif": "gif/pronator-teres--elb-flex.gif",
      "mp4": "mp4/pronator-teres--elb-flex.mp4",
-     "poster": "poster/pronator-teres--elb-flex.webp"
+     "poster": "poster/pronator-teres--elb-flex.webp",
+     "movement": "elbow-flexion"
     }
    ]
   },
@@ -3764,7 +3846,8 @@
      "direction": "flexion",
      "gif": "gif/flexor-carpi-radialis--wr-flex.gif",
      "mp4": "mp4/flexor-carpi-radialis--wr-flex.mp4",
-     "poster": "poster/flexor-carpi-radialis--wr-flex.webp"
+     "poster": "poster/flexor-carpi-radialis--wr-flex.webp",
+     "movement": "wrist-flexion"
     },
     {
      "id": "flexor-carpi-radialis--wr-rad",
@@ -3776,7 +3859,8 @@
      "direction": "radial deviation",
      "gif": "gif/flexor-carpi-radialis--wr-rad.gif",
      "mp4": "mp4/flexor-carpi-radialis--wr-rad.mp4",
-     "poster": "poster/flexor-carpi-radialis--wr-rad.webp"
+     "poster": "poster/flexor-carpi-radialis--wr-rad.webp",
+     "movement": "wrist-radial-deviation"
     }
    ],
    "search": "FCR"
@@ -3805,7 +3889,8 @@
      "direction": "flexion",
      "gif": "gif/palmaris-longus--wr-flex.gif",
      "mp4": "mp4/palmaris-longus--wr-flex.mp4",
-     "poster": "poster/palmaris-longus--wr-flex.webp"
+     "poster": "poster/palmaris-longus--wr-flex.webp",
+     "movement": "wrist-flexion"
     }
    ],
    "note": "사람에 따라 없을 수 있다."
@@ -3834,7 +3919,8 @@
      "direction": "flexion",
      "gif": "gif/flexor-carpi-ulnaris--wr-flex.gif",
      "mp4": "mp4/flexor-carpi-ulnaris--wr-flex.mp4",
-     "poster": "poster/flexor-carpi-ulnaris--wr-flex.webp"
+     "poster": "poster/flexor-carpi-ulnaris--wr-flex.webp",
+     "movement": "wrist-flexion"
     },
     {
      "id": "flexor-carpi-ulnaris--wr-uln",
@@ -3846,7 +3932,8 @@
      "direction": "ulnar deviation",
      "gif": "gif/flexor-carpi-ulnaris--wr-uln.gif",
      "mp4": "mp4/flexor-carpi-ulnaris--wr-uln.mp4",
-     "poster": "poster/flexor-carpi-ulnaris--wr-uln.webp"
+     "poster": "poster/flexor-carpi-ulnaris--wr-uln.webp",
+     "movement": "wrist-ulnar-deviation"
     }
    ],
    "search": "FCU"
@@ -3887,7 +3974,8 @@
      "direction": "flexion",
      "gif": "gif/flexor-digitorum-superficialis--wr-flex.gif",
      "mp4": "mp4/flexor-digitorum-superficialis--wr-flex.mp4",
-     "poster": "poster/flexor-digitorum-superficialis--wr-flex.webp"
+     "poster": "poster/flexor-digitorum-superficialis--wr-flex.webp",
+     "movement": "wrist-flexion"
     }
    ],
    "search": "FDS"
@@ -3974,7 +4062,8 @@
      "direction": "pronation",
      "gif": "gif/pronator-quadratus--fa-pronq.gif",
      "mp4": "mp4/pronator-quadratus--fa-pronq.mp4",
-     "poster": "poster/pronator-quadratus--fa-pronq.webp"
+     "poster": "poster/pronator-quadratus--fa-pronq.webp",
+     "movement": "forearm-pronation"
     }
    ]
   },
@@ -4002,7 +4091,8 @@
      "direction": "flexion",
      "gif": "gif/brachioradialis--elb-flexm.gif",
      "mp4": "mp4/brachioradialis--elb-flexm.mp4",
-     "poster": "poster/brachioradialis--elb-flexm.webp"
+     "poster": "poster/brachioradialis--elb-flexm.webp",
+     "movement": "elbow-flexion"
     }
    ]
   },
@@ -4030,7 +4120,8 @@
      "direction": "extension",
      "gif": "gif/extensor-carpi-radialis-longus--wr-ext.gif",
      "mp4": "mp4/extensor-carpi-radialis-longus--wr-ext.mp4",
-     "poster": "poster/extensor-carpi-radialis-longus--wr-ext.webp"
+     "poster": "poster/extensor-carpi-radialis-longus--wr-ext.webp",
+     "movement": "wrist-extension"
     },
     {
      "id": "extensor-carpi-radialis-longus--wr-rad",
@@ -4042,7 +4133,8 @@
      "direction": "radial deviation",
      "gif": "gif/extensor-carpi-radialis-longus--wr-rad.gif",
      "mp4": "mp4/extensor-carpi-radialis-longus--wr-rad.mp4",
-     "poster": "poster/extensor-carpi-radialis-longus--wr-rad.webp"
+     "poster": "poster/extensor-carpi-radialis-longus--wr-rad.webp",
+     "movement": "wrist-radial-deviation"
     }
    ],
    "search": "ECRL"
@@ -4071,7 +4163,8 @@
      "direction": "extension",
      "gif": "gif/extensor-carpi-radialis-brevis--wr-ext.gif",
      "mp4": "mp4/extensor-carpi-radialis-brevis--wr-ext.mp4",
-     "poster": "poster/extensor-carpi-radialis-brevis--wr-ext.webp"
+     "poster": "poster/extensor-carpi-radialis-brevis--wr-ext.webp",
+     "movement": "wrist-extension"
     },
     {
      "id": "extensor-carpi-radialis-brevis--wr-rad",
@@ -4083,7 +4176,8 @@
      "direction": "radial deviation",
      "gif": "gif/extensor-carpi-radialis-brevis--wr-rad.gif",
      "mp4": "mp4/extensor-carpi-radialis-brevis--wr-rad.mp4",
-     "poster": "poster/extensor-carpi-radialis-brevis--wr-rad.webp"
+     "poster": "poster/extensor-carpi-radialis-brevis--wr-rad.webp",
+     "movement": "wrist-radial-deviation"
     }
    ],
    "search": "ECRB"
@@ -4124,7 +4218,8 @@
      "direction": "extension",
      "gif": "gif/extensor-digitorum--wr-ext.gif",
      "mp4": "mp4/extensor-digitorum--wr-ext.mp4",
-     "poster": "poster/extensor-digitorum--wr-ext.webp"
+     "poster": "poster/extensor-digitorum--wr-ext.webp",
+     "movement": "wrist-extension"
     }
    ]
   },
@@ -4180,7 +4275,8 @@
      "direction": "extension",
      "gif": "gif/extensor-carpi-ulnaris--wr-ext.gif",
      "mp4": "mp4/extensor-carpi-ulnaris--wr-ext.mp4",
-     "poster": "poster/extensor-carpi-ulnaris--wr-ext.webp"
+     "poster": "poster/extensor-carpi-ulnaris--wr-ext.webp",
+     "movement": "wrist-extension"
     },
     {
      "id": "extensor-carpi-ulnaris--wr-uln",
@@ -4192,7 +4288,8 @@
      "direction": "ulnar deviation",
      "gif": "gif/extensor-carpi-ulnaris--wr-uln.gif",
      "mp4": "mp4/extensor-carpi-ulnaris--wr-uln.mp4",
-     "poster": "poster/extensor-carpi-ulnaris--wr-uln.webp"
+     "poster": "poster/extensor-carpi-ulnaris--wr-uln.webp",
+     "movement": "wrist-ulnar-deviation"
     }
    ],
    "search": "ECU"
@@ -4221,7 +4318,8 @@
      "direction": "extension",
      "gif": "gif/anconeus--elb-ext.gif",
      "mp4": "mp4/anconeus--elb-ext.mp4",
-     "poster": "poster/anconeus--elb-ext.webp"
+     "poster": "poster/anconeus--elb-ext.webp",
+     "movement": "elbow-extension"
     }
    ]
   },
@@ -4249,7 +4347,8 @@
      "direction": "supination",
      "gif": "gif/supinator--fa-sup.gif",
      "mp4": "mp4/supinator--fa-sup.mp4",
-     "poster": "poster/supinator--fa-sup.webp"
+     "poster": "poster/supinator--fa-sup.webp",
+     "movement": "forearm-supination"
     }
    ]
   },
@@ -4345,7 +4444,8 @@
      "direction": "radial deviation",
      "gif": "gif/abductor-pollicis-longus--wr-rad.gif",
      "mp4": "mp4/abductor-pollicis-longus--wr-rad.mp4",
-     "poster": "poster/abductor-pollicis-longus--wr-rad.webp"
+     "poster": "poster/abductor-pollicis-longus--wr-rad.webp",
+     "movement": "wrist-radial-deviation"
     }
    ]
   },
@@ -4797,7 +4897,8 @@
      "direction": "extension",
      "gif": "gif/splenius-capitis--nk-ext.gif",
      "mp4": "mp4/splenius-capitis--nk-ext.mp4",
-     "poster": "poster/splenius-capitis--nk-ext.webp"
+     "poster": "poster/splenius-capitis--nk-ext.webp",
+     "movement": "neck-extension"
     },
     {
      "id": "splenius-capitis--nk-roti",
@@ -4809,7 +4910,8 @@
      "direction": "ipsilateral rotation",
      "gif": "gif/splenius-capitis--nk-roti.gif",
      "mp4": "mp4/splenius-capitis--nk-roti.mp4",
-     "poster": "poster/splenius-capitis--nk-roti.webp"
+     "poster": "poster/splenius-capitis--nk-roti.webp",
+     "movement": "neck-rotation-right"
     },
     {
      "id": "splenius-capitis--nk-latp",
@@ -4821,7 +4923,8 @@
      "direction": "lateral flexion",
      "gif": "gif/splenius-capitis--nk-latp.gif",
      "mp4": "mp4/splenius-capitis--nk-latp.mp4",
-     "poster": "poster/splenius-capitis--nk-latp.webp"
+     "poster": "poster/splenius-capitis--nk-latp.webp",
+     "movement": "neck-side-bending-right"
     }
    ]
   },
@@ -4849,7 +4952,8 @@
      "direction": "extension",
      "gif": "gif/splenius-colli--nk-ext.gif",
      "mp4": "mp4/splenius-colli--nk-ext.mp4",
-     "poster": "poster/splenius-colli--nk-ext.webp"
+     "poster": "poster/splenius-colli--nk-ext.webp",
+     "movement": "neck-extension"
     },
     {
      "id": "splenius-colli--nk-roti",
@@ -4861,7 +4965,8 @@
      "direction": "ipsilateral rotation",
      "gif": "gif/splenius-colli--nk-roti.gif",
      "mp4": "mp4/splenius-colli--nk-roti.mp4",
-     "poster": "poster/splenius-colli--nk-roti.webp"
+     "poster": "poster/splenius-colli--nk-roti.webp",
+     "movement": "neck-rotation-right"
     }
    ],
    "search": "cervicis splenius cervicis"
@@ -4890,7 +4995,8 @@
      "direction": "extension",
      "gif": "gif/iliocostalis-lumborum--tr-ext.gif",
      "mp4": "mp4/iliocostalis-lumborum--tr-ext.mp4",
-     "poster": "poster/iliocostalis-lumborum--tr-ext.webp"
+     "poster": "poster/iliocostalis-lumborum--tr-ext.webp",
+     "movement": "trunk-extension"
     },
     {
      "id": "iliocostalis-lumborum--tr-latp",
@@ -4902,7 +5008,8 @@
      "direction": "lateral flexion",
      "gif": "gif/iliocostalis-lumborum--tr-latp.gif",
      "mp4": "mp4/iliocostalis-lumborum--tr-latp.mp4",
-     "poster": "poster/iliocostalis-lumborum--tr-latp.webp"
+     "poster": "poster/iliocostalis-lumborum--tr-latp.webp",
+     "movement": "trunk-side-bending-right"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae"
@@ -4931,7 +5038,8 @@
      "direction": "extension",
      "gif": "gif/iliocostalis-thoracis--tx-ext.gif",
      "mp4": "mp4/iliocostalis-thoracis--tx-ext.mp4",
-     "poster": "poster/iliocostalis-thoracis--tx-ext.webp"
+     "poster": "poster/iliocostalis-thoracis--tx-ext.webp",
+     "movement": "trunk-extension"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae"
@@ -4960,7 +5068,8 @@
      "direction": "extension",
      "gif": "gif/iliocostalis-colli--nk-ext.gif",
      "mp4": "mp4/iliocostalis-colli--nk-ext.mp4",
-     "poster": "poster/iliocostalis-colli--nk-ext.webp"
+     "poster": "poster/iliocostalis-colli--nk-ext.webp",
+     "movement": "neck-extension"
     },
     {
      "id": "iliocostalis-colli--nk-latp",
@@ -4972,7 +5081,8 @@
      "direction": "lateral flexion",
      "gif": "gif/iliocostalis-colli--nk-latp.gif",
      "mp4": "mp4/iliocostalis-colli--nk-latp.mp4",
-     "poster": "poster/iliocostalis-colli--nk-latp.webp"
+     "poster": "poster/iliocostalis-colli--nk-latp.webp",
+     "movement": "neck-side-bending-right"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae cervicis iliocostalis cervicis"
@@ -5001,7 +5111,8 @@
      "direction": "extension",
      "gif": "gif/longissimus-thoracis--tr-ext.gif",
      "mp4": "mp4/longissimus-thoracis--tr-ext.mp4",
-     "poster": "poster/longissimus-thoracis--tr-ext.webp"
+     "poster": "poster/longissimus-thoracis--tr-ext.webp",
+     "movement": "trunk-extension"
     },
     {
      "id": "longissimus-thoracis--tr-latp",
@@ -5013,7 +5124,8 @@
      "direction": "lateral flexion",
      "gif": "gif/longissimus-thoracis--tr-latp.gif",
      "mp4": "mp4/longissimus-thoracis--tr-latp.mp4",
-     "poster": "poster/longissimus-thoracis--tr-latp.webp"
+     "poster": "poster/longissimus-thoracis--tr-latp.webp",
+     "movement": "trunk-side-bending-right"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae"
@@ -5042,7 +5154,8 @@
      "direction": "extension",
      "gif": "gif/longissimus-colli--nk-ext.gif",
      "mp4": "mp4/longissimus-colli--nk-ext.mp4",
-     "poster": "poster/longissimus-colli--nk-ext.webp"
+     "poster": "poster/longissimus-colli--nk-ext.webp",
+     "movement": "neck-extension"
     },
     {
      "id": "longissimus-colli--nk-latp",
@@ -5054,7 +5167,8 @@
      "direction": "lateral flexion",
      "gif": "gif/longissimus-colli--nk-latp.gif",
      "mp4": "mp4/longissimus-colli--nk-latp.mp4",
-     "poster": "poster/longissimus-colli--nk-latp.webp"
+     "poster": "poster/longissimus-colli--nk-latp.webp",
+     "movement": "neck-side-bending-right"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae cervicis longissimus cervicis"
@@ -5083,7 +5197,8 @@
      "direction": "extension",
      "gif": "gif/longissimus-capitis--nk-ext.gif",
      "mp4": "mp4/longissimus-capitis--nk-ext.mp4",
-     "poster": "poster/longissimus-capitis--nk-ext.webp"
+     "poster": "poster/longissimus-capitis--nk-ext.webp",
+     "movement": "neck-extension"
     },
     {
      "id": "longissimus-capitis--nk-roti",
@@ -5095,7 +5210,8 @@
      "direction": "ipsilateral rotation",
      "gif": "gif/longissimus-capitis--nk-roti.gif",
      "mp4": "mp4/longissimus-capitis--nk-roti.mp4",
-     "poster": "poster/longissimus-capitis--nk-roti.webp"
+     "poster": "poster/longissimus-capitis--nk-roti.webp",
+     "movement": "neck-rotation-right"
     },
     {
      "id": "longissimus-capitis--nk-latp",
@@ -5107,7 +5223,8 @@
      "direction": "lateral flexion",
      "gif": "gif/longissimus-capitis--nk-latp.gif",
      "mp4": "mp4/longissimus-capitis--nk-latp.mp4",
-     "poster": "poster/longissimus-capitis--nk-latp.webp"
+     "poster": "poster/longissimus-capitis--nk-latp.webp",
+     "movement": "neck-side-bending-right"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae"
@@ -5136,7 +5253,8 @@
      "direction": "extension",
      "gif": "gif/spinalis-thoracis--tx-ext.gif",
      "mp4": "mp4/spinalis-thoracis--tx-ext.mp4",
-     "poster": "poster/spinalis-thoracis--tx-ext.webp"
+     "poster": "poster/spinalis-thoracis--tx-ext.webp",
+     "movement": "trunk-extension"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae"
@@ -5165,7 +5283,8 @@
      "direction": "extension",
      "gif": "gif/spinalis-colli--nk-ext.gif",
      "mp4": "mp4/spinalis-colli--nk-ext.mp4",
-     "poster": "poster/spinalis-colli--nk-ext.webp"
+     "poster": "poster/spinalis-colli--nk-ext.webp",
+     "movement": "neck-extension"
     }
    ],
    "search": "척추기립근 척주세움근 기립근 erector spinae cervicis spinalis cervicis"
@@ -5194,7 +5313,8 @@
      "direction": "extension",
      "gif": "gif/spinalis-capitis--nk-ext.gif",
      "mp4": "mp4/spinalis-capitis--nk-ext.mp4",
-     "poster": "poster/spinalis-capitis--nk-ext.webp"
+     "poster": "poster/spinalis-capitis--nk-ext.webp",
+     "movement": "neck-extension"
     }
    ],
    "note": "머리반가시근과 합쳐져 있는 경우가 많다.",
@@ -5224,7 +5344,8 @@
      "direction": "extension",
      "gif": "gif/semispinalis-thoracis--tx-ext.gif",
      "mp4": "mp4/semispinalis-thoracis--tx-ext.mp4",
-     "poster": "poster/semispinalis-thoracis--tx-ext.webp"
+     "poster": "poster/semispinalis-thoracis--tx-ext.webp",
+     "movement": "trunk-extension"
     },
     {
      "id": "semispinalis-thoracis--tr-rotcp",
@@ -5236,7 +5357,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/semispinalis-thoracis--tr-rotcp.gif",
      "mp4": "mp4/semispinalis-thoracis--tr-rotcp.mp4",
-     "poster": "poster/semispinalis-thoracis--tr-rotcp.webp"
+     "poster": "poster/semispinalis-thoracis--tr-rotcp.webp",
+     "movement": "trunk-rotation-left"
     }
    ]
   },
@@ -5264,7 +5386,8 @@
      "direction": "extension",
      "gif": "gif/semispinalis-colli--nk-ext.gif",
      "mp4": "mp4/semispinalis-colli--nk-ext.mp4",
-     "poster": "poster/semispinalis-colli--nk-ext.webp"
+     "poster": "poster/semispinalis-colli--nk-ext.webp",
+     "movement": "neck-extension"
     },
     {
      "id": "semispinalis-colli--nk-rotcp",
@@ -5276,7 +5399,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/semispinalis-colli--nk-rotcp.gif",
      "mp4": "mp4/semispinalis-colli--nk-rotcp.mp4",
-     "poster": "poster/semispinalis-colli--nk-rotcp.webp"
+     "poster": "poster/semispinalis-colli--nk-rotcp.webp",
+     "movement": "neck-rotation-left"
     }
    ],
    "search": "cervicis semispinalis cervicis"
@@ -5305,7 +5429,8 @@
      "direction": "extension",
      "gif": "gif/semispinalis-capitis--nk-ext.gif",
      "mp4": "mp4/semispinalis-capitis--nk-ext.mp4",
-     "poster": "poster/semispinalis-capitis--nk-ext.webp"
+     "poster": "poster/semispinalis-capitis--nk-ext.webp",
+     "movement": "neck-extension"
     }
    ]
   },
@@ -5333,7 +5458,8 @@
      "direction": "extension",
      "gif": "gif/multifidus-lumborum--lx-ext.gif",
      "mp4": "mp4/multifidus-lumborum--lx-ext.mp4",
-     "poster": "poster/multifidus-lumborum--lx-ext.webp"
+     "poster": "poster/multifidus-lumborum--lx-ext.webp",
+     "movement": "trunk-extension"
     },
     {
      "id": "multifidus-lumborum--tr-rotcp",
@@ -5345,7 +5471,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/multifidus-lumborum--tr-rotcp.gif",
      "mp4": "mp4/multifidus-lumborum--tr-rotcp.mp4",
-     "poster": "poster/multifidus-lumborum--tr-rotcp.webp"
+     "poster": "poster/multifidus-lumborum--tr-rotcp.webp",
+     "movement": "trunk-rotation-left"
     }
    ]
   },
@@ -5373,7 +5500,8 @@
      "direction": "extension",
      "gif": "gif/multifidus-thoracis--tx-ext.gif",
      "mp4": "mp4/multifidus-thoracis--tx-ext.mp4",
-     "poster": "poster/multifidus-thoracis--tx-ext.webp"
+     "poster": "poster/multifidus-thoracis--tx-ext.webp",
+     "movement": "trunk-extension"
     },
     {
      "id": "multifidus-thoracis--tr-rotcp",
@@ -5385,7 +5513,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/multifidus-thoracis--tr-rotcp.gif",
      "mp4": "mp4/multifidus-thoracis--tr-rotcp.mp4",
-     "poster": "poster/multifidus-thoracis--tr-rotcp.webp"
+     "poster": "poster/multifidus-thoracis--tr-rotcp.webp",
+     "movement": "trunk-rotation-left"
     }
    ]
   },
@@ -5413,7 +5542,8 @@
      "direction": "extension",
      "gif": "gif/multifidus-colli--nk-ext.gif",
      "mp4": "mp4/multifidus-colli--nk-ext.mp4",
-     "poster": "poster/multifidus-colli--nk-ext.webp"
+     "poster": "poster/multifidus-colli--nk-ext.webp",
+     "movement": "neck-extension"
     },
     {
      "id": "multifidus-colli--nk-rotcp",
@@ -5425,7 +5555,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/multifidus-colli--nk-rotcp.gif",
      "mp4": "mp4/multifidus-colli--nk-rotcp.mp4",
-     "poster": "poster/multifidus-colli--nk-rotcp.webp"
+     "poster": "poster/multifidus-colli--nk-rotcp.webp",
+     "movement": "neck-rotation-left"
     }
    ],
    "search": "cervicis multifidus cervicis"
@@ -5454,7 +5585,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/rotatores--tr-rotcp.gif",
      "mp4": "mp4/rotatores--tr-rotcp.mp4",
-     "poster": "poster/rotatores--tr-rotcp.webp"
+     "poster": "poster/rotatores--tr-rotcp.webp",
+     "movement": "trunk-rotation-left"
     }
    ],
    "note": "등부위에서 가장 뚜렷하다. 허리·목 돌림근은 변이라 함께 묶었다."
@@ -5483,7 +5615,8 @@
      "direction": "extension",
      "gif": "gif/interspinales-lumborum--lx-ext.gif",
      "mp4": "mp4/interspinales-lumborum--lx-ext.mp4",
-     "poster": "poster/interspinales-lumborum--lx-ext.webp"
+     "poster": "poster/interspinales-lumborum--lx-ext.webp",
+     "movement": "trunk-extension"
     }
    ]
   },
@@ -5511,7 +5644,8 @@
      "direction": "extension",
      "gif": "gif/interspinales-thoracis--tx-ext.gif",
      "mp4": "mp4/interspinales-thoracis--tx-ext.mp4",
-     "poster": "poster/interspinales-thoracis--tx-ext.webp"
+     "poster": "poster/interspinales-thoracis--tx-ext.webp",
+     "movement": "trunk-extension"
     }
    ],
    "note": "중간 등뼈에서는 없는 경우가 많다."
@@ -5540,7 +5674,8 @@
      "direction": "extension",
      "gif": "gif/interspinales-colli--nk-ext.gif",
      "mp4": "mp4/interspinales-colli--nk-ext.mp4",
-     "poster": "poster/interspinales-colli--nk-ext.webp"
+     "poster": "poster/interspinales-colli--nk-ext.webp",
+     "movement": "neck-extension"
     }
    ]
   },
@@ -5568,7 +5703,8 @@
      "direction": "lateral flexion",
      "gif": "gif/intertransversarii-lumborum-laterales--tr-latp.gif",
      "mp4": "mp4/intertransversarii-lumborum-laterales--tr-latp.mp4",
-     "poster": "poster/intertransversarii-lumborum-laterales--tr-latp.webp"
+     "poster": "poster/intertransversarii-lumborum-laterales--tr-latp.webp",
+     "movement": "trunk-side-bending-right"
     }
    ]
   },
@@ -5596,7 +5732,8 @@
      "direction": "lateral flexion",
      "gif": "gif/intertransversarii-lumborum-mediales--tr-latp.gif",
      "mp4": "mp4/intertransversarii-lumborum-mediales--tr-latp.mp4",
-     "poster": "poster/intertransversarii-lumborum-mediales--tr-latp.webp"
+     "poster": "poster/intertransversarii-lumborum-mediales--tr-latp.webp",
+     "movement": "trunk-side-bending-right"
     }
    ]
   },
@@ -5624,7 +5761,8 @@
      "direction": "lateral flexion",
      "gif": "gif/intertransversarii-thoracis--tr-latp.gif",
      "mp4": "mp4/intertransversarii-thoracis--tr-latp.mp4",
-     "poster": "poster/intertransversarii-thoracis--tr-latp.webp"
+     "poster": "poster/intertransversarii-thoracis--tr-latp.webp",
+     "movement": "trunk-side-bending-right"
     }
    ]
   },
@@ -5652,7 +5790,8 @@
      "direction": "lateral flexion",
      "gif": "gif/intertransversarii-colli-anteriores--nk-lat.gif",
      "mp4": "mp4/intertransversarii-colli-anteriores--nk-lat.mp4",
-     "poster": "poster/intertransversarii-colli-anteriores--nk-lat.webp"
+     "poster": "poster/intertransversarii-colli-anteriores--nk-lat.webp",
+     "movement": "neck-side-bending-right"
     }
    ]
   },
@@ -5680,7 +5819,8 @@
      "direction": "lateral flexion",
      "gif": "gif/intertransversarii-colli-posteriores--nk-latp.gif",
      "mp4": "mp4/intertransversarii-colli-posteriores--nk-latp.mp4",
-     "poster": "poster/intertransversarii-colli-posteriores--nk-latp.webp"
+     "poster": "poster/intertransversarii-colli-posteriores--nk-latp.webp",
+     "movement": "neck-side-bending-right"
     }
    ],
    "note": "TA2의 가쪽·안쪽 두 항목을 한 모형으로 묶었다."
@@ -6047,7 +6187,8 @@
      "direction": "flexion",
      "gif": "gif/rectus-abdominis--tr-flex.gif",
      "mp4": "mp4/rectus-abdominis--tr-flex.mp4",
-     "poster": "poster/rectus-abdominis--tr-flex.webp"
+     "poster": "poster/rectus-abdominis--tr-flex.webp",
+     "movement": "trunk-flexion"
     },
     {
      "id": "rectus-abdominis--pv-postr",
@@ -6117,7 +6258,8 @@
      "direction": "flexion",
      "gif": "gif/external-oblique--tr-flex.gif",
      "mp4": "mp4/external-oblique--tr-flex.mp4",
-     "poster": "poster/external-oblique--tr-flex.webp"
+     "poster": "poster/external-oblique--tr-flex.webp",
+     "movement": "trunk-flexion"
     },
     {
      "id": "external-oblique--tr-rotc",
@@ -6129,7 +6271,8 @@
      "direction": "contralateral rotation",
      "gif": "gif/external-oblique--tr-rotc.gif",
      "mp4": "mp4/external-oblique--tr-rotc.mp4",
-     "poster": "poster/external-oblique--tr-rotc.webp"
+     "poster": "poster/external-oblique--tr-rotc.webp",
+     "movement": "trunk-rotation-left"
     },
     {
      "id": "external-oblique--tr-lat",
@@ -6141,7 +6284,8 @@
      "direction": "lateral flexion",
      "gif": "gif/external-oblique--tr-lat.gif",
      "mp4": "mp4/external-oblique--tr-lat.mp4",
-     "poster": "poster/external-oblique--tr-lat.webp"
+     "poster": "poster/external-oblique--tr-lat.webp",
+     "movement": "trunk-side-bending-right"
     }
    ],
    "search": "복근 복부근 abdominals"
@@ -6170,7 +6314,8 @@
      "direction": "flexion",
      "gif": "gif/internal-oblique--tr-flex.gif",
      "mp4": "mp4/internal-oblique--tr-flex.mp4",
-     "poster": "poster/internal-oblique--tr-flex.webp"
+     "poster": "poster/internal-oblique--tr-flex.webp",
+     "movement": "trunk-flexion"
     },
     {
      "id": "internal-oblique--tr-roti",
@@ -6182,7 +6327,8 @@
      "direction": "ipsilateral rotation",
      "gif": "gif/internal-oblique--tr-roti.gif",
      "mp4": "mp4/internal-oblique--tr-roti.mp4",
-     "poster": "poster/internal-oblique--tr-roti.webp"
+     "poster": "poster/internal-oblique--tr-roti.webp",
+     "movement": "trunk-rotation-right"
     },
     {
      "id": "internal-oblique--tr-lat",
@@ -6194,7 +6340,8 @@
      "direction": "lateral flexion",
      "gif": "gif/internal-oblique--tr-lat.gif",
      "mp4": "mp4/internal-oblique--tr-lat.mp4",
-     "poster": "poster/internal-oblique--tr-lat.webp"
+     "poster": "poster/internal-oblique--tr-lat.webp",
+     "movement": "trunk-side-bending-right"
     }
    ],
    "search": "복근 복부근 abdominals"
@@ -6280,7 +6427,8 @@
      "direction": "lateral flexion",
      "gif": "gif/quadratus-lumborum--tr-latp.gif",
      "mp4": "mp4/quadratus-lumborum--tr-latp.mp4",
-     "poster": "poster/quadratus-lumborum--tr-latp.webp"
+     "poster": "poster/quadratus-lumborum--tr-latp.webp",
+     "movement": "trunk-side-bending-right"
     },
     {
      "id": "quadratus-lumborum--pv-hike",
@@ -6304,7 +6452,8 @@
      "direction": "extension",
      "gif": "gif/quadratus-lumborum--lx-ext.gif",
      "mp4": "mp4/quadratus-lumborum--lx-ext.mp4",
-     "poster": "poster/quadratus-lumborum--lx-ext.webp"
+     "poster": "poster/quadratus-lumborum--lx-ext.webp",
+     "movement": "trunk-extension"
     }
    ],
    "search": "QL"
@@ -6821,7 +6970,8 @@
      "direction": "flexion",
      "gif": "gif/iliacus--hip-flex.gif",
      "mp4": "mp4/iliacus--hip-flex.mp4",
-     "poster": "poster/iliacus--hip-flex.webp"
+     "poster": "poster/iliacus--hip-flex.webp",
+     "movement": "hip-flexion"
     },
     {
      "id": "iliacus--hip-trunk",
@@ -6862,7 +7012,8 @@
      "direction": "flexion",
      "gif": "gif/psoas-major--hip-flex.gif",
      "mp4": "mp4/psoas-major--hip-flex.mp4",
-     "poster": "poster/psoas-major--hip-flex.webp"
+     "poster": "poster/psoas-major--hip-flex.webp",
+     "movement": "hip-flexion"
     },
     {
      "id": "psoas-major--hip-trunk",
@@ -6932,7 +7083,8 @@
      "direction": "extension",
      "gif": "gif/gluteus-maximus--hip-ext.gif",
      "mp4": "mp4/gluteus-maximus--hip-ext.mp4",
-     "poster": "poster/gluteus-maximus--hip-ext.webp"
+     "poster": "poster/gluteus-maximus--hip-ext.webp",
+     "movement": "hip-extension"
     },
     {
      "id": "gluteus-maximus--hip-erot",
@@ -6944,7 +7096,8 @@
      "direction": "external rotation",
      "gif": "gif/gluteus-maximus--hip-erot.gif",
      "mp4": "mp4/gluteus-maximus--hip-erot.mp4",
-     "poster": "poster/gluteus-maximus--hip-erot.webp"
+     "poster": "poster/gluteus-maximus--hip-erot.webp",
+     "movement": "hip-external-rotation"
     },
     {
      "id": "gluteus-maximus--hip-abd",
@@ -6957,7 +7110,8 @@
      "gif": "gif/gluteus-maximus--hip-abd.gif",
      "mp4": "mp4/gluteus-maximus--hip-abd.mp4",
      "fibres": "위섬유",
-     "poster": "poster/gluteus-maximus--hip-abd.webp"
+     "poster": "poster/gluteus-maximus--hip-abd.webp",
+     "movement": "hip-abduction"
     },
     {
      "id": "gluteus-maximus--hip-add",
@@ -6970,7 +7124,8 @@
      "gif": "gif/gluteus-maximus--hip-add.gif",
      "mp4": "mp4/gluteus-maximus--hip-add.mp4",
      "fibres": "아래섬유",
-     "poster": "poster/gluteus-maximus--hip-add.webp"
+     "poster": "poster/gluteus-maximus--hip-add.webp",
+     "movement": "hip-adduction"
     }
    ]
   },
@@ -6998,7 +7153,8 @@
      "direction": "abduction",
      "gif": "gif/gluteus-medius--hip-abd.gif",
      "mp4": "mp4/gluteus-medius--hip-abd.mp4",
-     "poster": "poster/gluteus-medius--hip-abd.webp"
+     "poster": "poster/gluteus-medius--hip-abd.webp",
+     "movement": "hip-abduction"
     },
     {
      "id": "gluteus-medius--hip-stab",
@@ -7024,7 +7180,8 @@
      "gif": "gif/gluteus-medius--hip-irotn.gif",
      "mp4": "mp4/gluteus-medius--hip-irotn.mp4",
      "fibres": "앞섬유",
-     "poster": "poster/gluteus-medius--hip-irotn.webp"
+     "poster": "poster/gluteus-medius--hip-irotn.webp",
+     "movement": "hip-internal-rotation"
     },
     {
      "id": "gluteus-medius--hip-erot",
@@ -7037,7 +7194,8 @@
      "gif": "gif/gluteus-medius--hip-erot.gif",
      "mp4": "mp4/gluteus-medius--hip-erot.mp4",
      "fibres": "뒤섬유",
-     "poster": "poster/gluteus-medius--hip-erot.webp"
+     "poster": "poster/gluteus-medius--hip-erot.webp",
+     "movement": "hip-external-rotation"
     },
     {
      "id": "gluteus-medius--hip-ext",
@@ -7050,7 +7208,8 @@
      "gif": "gif/gluteus-medius--hip-ext.gif",
      "mp4": "mp4/gluteus-medius--hip-ext.mp4",
      "fibres": "뒤섬유",
-     "poster": "poster/gluteus-medius--hip-ext.webp"
+     "poster": "poster/gluteus-medius--hip-ext.webp",
+     "movement": "hip-extension"
     }
    ]
   },
@@ -7078,7 +7237,8 @@
      "direction": "abduction",
      "gif": "gif/gluteus-minimus--hip-abd.gif",
      "mp4": "mp4/gluteus-minimus--hip-abd.mp4",
-     "poster": "poster/gluteus-minimus--hip-abd.webp"
+     "poster": "poster/gluteus-minimus--hip-abd.webp",
+     "movement": "hip-abduction"
     },
     {
      "id": "gluteus-minimus--hip-irotn",
@@ -7091,7 +7251,8 @@
      "gif": "gif/gluteus-minimus--hip-irotn.gif",
      "mp4": "mp4/gluteus-minimus--hip-irotn.mp4",
      "fibres": "앞섬유",
-     "poster": "poster/gluteus-minimus--hip-irotn.webp"
+     "poster": "poster/gluteus-minimus--hip-irotn.webp",
+     "movement": "hip-internal-rotation"
     }
    ]
   },
@@ -7119,7 +7280,8 @@
      "direction": "flexion",
      "gif": "gif/tensor-fasciae-latae--hip-flexs.gif",
      "mp4": "mp4/tensor-fasciae-latae--hip-flexs.mp4",
-     "poster": "poster/tensor-fasciae-latae--hip-flexs.webp"
+     "poster": "poster/tensor-fasciae-latae--hip-flexs.webp",
+     "movement": "hip-flexion"
     },
     {
      "id": "tensor-fasciae-latae--hip-abd",
@@ -7131,7 +7293,8 @@
      "direction": "abduction",
      "gif": "gif/tensor-fasciae-latae--hip-abd.gif",
      "mp4": "mp4/tensor-fasciae-latae--hip-abd.mp4",
-     "poster": "poster/tensor-fasciae-latae--hip-abd.webp"
+     "poster": "poster/tensor-fasciae-latae--hip-abd.webp",
+     "movement": "hip-abduction"
     },
     {
      "id": "tensor-fasciae-latae--hip-irotn",
@@ -7143,7 +7306,8 @@
      "direction": "internal rotation",
      "gif": "gif/tensor-fasciae-latae--hip-irotn.gif",
      "mp4": "mp4/tensor-fasciae-latae--hip-irotn.mp4",
-     "poster": "poster/tensor-fasciae-latae--hip-irotn.webp"
+     "poster": "poster/tensor-fasciae-latae--hip-irotn.webp",
+     "movement": "hip-internal-rotation"
     }
    ],
    "search": "대퇴근막긴장근 대퇴근막장근 TFL"
@@ -7172,7 +7336,8 @@
      "direction": "external rotation",
      "gif": "gif/piriformis--hip-erot.gif",
      "mp4": "mp4/piriformis--hip-erot.mp4",
-     "poster": "poster/piriformis--hip-erot.webp"
+     "poster": "poster/piriformis--hip-erot.webp",
+     "movement": "hip-external-rotation"
     },
     {
      "id": "piriformis--hip-abdf",
@@ -7185,6 +7350,13 @@
      "gif": "gif/piriformis--hip-abdf.gif",
      "mp4": "mp4/piriformis--hip-abdf.mp4",
      "poster": "poster/piriformis--hip-abdf.webp"
+    }
+   ],
+   "note": "엉덩관절을 깊이 굽히면 가쪽돌림을 돕던 일부 근육이 안쪽돌림 쪽으로 바뀐다(사체 4구). 움직임 연결 도감의 모형에서는 이 근육도 90° 굽힘에서 안쪽돌림 쪽이다.",
+   "refs": [
+    {
+     "label": "Delp 1999",
+     "doi": "10.1016/s0021-9290(99)00032-9"
     }
    ],
    "search": "고관절 외회전근 심부 외회전근 deep external rotators"
@@ -7213,7 +7385,8 @@
      "direction": "external rotation",
      "gif": "gif/obturator-internus--hip-erot.gif",
      "mp4": "mp4/obturator-internus--hip-erot.mp4",
-     "poster": "poster/obturator-internus--hip-erot.webp"
+     "poster": "poster/obturator-internus--hip-erot.webp",
+     "movement": "hip-external-rotation"
     },
     {
      "id": "obturator-internus--hip-abdf",
@@ -7254,7 +7427,8 @@
      "direction": "external rotation",
      "gif": "gif/superior-gemellus--hip-erot.gif",
      "mp4": "mp4/superior-gemellus--hip-erot.mp4",
-     "poster": "poster/superior-gemellus--hip-erot.webp"
+     "poster": "poster/superior-gemellus--hip-erot.webp",
+     "movement": "hip-external-rotation"
     },
     {
      "id": "superior-gemellus--hip-abdf",
@@ -7295,7 +7469,8 @@
      "direction": "external rotation",
      "gif": "gif/inferior-gemellus--hip-erot.gif",
      "mp4": "mp4/inferior-gemellus--hip-erot.mp4",
-     "poster": "poster/inferior-gemellus--hip-erot.webp"
+     "poster": "poster/inferior-gemellus--hip-erot.webp",
+     "movement": "hip-external-rotation"
     },
     {
      "id": "inferior-gemellus--hip-abdf",
@@ -7336,7 +7511,8 @@
      "direction": "external rotation",
      "gif": "gif/quadratus-femoris--hip-erot.gif",
      "mp4": "mp4/quadratus-femoris--hip-erot.mp4",
-     "poster": "poster/quadratus-femoris--hip-erot.webp"
+     "poster": "poster/quadratus-femoris--hip-erot.webp",
+     "movement": "hip-external-rotation"
     }
    ],
    "search": "고관절 외회전근 심부 외회전근 deep external rotators"
@@ -7365,7 +7541,8 @@
      "direction": "flexion",
      "gif": "gif/sartorius--hip-flex.gif",
      "mp4": "mp4/sartorius--hip-flex.mp4",
-     "poster": "poster/sartorius--hip-flex.webp"
+     "poster": "poster/sartorius--hip-flex.webp",
+     "movement": "hip-flexion"
     },
     {
      "id": "sartorius--kn-flex",
@@ -7377,7 +7554,8 @@
      "direction": "flexion",
      "gif": "gif/sartorius--kn-flex.gif",
      "mp4": "mp4/sartorius--kn-flex.mp4",
-     "poster": "poster/sartorius--kn-flex.webp"
+     "poster": "poster/sartorius--kn-flex.webp",
+     "movement": "knee-flexion"
     },
     {
      "id": "sartorius--hip-erot",
@@ -7389,7 +7567,8 @@
      "direction": "external rotation",
      "gif": "gif/sartorius--hip-erot.gif",
      "mp4": "mp4/sartorius--hip-erot.mp4",
-     "poster": "poster/sartorius--hip-erot.webp"
+     "poster": "poster/sartorius--hip-erot.webp",
+     "movement": "hip-external-rotation"
     },
     {
      "id": "sartorius--hip-abd",
@@ -7401,7 +7580,8 @@
      "direction": "abduction",
      "gif": "gif/sartorius--hip-abd.gif",
      "mp4": "mp4/sartorius--hip-abd.mp4",
-     "poster": "poster/sartorius--hip-abd.webp"
+     "poster": "poster/sartorius--hip-abd.webp",
+     "movement": "hip-abduction"
     }
    ],
    "search": "거위발 pes anserinus"
@@ -7430,7 +7610,8 @@
      "direction": "extension",
      "gif": "gif/rectus-femoris--kn-ext.gif",
      "mp4": "mp4/rectus-femoris--kn-ext.mp4",
-     "poster": "poster/rectus-femoris--kn-ext.webp"
+     "poster": "poster/rectus-femoris--kn-ext.webp",
+     "movement": "knee-extension"
     },
     {
      "id": "rectus-femoris--hip-flexs",
@@ -7442,7 +7623,8 @@
      "direction": "flexion",
      "gif": "gif/rectus-femoris--hip-flexs.gif",
      "mp4": "mp4/rectus-femoris--hip-flexs.mp4",
-     "poster": "poster/rectus-femoris--hip-flexs.webp"
+     "poster": "poster/rectus-femoris--hip-flexs.webp",
+     "movement": "hip-flexion"
     }
    ],
    "search": "대퇴사두근 넙다리네갈래근 쿼드 quadriceps quadriceps femoris"
@@ -7471,7 +7653,8 @@
      "direction": "extension",
      "gif": "gif/vastus-lateralis--kn-ext.gif",
      "mp4": "mp4/vastus-lateralis--kn-ext.mp4",
-     "poster": "poster/vastus-lateralis--kn-ext.webp"
+     "poster": "poster/vastus-lateralis--kn-ext.webp",
+     "movement": "knee-extension"
     }
    ],
    "search": "대퇴사두근 넙다리네갈래근 쿼드 quadriceps quadriceps femoris"
@@ -7500,7 +7683,8 @@
      "direction": "extension",
      "gif": "gif/vastus-intermedius--kn-ext.gif",
      "mp4": "mp4/vastus-intermedius--kn-ext.mp4",
-     "poster": "poster/vastus-intermedius--kn-ext.webp"
+     "poster": "poster/vastus-intermedius--kn-ext.webp",
+     "movement": "knee-extension"
     }
    ],
    "search": "대퇴사두근 넙다리네갈래근 쿼드 quadriceps quadriceps femoris"
@@ -7529,7 +7713,8 @@
      "direction": "extension",
      "gif": "gif/vastus-medialis--kn-ext.gif",
      "mp4": "mp4/vastus-medialis--kn-ext.mp4",
-     "poster": "poster/vastus-medialis--kn-ext.webp"
+     "poster": "poster/vastus-medialis--kn-ext.webp",
+     "movement": "knee-extension"
     }
    ],
    "search": "대퇴사두근 넙다리네갈래근 쿼드 quadriceps quadriceps femoris"
@@ -7587,7 +7772,8 @@
      "direction": "adduction",
      "gif": "gif/pectineus--hip-add.gif",
      "mp4": "mp4/pectineus--hip-add.mp4",
-     "poster": "poster/pectineus--hip-add.webp"
+     "poster": "poster/pectineus--hip-add.webp",
+     "movement": "hip-adduction"
     },
     {
      "id": "pectineus--hip-flex",
@@ -7599,7 +7785,8 @@
      "direction": "flexion",
      "gif": "gif/pectineus--hip-flex.gif",
      "mp4": "mp4/pectineus--hip-flex.mp4",
-     "poster": "poster/pectineus--hip-flex.webp"
+     "poster": "poster/pectineus--hip-flex.webp",
+     "movement": "hip-flexion"
     }
    ],
    "search": "고관절 내전근 모음근 adductors"
@@ -7628,7 +7815,8 @@
      "direction": "adduction",
      "gif": "gif/adductor-longus--hip-add.gif",
      "mp4": "mp4/adductor-longus--hip-add.mp4",
-     "poster": "poster/adductor-longus--hip-add.webp"
+     "poster": "poster/adductor-longus--hip-add.webp",
+     "movement": "hip-adduction"
     },
     {
      "id": "adductor-longus--hip-flexa",
@@ -7640,7 +7828,8 @@
      "direction": "flexion",
      "gif": "gif/adductor-longus--hip-flexa.gif",
      "mp4": "mp4/adductor-longus--hip-flexa.mp4",
-     "poster": "poster/adductor-longus--hip-flexa.webp"
+     "poster": "poster/adductor-longus--hip-flexa.webp",
+     "movement": "hip-flexion"
     }
    ],
    "search": "고관절 내전근 모음근 adductors"
@@ -7669,7 +7858,8 @@
      "direction": "adduction",
      "gif": "gif/adductor-brevis--hip-add.gif",
      "mp4": "mp4/adductor-brevis--hip-add.mp4",
-     "poster": "poster/adductor-brevis--hip-add.webp"
+     "poster": "poster/adductor-brevis--hip-add.webp",
+     "movement": "hip-adduction"
     },
     {
      "id": "adductor-brevis--hip-flexa",
@@ -7681,7 +7871,8 @@
      "direction": "flexion",
      "gif": "gif/adductor-brevis--hip-flexa.gif",
      "mp4": "mp4/adductor-brevis--hip-flexa.mp4",
-     "poster": "poster/adductor-brevis--hip-flexa.webp"
+     "poster": "poster/adductor-brevis--hip-flexa.webp",
+     "movement": "hip-flexion"
     }
    ],
    "search": "고관절 내전근 모음근 adductors"
@@ -7710,7 +7901,8 @@
      "direction": "adduction",
      "gif": "gif/adductor-magnus--hip-add.gif",
      "mp4": "mp4/adductor-magnus--hip-add.mp4",
-     "poster": "poster/adductor-magnus--hip-add.webp"
+     "poster": "poster/adductor-magnus--hip-add.webp",
+     "movement": "hip-adduction"
     },
     {
      "id": "adductor-magnus--hip-ext",
@@ -7722,7 +7914,8 @@
      "direction": "extension",
      "gif": "gif/adductor-magnus--hip-ext.gif",
      "mp4": "mp4/adductor-magnus--hip-ext.mp4",
-     "poster": "poster/adductor-magnus--hip-ext.webp"
+     "poster": "poster/adductor-magnus--hip-ext.webp",
+     "movement": "hip-extension"
     }
    ],
    "search": "고관절 내전근 모음근 adductors"
@@ -7751,7 +7944,8 @@
      "direction": "adduction",
      "gif": "gif/gracilis--hip-add.gif",
      "mp4": "mp4/gracilis--hip-add.mp4",
-     "poster": "poster/gracilis--hip-add.webp"
+     "poster": "poster/gracilis--hip-add.webp",
+     "movement": "hip-adduction"
     },
     {
      "id": "gracilis--kn-flex",
@@ -7763,7 +7957,8 @@
      "direction": "flexion",
      "gif": "gif/gracilis--kn-flex.gif",
      "mp4": "mp4/gracilis--kn-flex.mp4",
-     "poster": "poster/gracilis--kn-flex.webp"
+     "poster": "poster/gracilis--kn-flex.webp",
+     "movement": "knee-flexion"
     },
     {
      "id": "gracilis--kn-irot",
@@ -7804,7 +7999,8 @@
      "direction": "external rotation",
      "gif": "gif/obturator-externus--hip-erot.gif",
      "mp4": "mp4/obturator-externus--hip-erot.mp4",
-     "poster": "poster/obturator-externus--hip-erot.webp"
+     "poster": "poster/obturator-externus--hip-erot.webp",
+     "movement": "hip-external-rotation"
     }
    ],
    "search": "고관절 외회전근 심부 외회전근 deep external rotators"
@@ -7833,7 +8029,8 @@
      "direction": "flexion",
      "gif": "gif/biceps-femoris--kn-flex.gif",
      "mp4": "mp4/biceps-femoris--kn-flex.mp4",
-     "poster": "poster/biceps-femoris--kn-flex.webp"
+     "poster": "poster/biceps-femoris--kn-flex.webp",
+     "movement": "knee-flexion"
     },
     {
      "id": "biceps-femoris--hip-ext",
@@ -7845,7 +8042,8 @@
      "direction": "extension",
      "gif": "gif/biceps-femoris--hip-ext.gif",
      "mp4": "mp4/biceps-femoris--hip-ext.mp4",
-     "poster": "poster/biceps-femoris--hip-ext.webp"
+     "poster": "poster/biceps-femoris--hip-ext.webp",
+     "movement": "hip-extension"
     },
     {
      "id": "biceps-femoris--kn-erot",
@@ -7886,7 +8084,8 @@
      "direction": "flexion",
      "gif": "gif/semitendinosus--kn-flex.gif",
      "mp4": "mp4/semitendinosus--kn-flex.mp4",
-     "poster": "poster/semitendinosus--kn-flex.webp"
+     "poster": "poster/semitendinosus--kn-flex.webp",
+     "movement": "knee-flexion"
     },
     {
      "id": "semitendinosus--hip-ext",
@@ -7898,7 +8097,8 @@
      "direction": "extension",
      "gif": "gif/semitendinosus--hip-ext.gif",
      "mp4": "mp4/semitendinosus--hip-ext.mp4",
-     "poster": "poster/semitendinosus--hip-ext.webp"
+     "poster": "poster/semitendinosus--hip-ext.webp",
+     "movement": "hip-extension"
     },
     {
      "id": "semitendinosus--kn-irot",
@@ -7939,7 +8139,8 @@
      "direction": "flexion",
      "gif": "gif/semimembranosus--kn-flex.gif",
      "mp4": "mp4/semimembranosus--kn-flex.mp4",
-     "poster": "poster/semimembranosus--kn-flex.webp"
+     "poster": "poster/semimembranosus--kn-flex.webp",
+     "movement": "knee-flexion"
     },
     {
      "id": "semimembranosus--hip-ext",
@@ -7951,7 +8152,8 @@
      "direction": "extension",
      "gif": "gif/semimembranosus--hip-ext.gif",
      "mp4": "mp4/semimembranosus--hip-ext.mp4",
-     "poster": "poster/semimembranosus--hip-ext.webp"
+     "poster": "poster/semimembranosus--hip-ext.webp",
+     "movement": "hip-extension"
     },
     {
      "id": "semimembranosus--kn-irot",
@@ -7993,7 +8195,8 @@
      "gif": "gif/tibialis-anterior--an-df.gif",
      "mp4": "mp4/tibialis-anterior--an-df.mp4",
      "poster": "poster/tibialis-anterior--an-df.webp",
-     "search": "족배굴곡 배굴"
+     "search": "족배굴곡 배굴",
+     "movement": "ankle-dorsiflexion"
     },
     {
      "id": "tibialis-anterior--ft-invdf",
@@ -8005,7 +8208,15 @@
      "direction": "inversion",
      "gif": "gif/tibialis-anterior--ft-invdf.gif",
      "mp4": "mp4/tibialis-anterior--ft-invdf.mp4",
-     "poster": "poster/tibialis-anterior--ft-invdf.webp"
+     "poster": "poster/tibialis-anterior--ft-invdf.webp",
+     "movement": "ankle-inversion"
+    }
+   ],
+   "note": "안쪽번짐을 만드는 지레팔은 사체 10개에서 평균 3.8mm로 작았고, 일부 표본에서는 가쪽번짐 쪽이었다.",
+   "refs": [
+    {
+     "label": "Klein 1996",
+     "doi": "10.1016/0021-9290(95)00025-9"
     }
    ]
   },
@@ -8046,7 +8257,8 @@
      "gif": "gif/extensor-digitorum-longus--an-df.gif",
      "mp4": "mp4/extensor-digitorum-longus--an-df.mp4",
      "poster": "poster/extensor-digitorum-longus--an-df.webp",
-     "search": "족배굴곡 배굴"
+     "search": "족배굴곡 배굴",
+     "movement": "ankle-dorsiflexion"
     }
    ],
    "search": "EDL"
@@ -8076,7 +8288,8 @@
      "gif": "gif/fibularis-tertius--an-df.gif",
      "mp4": "mp4/fibularis-tertius--an-df.mp4",
      "poster": "poster/fibularis-tertius--an-df.webp",
-     "search": "족배굴곡 배굴"
+     "search": "족배굴곡 배굴",
+     "movement": "ankle-dorsiflexion"
     },
     {
      "id": "fibularis-tertius--ft-ev",
@@ -8088,7 +8301,8 @@
      "direction": "eversion",
      "gif": "gif/fibularis-tertius--ft-ev.gif",
      "mp4": "mp4/fibularis-tertius--ft-ev.mp4",
-     "poster": "poster/fibularis-tertius--ft-ev.webp"
+     "poster": "poster/fibularis-tertius--ft-ev.webp",
+     "movement": "ankle-eversion"
     }
    ],
    "note": "사람에 따라 없을 수 있다.",
@@ -8131,7 +8345,8 @@
      "gif": "gif/extensor-hallucis-longus--an-df.gif",
      "mp4": "mp4/extensor-hallucis-longus--an-df.mp4",
      "poster": "poster/extensor-hallucis-longus--an-df.webp",
-     "search": "족배굴곡 배굴"
+     "search": "족배굴곡 배굴",
+     "movement": "ankle-dorsiflexion"
     }
    ],
    "search": "EHL"
@@ -8160,7 +8375,8 @@
      "direction": "eversion",
      "gif": "gif/fibularis-longus--ft-ev.gif",
      "mp4": "mp4/fibularis-longus--ft-ev.mp4",
-     "poster": "poster/fibularis-longus--ft-ev.webp"
+     "poster": "poster/fibularis-longus--ft-ev.webp",
+     "movement": "ankle-eversion"
     },
     {
      "id": "fibularis-longus--an-pf",
@@ -8173,7 +8389,8 @@
      "gif": "gif/fibularis-longus--an-pf.gif",
      "mp4": "mp4/fibularis-longus--an-pf.mp4",
      "poster": "poster/fibularis-longus--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     }
    ],
    "search": "peroneus longus peroneal"
@@ -8202,7 +8419,8 @@
      "direction": "eversion",
      "gif": "gif/fibularis-brevis--ft-ev.gif",
      "mp4": "mp4/fibularis-brevis--ft-ev.mp4",
-     "poster": "poster/fibularis-brevis--ft-ev.webp"
+     "poster": "poster/fibularis-brevis--ft-ev.webp",
+     "movement": "ankle-eversion"
     },
     {
      "id": "fibularis-brevis--an-pf",
@@ -8215,7 +8433,8 @@
      "gif": "gif/fibularis-brevis--an-pf.gif",
      "mp4": "mp4/fibularis-brevis--an-pf.mp4",
      "poster": "poster/fibularis-brevis--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     }
    ],
    "search": "peroneus brevis peroneal"
@@ -8245,7 +8464,8 @@
      "gif": "gif/gastrocnemius--an-pf.gif",
      "mp4": "mp4/gastrocnemius--an-pf.mp4",
      "poster": "poster/gastrocnemius--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     },
     {
      "id": "gastrocnemius--kn-flex",
@@ -8257,7 +8477,8 @@
      "direction": "flexion",
      "gif": "gif/gastrocnemius--kn-flex.gif",
      "mp4": "mp4/gastrocnemius--kn-flex.mp4",
-     "poster": "poster/gastrocnemius--kn-flex.webp"
+     "poster": "poster/gastrocnemius--kn-flex.webp",
+     "movement": "knee-flexion"
     }
    ],
    "search": "하퇴삼두근 종아리세갈래근 triceps surae 아킬레스 calf"
@@ -8287,7 +8508,8 @@
      "gif": "gif/soleus--an-pf.gif",
      "mp4": "mp4/soleus--an-pf.mp4",
      "poster": "poster/soleus--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     }
    ],
    "search": "하퇴삼두근 종아리세갈래근 triceps surae 아킬레스 calf"
@@ -8317,7 +8539,8 @@
      "gif": "gif/plantaris--an-pf.gif",
      "mp4": "mp4/plantaris--an-pf.mp4",
      "poster": "poster/plantaris--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     },
     {
      "id": "plantaris--kn-flex",
@@ -8329,7 +8552,8 @@
      "direction": "flexion",
      "gif": "gif/plantaris--kn-flex.gif",
      "mp4": "mp4/plantaris--kn-flex.mp4",
-     "poster": "poster/plantaris--kn-flex.webp"
+     "poster": "poster/plantaris--kn-flex.webp",
+     "movement": "knee-flexion"
     }
    ],
    "note": "작용이 약하고 사람에 따라 없을 수 있다."
@@ -8386,7 +8610,8 @@
      "direction": "inversion",
      "gif": "gif/tibialis-posterior--ft-inv.gif",
      "mp4": "mp4/tibialis-posterior--ft-inv.mp4",
-     "poster": "poster/tibialis-posterior--ft-inv.webp"
+     "poster": "poster/tibialis-posterior--ft-inv.webp",
+     "movement": "ankle-inversion"
     },
     {
      "id": "tibialis-posterior--an-pf",
@@ -8399,7 +8624,8 @@
      "gif": "gif/tibialis-posterior--an-pf.gif",
      "mp4": "mp4/tibialis-posterior--an-pf.mp4",
      "poster": "poster/tibialis-posterior--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     }
    ]
   },
@@ -8440,7 +8666,8 @@
      "gif": "gif/flexor-digitorum-longus--an-pf.gif",
      "mp4": "mp4/flexor-digitorum-longus--an-pf.mp4",
      "poster": "poster/flexor-digitorum-longus--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     }
    ],
    "search": "FDL"
@@ -8482,7 +8709,8 @@
      "gif": "gif/flexor-hallucis-longus--an-pf.gif",
      "mp4": "mp4/flexor-hallucis-longus--an-pf.mp4",
      "poster": "poster/flexor-hallucis-longus--an-pf.webp",
-     "search": "족저굴곡 저굴"
+     "search": "족저굴곡 저굴",
+     "movement": "ankle-plantarflexion"
     }
    ],
    "search": "FHL"
