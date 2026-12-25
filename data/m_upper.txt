@@ -2,16 +2,16 @@
 @어깨·가슴·등
 trapezius-descending|2227|등세모근 위섬유|상부 승모근|뒤통수뼈 위목덜미선, 바깥뒤통수뼈융기, 목덜미인대|빗장뼈 가쪽 1/3|더부신경(CN XI), C3–C4|Ascending part of trapezius muscle|skull,C3,C5|clav.r,scap.r|scap.elev,scap.up,nk.latp,nk.rotcp|part=2226;note=양쪽이 함께 일하면 목 폄을 돕는다(그림 없음). 섬유가 주로 가로로 지나서, 어깨뼈를 곧바로 끌어올리기보다 빗장뼈를 돌려 올린다고 본 해부 연구가 있다.;ref=Johnson 1994>10.1016/0268-0033(94)90057-4
 trapezius-transverse|2228|등세모근 중간섬유|중부 승모근|C7–T3 가시돌기와 가시위인대|봉우리 안쪽 모서리, 어깨뼈가시 위쪽 입술|더부신경(CN XI), C3–C4|Transverse part of trapezius muscle|C6,C7,T1,T2,T3|scap.r|scap.ret|part=2226
-trapezius-ascending|2229|등세모근 아래섬유|하부 승모근|T4–T12 가시돌기와 가시위인대|어깨뼈가시 안쪽 끝의 결절|더부신경(CN XI), C3–C4|Descending part of trapezius muscle|T4,T6,T8,T10,T12|scap.r|scap.dep,scap.up|part=2226;str=*~0;note=어깨뼈 뒤쪽기울임도 돕는 것으로 알려져 있다(그림 없음).
+trapezius-ascending|2229|등세모근 아래섬유|하부 승모근|T4–T12 가시돌기와 가시위인대|어깨뼈가시 안쪽 끝의 결절|더부신경(CN XI), C3–C4|Descending part of trapezius muscle|T4,T6,T8,T10,T12|scap.r|scap.dep,scap.up|part=2226;str=*~0;note=어깨뼈 뒤쪽기울임도 돕는다고 흔히 말하지만, 당기는 방향으로 보면 그 몫이 크지 않다는 설명이 있다. 어깨뼈를 가쪽으로 돌리는 일은 돕는다(그림 없음).;ref=Ludewig 2011>10.1016/j.math.2010.08.004
 latissimus-dorsi|2231|넓은등근|광배근|T7–L5 가시돌기, 등허리근막, 엉덩뼈능선, 아래쪽 3–4개 갈비뼈, 어깨뼈 아래각|위팔뼈 결절사이고랑 바닥|가슴등신경(C6–C8)|Latissimus dorsi muscle|pelvis,L3,L1,T11,T9,T7|hum.r|sh.extf,sh.add,sh.irot:post|via=rib10.r,rib11.r;str=sh.irot~0
 rhomboid-major|2232|큰마름근|대능형근|T2–T5 가시돌기|어깨뼈 안쪽모서리(가시 아래)|등쪽어깨신경(C4–C5)|Rhomboid major muscle|T2,T3,T4,T5|scap.r|scap.ret,scap.down|
 rhomboid-minor|2233|작은마름근|소능형근|C7–T1 가시돌기, 목덜미인대|어깨뼈 안쪽모서리(가시 높이)|등쪽어깨신경(C4–C5)|Rhomboid minor muscle|C7,T1|scap.r|scap.ret,scap.down|
-levator-scapulae|2234|어깨올림근|견갑거근|C1–C4 가로돌기 뒤결절|어깨뼈 안쪽모서리 위쪽(위각~가시뿌리)|등쪽어깨신경(C5), C3–C4|Levator scapulae|C1,C2,C3,C4|scap.r|scap.elev,scap.down,nk.latp|note=같은 쪽 목 돌림을 돕고, 양쪽이 함께 일하면 목 폄을 돕는다(그림 없음).
+levator-scapulae|2234|어깨올림근|견갑거근|C1–C4 가로돌기 뒤결절|어깨뼈 안쪽모서리 위쪽(위각~가시뿌리)|등쪽어깨신경(C5), C3–C4|Levator scapulae|C1,C2,C3,C4|scap.r|scap.elev,scap.down,nk.latp,nk.roti|note=목 돌림에서 짧아지는 정도는 작다. 영상처럼 반대쪽 15°에서 같은 쪽 52°까지 돌리면 약 4%, 정면에서부터 재면 2~3%이고, 40~50°를 넘으면 더 짧아지지 않는다(이 모형의 값). 양쪽이 함께 일하면 목 폄을 돕는다(그림 없음). 근전도 연구에서는 주로 어깨뼈 쪽에서 일했다.;ref=Mayoux-Benhamou 1997>10.1007/BF02450333
 pectoralis-major-clavicular|2302|큰가슴근 빗장갈래|대흉근 쇄골지|빗장뼈 안쪽 절반 앞면|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|가쪽가슴신경(C5–C7)|Clavicular head of pectoralis major muscle|clav.r|hum.r|sh.flex:antlat,sh.hadd,sh.irot|part=2301
 pectoralis-major-sternocostal|2303|큰가슴근 복장갈비갈래|대흉근 흉늑지|복장뼈, 첫째~여섯째 갈비연골, 배바깥빗근 널힘줄|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|안쪽·가쪽가슴신경(C6–T1)|Sternocostal head of pectoralis major muscle;(Abdominal part of pectoralis major muscle)|sternum,rib3.r,rib5.r|hum.r|sh.hadd,sh.add:ant,sh.irot,sh.extf:latant|part=2301
 pectoralis-minor|2305|작은가슴근|소흉근|셋째~다섯째 갈비뼈 앞면|어깨뼈 부리돌기|안쪽가슴신경(C8–T1)|Pectoralis minor muscle|rib3.r,rib4.r,rib5.r|scap.r|scap.atilt:latant,scap.prot:antlat,scap.dep:ant,scap.down:ant|
 subclavius|2306|빗장밑근|쇄골하근|첫째 갈비뼈와 갈비연골 경계|빗장뼈 중간 1/3 아래면|빗장밑근신경(C5–C6)|Subclavius muscle|rib1.r,sternum|clav.r|clav.dep|
-serratus-anterior|2307|앞톱니근|전거근|첫째~여덟·아홉째 갈비뼈 가쪽면|어깨뼈 안쪽모서리 갈비면|긴가슴신경(C5–C7)|Serratus anterior muscle|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r,rib7.r,rib8.r,rib9.r|scap.r|scap.prot,scap.up:latant|str=*~0;hidebones=arm;sink=scap.up~4;note=어깨뼈 뒤쪽기울임도 돕는 것으로 알려져 있다(그림 없음).
+serratus-anterior|2307|앞톱니근|전거근|첫째~여덟·아홉째 갈비뼈 가쪽면|어깨뼈 안쪽모서리 갈비면|긴가슴신경(C5–C7)|Serratus anterior muscle|rib1.r,rib2.r,rib3.r,rib4.r,rib5.r,rib6.r,rib7.r,rib8.r,rib9.r|scap.r|scap.prot,scap.up:latant|str=*~0;hidebones=arm;sink=scap.up~4;note=당기는 방향으로 보아 어깨뼈 뒤쪽기울임도 돕는다(그림 없음).;ref=Ludewig 2011>10.1016/j.math.2010.08.004
 @어깨관절
 deltoid-clavicular|2453|어깨세모근 앞섬유|전삼각근|빗장뼈 가쪽 1/3|위팔뼈 세모근거친면|겨드랑신경(C5–C6)|Clavicular part of deltoid muscle|clav.r,scap.r|hum.r|sh.flex,sh.irot,sh.hadd|part=2452
 deltoid-acromial|2454|어깨세모근 중간섬유|중삼각근|어깨뼈 봉우리|위팔뼈 세모근거친면|겨드랑신경(C5–C6)|Acromial part of deltoid muscle|scap.r|hum.r|sh.abd|part=2452

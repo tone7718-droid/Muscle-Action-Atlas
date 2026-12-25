@@ -3,7 +3,7 @@
  "counts": {
   "cards": 256,
   "muscles": 251,
-  "actions": 381
+  "actions": 382
  },
  "muscles": [
   {
@@ -2763,7 +2763,13 @@
     }
    ],
    "part_of_ta2": "2226",
-   "note": "어깨뼈 뒤쪽기울임도 돕는 것으로 알려져 있다(그림 없음)."
+   "note": "어깨뼈 뒤쪽기울임도 돕는다고 흔히 말하지만, 당기는 방향으로 보면 그 몫이 크지 않다는 설명이 있다. 어깨뼈를 가쪽으로 돌리는 일은 돕는다(그림 없음).",
+   "refs": [
+    {
+     "label": "Ludewig 2011",
+     "doi": "10.1016/j.math.2010.08.004"
+    }
+   ]
   },
   {
    "id": "latissimus-dorsi",
@@ -2789,8 +2795,7 @@
      "direction": "extension",
      "gif": "gif/latissimus-dorsi--sh-extf.gif",
      "mp4": "mp4/latissimus-dorsi--sh-extf.mp4",
-     "poster": "poster/latissimus-dorsi--sh-extf.webp",
-     "movement": "shoulder-extension"
+     "poster": "poster/latissimus-dorsi--sh-extf.webp"
     },
     {
      "id": "latissimus-dorsi--sh-add",
@@ -2961,9 +2966,28 @@
      "mp4": "mp4/levator-scapulae--nk-latp.mp4",
      "poster": "poster/levator-scapulae--nk-latp.webp",
      "movement": "neck-side-bending-right"
+    },
+    {
+     "id": "levator-scapulae--nk-roti",
+     "motion": "nk-roti",
+     "ko": "같은 쪽으로 머리 돌림 (동측 회전)",
+     "en": "Ipsilateral head rotation",
+     "joint": "cervical",
+     "joint_ko": "목뼈",
+     "direction": "ipsilateral rotation",
+     "gif": "gif/levator-scapulae--nk-roti.gif",
+     "mp4": "mp4/levator-scapulae--nk-roti.mp4",
+     "poster": "poster/levator-scapulae--nk-roti.webp",
+     "movement": "neck-rotation-right"
     }
    ],
-   "note": "같은 쪽 목 돌림을 돕고, 양쪽이 함께 일하면 목 폄을 돕는다(그림 없음)."
+   "note": "목 돌림에서 짧아지는 정도는 작다. 영상처럼 반대쪽 15°에서 같은 쪽 52°까지 돌리면 약 4%, 정면에서부터 재면 2~3%이고, 40~50°를 넘으면 더 짧아지지 않는다(이 모형의 값). 양쪽이 함께 일하면 목 폄을 돕는다(그림 없음). 근전도 연구에서는 주로 어깨뼈 쪽에서 일했다.",
+   "refs": [
+    {
+     "label": "Mayoux-Benhamou 1997",
+     "doi": "10.1007/BF02450333"
+    }
+   ]
   },
   {
    "id": "pectoralis-major-clavicular",
@@ -3084,8 +3108,7 @@
      "direction": "extension",
      "gif": "gif/pectoralis-major-sternocostal--sh-extf.gif",
      "mp4": "mp4/pectoralis-major-sternocostal--sh-extf.mp4",
-     "poster": "poster/pectoralis-major-sternocostal--sh-extf.webp",
-     "movement": "shoulder-extension"
+     "poster": "poster/pectoralis-major-sternocostal--sh-extf.webp"
     }
    ],
    "part_of_ta2": "2301"
@@ -3229,7 +3252,13 @@
      "movement": "scapula-upward-rotation"
     }
    ],
-   "note": "어깨뼈 뒤쪽기울임도 돕는 것으로 알려져 있다(그림 없음)."
+   "note": "당기는 방향으로 보아 어깨뼈 뒤쪽기울임도 돕는다(그림 없음).",
+   "refs": [
+    {
+     "label": "Ludewig 2011",
+     "doi": "10.1016/j.math.2010.08.004"
+    }
+   ]
   },
   {
    "id": "deltoid-clavicular",
@@ -3537,8 +3566,7 @@
      "direction": "extension",
      "gif": "gif/teres-major--sh-extf.gif",
      "mp4": "mp4/teres-major--sh-extf.mp4",
-     "poster": "poster/teres-major--sh-extf.webp",
-     "movement": "shoulder-extension"
+     "poster": "poster/teres-major--sh-extf.webp"
     },
     {
      "id": "teres-major--sh-add",
@@ -3731,8 +3759,7 @@
      "direction": "extension",
      "gif": "gif/triceps-brachii--sh-extf.gif",
      "mp4": "mp4/triceps-brachii--sh-extf.mp4",
-     "poster": "poster/triceps-brachii--sh-extf.webp",
-     "movement": "shoulder-extension"
+     "poster": "poster/triceps-brachii--sh-extf.webp"
     },
     {
      "id": "triceps-brachii--sh-add",
