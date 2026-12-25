@@ -5,6 +5,8 @@
 이 저장소의 GIF, MP4는 아래 모형을 바탕으로 만든 2차 저작물이며 CC BY-SA 4.0으로 나눈다.
 
 - **Z-Anatomy - The libre 3D atlas of anatomy**, CC BY-SA 4.0. Gauthier Kervyn, Marcin Zielinski 외. https://github.com/Z-Anatomy/Models-of-human-anatomy
+  - 쓴 파일: 저장소의 `Z-Anatomy.zip`(2024-06-07 커밋 `bb293be`, SHA-256 `e029688545627bd0214b269e1063143abb580aad72b2c2445d6d8a9a0d9da736`). 이 파일을 올릴 때의 이용 조건이 CC BY-SA 4.0이다.
+  - Z-Anatomy의 [이용 조건 문서](https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/)는 2027년 전에 나눈 것은 CC BY-SA 4.0, 2027년부터 나누는 것은 비영리 조건이 붙은 CC BY-NC-SA 4.0이라고 적는다(2026-12-25 확인). 2027년 이후의 새 모형 파일로 바꾸지 않는다.
 - **BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International**. https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
   예전에는 CC BY-SA 2.1 Japan으로 배포했고(BodyParts3D, Copyright © 2008 Life Science Integrated Database Center), 아래 STL 모음과 Z-Anatomy에는 그 표기가 남아 있다.
   STL 파일은 https://github.com/Kevin-Mattheus-Moerman/BodyParts3D 에 모아 둔 것을 썼다.

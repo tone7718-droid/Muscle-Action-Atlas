@@ -6,7 +6,7 @@ trapezius-ascending|2229|등세모근 아래섬유|하부 승모근|T4–T12 가
 latissimus-dorsi|2231|넓은등근|광배근|T7–L5 가시돌기, 등허리근막, 엉덩뼈능선, 아래쪽 3–4개 갈비뼈, 어깨뼈 아래각|위팔뼈 결절사이고랑 바닥|가슴등신경(C6–C8)|Latissimus dorsi muscle|pelvis,L3,L1,T11,T9,T7|hum.r|sh.extf,sh.add,sh.irot:post|via=rib10.r,rib11.r;str=sh.irot~0
 rhomboid-major|2232|큰마름근|대능형근|T2–T5 가시돌기|어깨뼈 안쪽모서리(가시 아래)|등쪽어깨신경(C4–C5)|Rhomboid major muscle|T2,T3,T4,T5|scap.r|scap.ret,scap.down|
 rhomboid-minor|2233|작은마름근|소능형근|C7–T1 가시돌기, 목덜미인대|어깨뼈 안쪽모서리(가시 높이)|등쪽어깨신경(C4–C5)|Rhomboid minor muscle|C7,T1|scap.r|scap.ret,scap.down|
-levator-scapulae|2234|어깨올림근|견갑거근|C1–C4 가로돌기 뒤결절|어깨뼈 안쪽모서리 위쪽(위각~가시뿌리)|등쪽어깨신경(C5), C3–C4|Levator scapulae|C1,C2,C3,C4|scap.r|scap.elev,scap.down,nk.latp|note=같은 쪽 목 돌림을 돕고, 양쪽이 함께 일하면 목 폄을 돕는다(그림 없음).
+levator-scapulae|2234|어깨올림근|견갑거근|C1–C4 가로돌기 뒤결절|어깨뼈 안쪽모서리 위쪽(위각~가시뿌리)|등쪽어깨신경(C5), C3–C4|Levator scapulae|C1,C2,C3,C4|scap.r|scap.elev,scap.down,nk.latp,nk.roti|note=목 돌림에서 짧아지는 정도는 이 모형에서 약 4%로, 가쪽굽힘(약 14%)보다 훨씬 작다. 양쪽이 함께 일하면 목 폄도 돕는다(그림 없음).
 pectoralis-major-clavicular|2302|큰가슴근 빗장갈래|대흉근 쇄골지|빗장뼈 안쪽 절반 앞면|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|가쪽가슴신경(C5–C7)|Clavicular head of pectoralis major muscle|clav.r|hum.r|sh.flex:antlat,sh.hadd,sh.irot|part=2301
 pectoralis-major-sternocostal|2303|큰가슴근 복장갈비갈래|대흉근 흉늑지|복장뼈, 첫째~여섯째 갈비연골, 배바깥빗근 널힘줄|위팔뼈 큰결절능선(결절사이고랑 가쪽 입술)|안쪽·가쪽가슴신경(C6–T1)|Sternocostal head of pectoralis major muscle;(Abdominal part of pectoralis major muscle)|sternum,rib3.r,rib5.r|hum.r|sh.hadd,sh.add:ant,sh.irot,sh.extf:latant|part=2301
 pectoralis-minor|2305|작은가슴근|소흉근|셋째~다섯째 갈비뼈 앞면|어깨뼈 부리돌기|안쪽가슴신경(C8–T1)|Pectoralis minor muscle|rib3.r,rib4.r,rib5.r|scap.r|scap.atilt:latant,scap.prot:antlat,scap.dep:ant,scap.down:ant|
