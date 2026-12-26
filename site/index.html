@@ -82,14 +82,19 @@ L.forEach(function(m){m._s=norm([m.name_ko,m.name_ko_old,m.name_en,m.name_la,m.g
 function hit(m,q){var best=-1,b=-1;m.actions.forEach(function(a,i){if(st.j&&a.joint_ko!==st.j)return;var c=0;if(q.every(function(w){var x=a._s.indexOf(w)>=0;if(x)c++;return x||m._s.indexOf(w)>=0})&&c>b){b=c;best=i}});return best}
 // 화면에 보이는 동영상만 받아서 돌린다
 var io='IntersectionObserver' in window?new IntersectionObserver(function(E){E.forEach(function(e){e.target._in=e.isIntersecting;run(e.target)})},{rootMargin:'150px 0px'}):null;
-function run(v){if(!v.isConnected)return;if(v._in&&st.play&&!v._stop){if(v.getAttribute('src')!==v._src){v.src=v._src}var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}
+function run(v){if(!v.isConnected)return;if(!document.hidden&&v._in&&st.play&&!v._stop){if(v.getAttribute('src')!==v._src){v.src=v._src}var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()}
+document.addEventListener('visibilitychange',function(){document.querySelectorAll('.pic video').forEach(run)});
 var js={};L.forEach(function(m){m.actions.forEach(function(a){js[a.joint_ko]=1})});
 Object.keys(js).sort(function(a,b){return a.localeCompare(b,'ko')}).forEach(function(k){var o=document.createElement('option');o.value=o.textContent=k;$('joint').appendChild(o)});
 regs.forEach(function(r){var b=document.createElement('button');b.type='button';b.textContent=r;b.onclick=function(){st.r=r;st.n=PAGE;draw()};$('reg').appendChild(b)});
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function card(m,first){
   var c=el('article','card');c.id=m.id;
-  var p=el('div','pic'),im=el('video');im.muted=true;im.loop=true;im.playsInline=true;im.setAttribute('muted','');im.setAttribute('playsinline','');im.preload='none';im.width=540;im.height=600;im.setAttribute('role','img');im.onclick=function(){if(im.paused){im._stop=false;im._in=true;var k=st.play;st.play=true;run(im);st.play=k}else{im._stop=true;im.pause()}};p.appendChild(im);if(io)io.observe(im);else im._in=true;c.appendChild(p);
+  var p=el('div','pic'),im=el('video');im.muted=true;im.loop=true;im.playsInline=true;im.setAttribute('muted','');im.setAttribute('playsinline','');im.preload='none';im.width=540;im.height=600;im.setAttribute('role','button');im.tabIndex=0;
+  im.setAttribute('aria-pressed','false');
+  im.onplay=im.onpause=function(){im.setAttribute('aria-pressed',String(!im.paused))};
+  im.onkeydown=function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!e.repeat)im.click()}};
+  im.onclick=function(){if(im.paused){im._stop=false;im._in=true;var k=st.play;st.play=true;run(im);st.play=k}else{im._stop=true;im.pause()}};p.appendChild(im);if(io)io.observe(im);else im._in=true;c.appendChild(p);
   var h=el('h2','',m.name_ko+' ');if(m.name_ko_old!==m.name_ko)h.appendChild(el('span','',m.name_ko_old));c.appendChild(h);
   c.appendChild(el('p','la',m.name_la));
   var A=el('div','acts'),bs=[],mv=el('p','mv'),ml=el('a','','이 움직임에서 다른 근육 보기');mv.appendChild(ml);
@@ -106,7 +111,7 @@ function draw(){
   var R=[];L.forEach(function(m){if(st.r!=='전체'&&m.region!==st.r)return;var i=hit(m,q);if(i>=0)R.push([m,st.open&&st.open[0]===m.id?st.open[1]:i])});
   Array.prototype.forEach.call($('reg').children,function(b){b.setAttribute('aria-pressed',b.textContent===st.r)});
   $('count').textContent=R.length?R.length+'개 카드':'';
-  var g=$('grid');if(io)io.disconnect();g.textContent='';R.slice(0,st.n).forEach(function(x){g.appendChild(card(x[0],x[1]))});if(!io)Array.prototype.forEach.call(g.querySelectorAll('video'),run);
+  var g=$('grid');if(io)io.disconnect();g.querySelectorAll('video').forEach(function(v){v.pause()});g.textContent='';R.slice(0,st.n).forEach(function(x){g.appendChild(card(x[0],x[1]))});if(!io)Array.prototype.forEach.call(g.querySelectorAll('video'),run);
   if(!R.length)g.appendChild(el('p','none','맞는 근육이 없다. 다른 이름으로 찾거나 부위를 전체로 바꿔 보자.'));
   $('more').hidden=R.length<=st.n}
 $('q').oninput=function(){st.open=null;st.q=this.value;st.n=PAGE;draw()};

@@ -2795,7 +2795,8 @@
      "direction": "extension",
      "gif": "gif/latissimus-dorsi--sh-extf.gif",
      "mp4": "mp4/latissimus-dorsi--sh-extf.mp4",
-     "poster": "poster/latissimus-dorsi--sh-extf.webp"
+     "poster": "poster/latissimus-dorsi--sh-extf.webp",
+     "movement": "shoulder-extension-from-flexion"
     },
     {
      "id": "latissimus-dorsi--sh-add",
@@ -3108,7 +3109,8 @@
      "direction": "extension",
      "gif": "gif/pectoralis-major-sternocostal--sh-extf.gif",
      "mp4": "mp4/pectoralis-major-sternocostal--sh-extf.mp4",
-     "poster": "poster/pectoralis-major-sternocostal--sh-extf.webp"
+     "poster": "poster/pectoralis-major-sternocostal--sh-extf.webp",
+     "movement": "shoulder-extension-from-flexion"
     }
    ],
    "part_of_ta2": "2301"
@@ -3566,7 +3568,8 @@
      "direction": "extension",
      "gif": "gif/teres-major--sh-extf.gif",
      "mp4": "mp4/teres-major--sh-extf.mp4",
-     "poster": "poster/teres-major--sh-extf.webp"
+     "poster": "poster/teres-major--sh-extf.webp",
+     "movement": "shoulder-extension-from-flexion"
     },
     {
      "id": "teres-major--sh-add",
@@ -3759,7 +3762,8 @@
      "direction": "extension",
      "gif": "gif/triceps-brachii--sh-extf.gif",
      "mp4": "mp4/triceps-brachii--sh-extf.mp4",
-     "poster": "poster/triceps-brachii--sh-extf.webp"
+     "poster": "poster/triceps-brachii--sh-extf.webp",
+     "movement": "shoulder-extension-from-flexion"
     },
     {
      "id": "triceps-brachii--sh-add",

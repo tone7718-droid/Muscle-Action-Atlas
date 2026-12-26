@@ -11,8 +11,9 @@ SYN={'an.pf':'족저굴곡 저굴','an.df':'족배굴곡 배굴','hip.stab':'트
 # 움직임 연결 도감(Movement-Chain-Atlas)의 움직임 id. 오른쪽 근육 기준이라 "같은 쪽"은 오른쪽, "반대쪽"은 왼쪽이다
 MOVE={'glenohumeral':('shoulder','flexion extension abduction adduction external-rotation internal-rotation horizontal-abduction horizontal-adduction'),'scapulothoracic':('scapula','elevation depression protraction retraction upward-rotation downward-rotation anterior-tilt posterior-tilt'),'elbow':('elbow','flexion extension'),'hip':('hip','flexion extension abduction adduction external-rotation internal-rotation'),'knee':('knee','flexion extension'),'ankle':('ankle','dorsiflexion plantarflexion'),'subtalar':('ankle','inversion eversion'),'radioulnar':('forearm','pronation supination'),'wrist':('wrist','flexion extension radial-deviation ulnar-deviation'),'cervical':('neck','flexion extension'),'spine':('trunk','flexion extension')}
 SIDE={'lateral flexion':'side-bending-right','ipsilateral rotation':'rotation-right','contralateral rotation':'rotation-left'}
-NOMOVE={'hip-abdf','sh-extf'}  # 굽힌 자세의 벌림과 굽힌 팔에서의 폄은 저쪽에서 시작 자세가 다르다
+NOMOVE={'hip-abdf'}  # 굽힌 자세의 벌림은 시작 자세가 다르다
 def movement(mo,motion):
+    if motion=='sh-extf': return 'shoulder-extension-from-flexion'
     x=MOVE.get(mo['joint']); d=mo['dir'].replace(' ','-')
     if not x or motion in NOMOVE: return None
     if x[0] in('neck','trunk') and mo['dir'] in SIDE: return x[0]+'-'+SIDE[mo['dir']]
